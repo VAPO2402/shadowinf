@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Real Estate CRM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Top-tier real estate CRM experts", "iconColor": "#226b6d" },
+    "title": "RealEstateCRM",
+    "subtitle": "Streamline property sales, automate follow‑ups, and close deals faster with precision.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "10k+", "label": "Agents Supported", "icon": "BarChart3" },
+      { "value": "99%", "label": "Data Security", "icon": "Shield" },
+      { "value": "3 yrs", "label": "Avg Retention", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Clock" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our real estate CRM?",
+    "subtitle": "Purpose‑built for brokers, teams, and multi‑office realty operations",
+    "features": [
+      { "icon": "Zap", "title": "Faster Pipelines", "description": "Accelerate lead capture, scoring, and routing for lightning‑fast agent response." },
+      { "icon": "Shield", "title": "Enterprise Security", "description": "Protect PII and transactions with hardened access controls and encryption." },
+      { "icon": "Handshake", "title": "Agent First", "description": "Clear workflows, fewer clicks, and mobile‑ready interfaces agents actually use." }
+    ],
+    "stats": [
+      { "value": "5x", "label": "Lead Response", "icon": "Timer" },
+      { "value": "38%", "label": "Closure Uplift", "icon": "Smile" },
+      { "value": "100%", "label": "Audit Ready", "icon": "Shield" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Realty Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by brokerages, developers, and property portals",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Skyline Realty", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Prime Estates", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Urban Homes", "countries": ["UAE"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Metro Brokers", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Vista Developers", "countries": ["CAN"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Harbor Listings", "countries": ["USA"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Crest Realtors", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Axis Realty", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Summit Brokers", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "See how our CRM simplifies listings, follow‑ups, and deal closures across teams.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Real Estate CRM",
+    "videoInfo": { "title": "CRM Walkthrough", "subtitle": "Answers to common adoption questions" },
+    "features": [
+      { "icon": "Clock", "title": "Faster Timelines", "description": "Automations that reduce manual tasks and waiting." },
+      { "icon": "Shield", "title": "Governance", "description": "Role‑based controls with activity trails and alerts." },
+      { "icon": "Handshake", "title": "Onboarding", "description": "Data import, training, and post‑launch assistance." }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Real Estate CRM Modules",
+    "subtitle": "Configurable modules tailored to brokerages, franchises, and property marketplaces",
+    "services": [
+      { "name": "Lead Capture & Scoring", "suffix": "Automation", "description": "Capture, qualify, and prioritize buyer‑seller leads automatically", "shortDescription": "Smart lead workflows", "icon": "Code2", "features": ["Multi‑channel capture", "Scoring rules", "Auto‑assignment"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Property & Inventory", "suffix": "Management", "description": "Centralize listings, availability, and document workflows", "shortDescription": "Listings + docs", "icon": "Server", "features": ["Projects/Units", "Docs & media", "Availability matrix"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Pipeline & Deals", "suffix": "Tracking", "description": "Visual pipelines, reminders, and commission calculations", "shortDescription": "Track every deal", "icon": "BrainCircuit", "features": ["Kanban stages", "Tasks & SLAs", "Commission rules"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Broker & Team", "suffix": "Collaboration", "description": "Team hierarchies, territories, and performance analytics", "shortDescription": "Teams that perform", "icon": "Braces", "features": ["Roles & targets", "Handoffs", "Scorecards"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Marketing & Portals", "suffix": "Integrations", "description": "Integrate portals, WhatsApp, and email/SMS campaigns", "shortDescription": "Omnichannel reach", "icon": "Blocks", "features": ["Portal sync", "Templates", "Campaigns"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data & Reports", "suffix": "Insights", "description": "Dashboards for KPIs, agent performance, and ROI", "shortDescription": "Real‑time insights", "icon": "Database", "features": ["KPI boards", "Agent KPIs", "Attribution"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Cloud & DevOps", "suffix": "Platform", "description": "Secure deployments with backups, audit logs, and SSO", "shortDescription": "Enterprise platform", "icon": "Box", "features": ["SSO/OAuth", "Backups", "Observability"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Website CMS", "suffix": "CMS", "description": "Property microsites and headless CMS integrations", "shortDescription": "Listings CMS", "icon": "FileCode", "features": ["Headless CMS", "ACF/Blocks", "SEO setup"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Channel Sales", "suffix": "Partner", "description": "Broker network onboarding, payouts, and performance", "shortDescription": "Partner CRM", "icon": "ShoppingBag", "features": ["Partner onboarding", "Payouts", "Targets"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern stack for secure, scalable CRM systems",
+    "list": ["PHP", "MySQL", "PostgreSQL", "MongoDB", "AWS", "CSS Frameworks", "JavaScript", "TypeScript", "Python", "Prisma", "Supabase", "Docker", "Kubernetes", "Google Cloud", "Git"],
+    "brandColors": {
+      "PHP": "#777BB4",
+      "MySQL": "#4479A1",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "CSS Frameworks": "#38BDF8",
+      "JavaScript": "#F7DF1E",
+      "TypeScript": "#3178C6",
+      "Python": "#3776AB",
+      "Prisma": "#0C344B",
+      "Supabase": "#3ECF8E",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "From discovery to adoption, we ensure seamless rollout for realty teams.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We align CRM goals with market realities, broker processes, and regulatory needs.", "details": "Stakeholder interviews, compliance assessment, process mapping, and success metrics.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design scalable, secure modules tailored to listings, leads, and teams.", "details": "Data modeling, integration plan, workflows, and permission hierarchy design.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We craft intuitive agent interfaces that simplify daily tasks and approvals.", "details": "UI/UX flows, component library, prototypes, and accessibility standards.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement modules with rigorous QA, ensuring performance, reliability, and security.", "details": "APIs, automations, integrations, automated tests, and performance checks.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We manage deployment, train teams, and support adoption with measurable outcomes.", "details": "Rollout plan, training, KPIs, hypercare, documentation, and continuous improvement.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "CRM Maintenance & Migration",
+    "subtitle": "Keep data safe, modules updated, and integrations reliable—without downtime.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Module and dependency updates" },
+        { "icon": "Shield", "text": "Security hardening and monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Server Migration",
+      "description": "Move environments or providers with verified, reversible plans.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/hosting replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "CMS/stack migrations (headless, WP, custom)" },
+        { "icon": "Shield", "text": "SEO & redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from high‑performing realty teams",
+    "defaultReviews": [
+      "Listings synced perfectly across portals and website.",
+      "Agents onboarded quickly with clear workflows.",
+      "Lead response time improved dramatically.",
+      "Dashboards finally show actionable insights.",
+      "Support team is responsive and knowledgeable."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Real Estate CRM FAQs",
+    "items": [
+      { "question": "Can you integrate real estate portals?", "answer": "Yes, we integrate major property portals and sync listings, leads, and updates reliably." },
+      { "question": "How do you secure sensitive client data?", "answer": "We implement encryption, role‑based access, audit logs, and strict data retention policies." },
+      { "question": "Will the CRM work for multi‑office teams?", "answer": "Yes, we support territories, hierarchies, and cross‑office collaboration out of the box." },
+      { "question": "Do you migrate data from spreadsheets?", "answer": "We import and validate existing data, de‑duplicate records, and align naming conventions." },
+      { "question": "Do you offer training and support?", "answer": "We provide onboarding, documentation, and ongoing support tailored to your team’s needs." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Empower your brokerage with CRM that accelerates growth and compliance.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

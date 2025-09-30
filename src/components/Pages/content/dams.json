@@ -1,0 +1,179 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "DAMS", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Enterprise-grade DAMS expertise", "iconColor": "#226b6d" },
+    "title": "DAMS",
+    "subtitle": "We build Digital Asset Management Systems that centralize, govern, and accelerate content operations.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Deployments", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Uptime", "icon": "Smile" },
+      { "value": "AES-256", "label": "Security", "icon": "Shield" },
+      { "value": "24/7", "label": "Support", "icon": "Clock" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "subtitle": "Specialists in scalable, secure, and interoperable asset management platforms",
+    "features": [
+      { "icon": "Zap", "title": "Faster Retrieval", "description": "AI tagging, faceted search, and CDN delivery reduce discovery time dramatically." },
+      { "icon": "Shield", "title": "Enterprise Security", "description": "Role policies, encryption, audit trails, and compliance-ready configurations by default." },
+      { "icon": "Handshake", "title": "Seamless Adoption", "description": "Change management, documentation, and collaborative rollout for cross-functional alignment." }
+    ],
+    "stats": [
+      { "value": "3x", "label": "Content Velocity", "icon": "TrendingUp" },
+      { "value": "50%", "label": "Storage Savings", "icon": "Database" },
+      { "value": "0", "label": "Data Breaches", "icon": "Shield" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by global teams managing millions of assets",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["IND"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["UAE"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["CAN"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand security, governance, and integration approaches for enterprise-grade DAMS",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - DAMS",
+    "videoInfo": { "title": "Complete DAMS FAQ", "subtitle": "Security, workflows, and extensibility" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Phase plans for pilots and enterprise rollouts" },
+      { "icon": "Shield", "title": "Security & Compliance", "description": "Encryption, RBAC, and auditability built in" },
+      { "icon": "Handshake", "title": "Integrations", "description": "Connect with CMS, PIM, MAM, and marketing tools" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern DAMS Capabilities",
+    "subtitle": "Nine high-demand solutions powering content lifecycles at scale",
+    "services": [
+      { "name": "Centralized Asset Repository", "suffix": "Core", "description": "Single source of truth with metadata, versions, renditions", "shortDescription": "Unified asset library", "icon": "Database", "features": ["Versioning", "Renditions", "Checksum"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "AI Tagging & Search", "suffix": "Intelligence", "description": "Visual AI generates tags; semantic and faceted search accelerate discovery", "shortDescription": "Faster discovery", "icon": "BrainCircuit", "features": ["Vision AI", "Embeddings", "Facets"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Access Control & Governance", "suffix": "Security", "description": "RBAC, policies, audit logs, and lifecycle retention management", "shortDescription": "Enterprise governance", "icon": "Shield", "features": ["RBAC", "Policies", "Audits"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Brand Portal & Distribution", "suffix": "Portal", "description": "Role-based portals with approvals, collections, and CDN-powered delivery", "shortDescription": "Brand delivery", "icon": "Globe", "features": ["Collections", "Approvals", "CDN"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Workflow & Automation", "suffix": "Processes", "description": "Ingestion, approvals, transformations, and notifications streamlined", "shortDescription": "Automated flows", "icon": "RefreshCcw", "features": ["Ingestion", "Approvals", "Webhooks"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Integrations & APIs", "suffix": "Connectivity", "description": "SDKs and connectors for CMS, PIM, MAM, Adobe, and cloud", "shortDescription": "Extensible connectivity", "icon": "Plug", "features": ["REST/GraphQL", "Webhooks", "SDKs"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Storage Optimization", "suffix": "Cost", "description": "Tiered storage, deduplication, and lifecycle rules reduce TCO", "shortDescription": "Optimize costs", "icon": "Box", "features": ["Tiering", "Deduplication", "ILM"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Analytics & Insights", "suffix": "Performance", "description": "Usage analytics, asset health, and content performance metrics", "shortDescription": "Actionable insights", "icon": "BarChart3", "features": ["Dashboards", "Exports", "Attribution"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Compliance & Legal Hold", "suffix": "Risk", "description": "Retention, holds, and consent tracking for regulated industries", "shortDescription": "Reduce risk", "icon": "FileCode", "features": ["Retention", "Holds", "Consent"], "price": "Custom Pricing", "color": "#ef4444" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Proven stack for secure, scalable media management",
+    "list": ["AWS", "GCP", "S3/Blob", "PostgreSQL", "Elasticsearch", "Kafka", "Redis", "Kubernetes", "Docker", "Python", "Node.js", "TypeScript", "GraphQL", "gRPC", "CDN"],
+    "brandColors": {
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "S3/Blob": "#DD344C",
+      "PostgreSQL": "#336791",
+      "Elasticsearch": "#005571",
+      "Kafka": "#231F20",
+      "Redis": "#DC382D",
+      "Kubernetes": "#326CE5",
+      "Docker": "#2496ED",
+      "Python": "#3776AB",
+      "Node.js": "#339933",
+      "TypeScript": "#3178C6",
+      "GraphQL": "#E10098",
+      "gRPC": "#34A853",
+      "CDN": "#0EA5E9"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Clear phases ensure predictable outcomes and measurable value for your organisation.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We align stakeholders, audit systems, and define measurable outcomes for phased DAMS delivery.", "details": "Workshops, system audit, stakeholder mapping, and measurable goals definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design scalable architectures, data models, and governance aligned with enterprise requirements and risks.", "details": "Solution blueprint, data model, metadata schema, security policies, and rollout plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We prototype interfaces, workflows, and portals ensuring accessible, intuitive experiences for diverse teams.", "details": "UX flows, wireframes, prototypes, design tokens, and usability validation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement services, integrations, and automation with rigorous testing for performance, security, and reliability.", "details": "APIs, services, pipelines, integration tests, performance and security checks.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We orchestrate rollout, enable teams, and monitor adoption with SLAs and continuous improvements.", "details": "Go-live, enablement, SLOs, dashboards, and iterative enhancements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "DAMS Maintenance & Migration",
+    "subtitle": "Keep your platform secure, scalable, and cost-efficient while evolving with business needs.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Dependency and security updates" },
+        { "icon": "Shield", "text": "Hardening and continuous monitoring" },
+        { "icon": "Zap", "text": "Performance and capacity tuning" },
+        { "icon": "Clock", "text": "Monthly reports and SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Storage Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/on-prem replatforming" },
+        { "icon": "Database", "text": "Data and metadata migration" },
+        { "icon": "FileCode", "text": "Connector and CMS migrations" },
+        { "icon": "Shield", "text": "SEO and link integrity preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from DAMS implementations",
+    "defaultReviews": [
+      "Outstanding rollout and measurable value fast.",
+      "Security-first approach with great usability.",
+      "Deep integrations made teams more efficient.",
+      "Excellent support and transparent communication.",
+      "Robust, scalable system handling heavy workloads."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_"
+    ]
+  },
+  "faq": {
+    "title": "DAMS FAQs",
+    "items": [
+      { "question": "What industries benefit most from DAMS?", "answer": "Any content-heavy organization: media, retail, manufacturing, healthcare, education, and public sector." },
+      { "question": "How do you secure sensitive assets?", "answer": "Encryption, RBAC, network controls, audit logs, and compliance-aligned operational practices." },
+      { "question": "Can DAMS integrate with our tools?", "answer": "Yes. We provide APIs and connectors for CMS, PIM, MAM, marketing, and creative suites." },
+      { "question": "What migration support is included?", "answer": "Discovery, mapping, validation, reversible cutovers, and change management documentation." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Reliable",
+    "subtitle": "Transform asset operations with a secure, efficient Digital Asset Management System.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

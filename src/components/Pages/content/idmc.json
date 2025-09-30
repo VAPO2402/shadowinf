@@ -1,0 +1,177 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "IDMC", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Enterprise IDMC specialists", "iconColor": "#226b6d" },
+    "title": "IDMC",
+    "subtitle": "Modernize data management with cloud‑native, AI‑powered, governed and scalable IDMC solutions.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "100+", "label": "IDMC Projects", "icon": "BarChart3" },
+      { "value": "99%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "7 yrs", "label": "Avg Tenure", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose IDMC with us?",
+    "subtitle": "Cloud‑native data management delivered securely, reliably, and at enterprise scale.",
+    "features": [
+      { "icon": "Zap", "title": "Faster Pipelines", "description": "Low‑latency ingestion, orchestration and optimization across hybrid, multi‑cloud environments." },
+      { "icon": "Shield", "title": "Enterprise Security", "description": "Defense‑in‑depth, governance enforcement and continuous posture monitoring." },
+      { "icon": "Handshake", "title": "Partnership First", "description": "Transparent delivery with milestones, ownership and measurable success criteria." }
+    ],
+    "stats": [
+      { "value": "10TB+", "label": "Daily Processed", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Uptime", "icon": "Timer" },
+      { "value": "ISO", "label": "Compliant", "icon": "Shield" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises for governed, reliable data pipelines",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["IND"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["UK"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["UAE"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["CAN"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand IDMC capabilities, security posture, governance, and modernization strategies with this overview",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - IDMC",
+    "videoInfo": { "title": "Complete IDMC FAQ", "subtitle": "Your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Discovery to production deployment timelines" },
+      { "icon": "Shield", "title": "Security", "description": "Controls, encryption and compliance coverage" },
+      { "icon": "Handshake", "title": "Support", "description": "Post‑launch governance and reliability" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "IDMC Services",
+    "subtitle": "Latest, trending and high‑demand IDMC offerings for modern data platforms",
+    "services": [
+      { "name": "Cloud Data Integration", "suffix": "CDI", "description": "Low‑code integration pipelines across SaaS, databases and files", "shortDescription": "Unified integrations", "icon": "Code2", "features": ["Real‑time & batch", "400+ connectors", "Pushdown optimization"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Cloud Application Integration", "suffix": "CAI", "description": "Event‑driven application workflows and APIs", "shortDescription": "Event workflows", "icon": "Server", "features": ["API first", "Orchestration", "Fault tolerance"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Master Data Management", "suffix": "MDM", "description": "Golden records with governance and stewardship", "shortDescription": "Trusted masters", "icon": "Database", "features": ["Match & merge", "Data quality", "Hierarchy management"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Data Quality & Observability", "suffix": "DQ", "description": "Profiling, rules, lineage and proactive monitoring", "shortDescription": "Quality assured", "icon": "Shield", "features": ["Rule engine", "Lineage", "Alerts"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Data Governance & Catalog", "suffix": "CDGC", "description": "Policy management, cataloging and access governance", "shortDescription": "Governed access", "icon": "FileCode", "features": ["Glossary", "Policies", "Classification"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Informatica Cloud Secure Agents", "suffix": "ICSA", "description": "Resilient runtime setup, scaling and lifecycle", "shortDescription": "Hardened runtime", "icon": "Box", "features": ["HA & DR", "Autoscaling", "Secrets management"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "AI/ML Augmented Mapping", "suffix": "CLAIRE", "description": "AI‑assisted mapping, recommendations and automation", "shortDescription": "AI augmentation", "icon": "BrainCircuit", "features": ["Auto‑mapping", "Recommendations", "Anomaly detection"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Data Lakehouse Integration", "suffix": "DLH", "description": "Native integration with Snowflake, Databricks, BigQuery", "shortDescription": "Lakehouse ready", "icon": "Braces", "features": ["ELT/ETL", "CDC", "Optimized loads"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Realtime Streaming & CDC", "suffix": "RT", "description": "Streaming pipelines, CDC and message bus integration", "shortDescription": "Streaming data", "icon": "RefreshCcw", "features": ["Kafka/PubSub", "CDC", "Exactly‑once"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "IDMC ecosystem, cloud platforms and data systems",
+    "list": ["IDMC", "CDI", "CAI", "MDM", "DQ", "CDGC", "Snowflake", "Databricks", "BigQuery", "AWS", "GCP", "Azure", "Kafka", "PostgreSQL", "MongoDB"],
+    "brandColors": {
+      "IDMC": "#226b6d",
+      "CDI": "#0ea5e9",
+      "CAI": "#16a34a",
+      "MDM": "#8b5cf6",
+      "DQ": "#ef4444",
+      "CDGC": "#f59e0b",
+      "Snowflake": "#29B5E8",
+      "Databricks": "#FF3621",
+      "BigQuery": "#4285F4",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Azure": "#0078D4",
+      "Kafka": "#231F20",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A structured, collaborative approach ensuring secure, governed and scalable data outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Clarify objectives, constraints and success metrics; assess sources, domains and governance requirements.", "details": "Stakeholder alignment, source audit, risk baselining.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Architecture & Plan", "description": "Design target architecture, data domains and operating model; define incremental delivery milestones.", "details": "Blueprints, backlogs, security controls, rollout plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Build & Integrate", "description": "Implement pipelines, quality checks and governance; integrate applications, APIs and lakehouse systems.", "details": "Pipelines, rules, catalogs, automation.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "04", "title": "Validate & Harden", "description": "Perform functional, performance and security testing; stabilize workloads and optimize platform reliability.", "details": "Perf tests, lineage, observability, SLOs.", "duration": "2-4 weeks", "icon": "Shield" },
+      { "step": "05", "title": "Launch & Operate", "description": "Enable production operations with monitoring, alerting, stewardship, reliability engineering and continuous improvement cycles.", "details": "Runbooks, SLAs, governance, training.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "IDMC Operations & Migration",
+    "subtitle": "Keep platforms secure, compliant and efficient. Replatform or migrate with zero data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Managed Operations",
+      "description": "Governed operations with proactive monitoring and improvements.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Policy and access governance" },
+        { "icon": "Shield", "text": "Security hardening and audits" },
+        { "icon": "Zap", "text": "Performance tuning and cost control" },
+        { "icon": "Clock", "text": "SLA reporting and stewardship" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Migration & Replatforming",
+      "description": "Move across clouds or stacks with validated, reversible plans.",
+      "features": [
+        { "icon": "Server", "text": "Secure agent deployment strategies" },
+        { "icon": "Database", "text": "Zero‑loss data movement and CDC" },
+        { "icon": "FileCode", "text": "Policy and metadata preservation" },
+        { "icon": "Shield", "text": "Compliance and lineage continuity" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About IDMC Ops & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from regulated, data‑driven enterprises",
+    "defaultReviews": [
+      "Reliable delivery with measurable impact.",
+      "Secure, compliant and well‑governed outcomes.",
+      "Great communication and ownership.",
+      "Modernized platforms without disruption.",
+      "Performance and cost significantly improved."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1"
+    ]
+  },
+  "faq": {
+    "title": "IDMC FAQs",
+    "items": [
+      { "question": "What is IDMC?", "answer": "Intelligent Data Management Cloud by Informatica for integration, governance, quality and more." },
+      { "question": "Do you handle governance?", "answer": "Yes, end‑to‑end governance including policies, lineage, stewardship and role‑based access." },
+      { "question": "Which clouds are supported?", "answer": "AWS, Azure and GCP along with leading lakehouse systems like Snowflake and Databricks." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Accelerate trusted data with IDMC—secure, governed and future‑ready.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

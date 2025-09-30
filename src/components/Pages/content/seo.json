@@ -1,0 +1,181 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "SEO", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning SEO team", "iconColor": "#226b6d" },
+    "title": "Search Engine Optimization",
+    "subtitle": "We grow qualified traffic and conversions through technical excellence and content strategy.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200%", "label": "Avg Traffic Growth", "icon": "BarChart3" },
+      { "value": "#1-3", "label": "Top Rankings", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our SEO?",
+    "subtitle": "We blend technical depth with strategic content to deliver outcomes",
+    "features": [
+      { "icon": "Zap", "title": "Technical Excellence", "description": "Fix crawl issues, improve CWV, and strengthen site architecture." },
+      { "icon": "Shield", "title": "Risk-Free Methods", "description": "Ethical strategies focused on durable, algorithm-resilient results." },
+      { "icon": "Handshake", "title": "Transparent Partnership", "description": "Clear roadmaps, weekly updates, and measurable business impact." }
+    ],
+    "stats": [
+      { "value": "120+", "label": "Websites Optimized", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we plan, execute, and measure SEO for sustainable growth",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - SEO Program",
+    "videoInfo": { "title": "Complete SEO FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Milestones from audit to ranking wins" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Content, links and technical checks" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Reporting, reviews and optimization" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "SEO Services",
+    "subtitle": "Nine in-demand services aligned to today’s search landscape",
+    "services": [
+      { "name": "Technical SEO", "suffix": "Audits", "description": "Deep audits covering crawl, index, CWV and architecture", "shortDescription": "Technical site audits", "icon": "Server", "features": ["Crawl & index optimization", "Core Web Vitals fixes", "Architecture & internal links"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "On-Page SEO", "suffix": "Optimization", "description": "Intent‑matched optimization for pages, templates and components", "shortDescription": "On-page optimization", "icon": "FileCode", "features": ["Metadata & headings", "Schema markup", "Content structure"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Content Strategy", "suffix": "Growth", "description": "Topic clusters, editorial calendar and revenue‑led briefs", "shortDescription": "Content strategy", "icon": "Lightbulb", "features": ["Keyword research", "Topical maps", "Conversion content"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Link Building", "suffix": "Authority", "description": "White‑hat outreach for relevant, authoritative backlinks", "shortDescription": "Authority building", "icon": "Handshake", "features": ["Digital PR", "Guest posting", "Resource link outreach"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Local SEO", "suffix": "Visibility", "description": "Dominate maps and local packs for service areas", "shortDescription": "Local pack domination", "icon": "MapPin", "features": ["GMB optimization", "NAP consistency", "Location pages"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Ecommerce SEO", "suffix": "Revenue", "description": "Scale organic sales for large catalogs and variants", "shortDescription": "Store growth", "icon": "ShoppingBag", "features": ["Faceted navigation", "Product schema", "Collection optimization"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "International SEO", "suffix": "Expansion", "description": "Structure multi‑region sites with correct hreflang and targeting", "shortDescription": "Global targeting", "icon": "Globe", "features": ["Hreflang mapping", "CDN & geo targeting", "Market research"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "App Store Optimization", "suffix": "ASO", "description": "Improve visibility and conversions on iOS and Android stores", "shortDescription": "ASO for apps", "icon": "Smartphone", "features": ["Keyword targeting", "Screenshots & video", "A/B testing"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Analytics & Reporting", "suffix": "GA4/Looker", "description": "Dashboards tracking rankings, traffic and revenue metrics", "shortDescription": "Performance reporting", "icon": "BarChart3", "features": ["GA4 & GSC", "Looker Studio", "Attribution setup"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern SEO toolkit for modern challenges",
+    "list": ["Google Search Console", "GA4", "Screaming Frog", "Ahrefs", "Semrush", "Looker Studio", "PageSpeed Insights", "Cloudflare", "Tag Manager", "BigQuery"],
+    "brandColors": {
+      "Google Search Console": "#34A853",
+      "GA4": "#F9AB00",
+      "Screaming Frog": "#69BD45",
+      "Ahrefs": "#006CD8",
+      "Semrush": "#FF642D",
+      "Looker Studio": "#1A73E8",
+      "PageSpeed Insights": "#4285F4",
+      "Cloudflare": "#F48120",
+      "Tag Manager": "#1A73E8",
+      "BigQuery": "#4285F4"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A systematic, collaborative approach that turns search intent into measurable growth.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Audit", "description": "We analyze website, competitors and goals to define performance opportunities clearly today.", "details": "Technical, content and backlink audits with benchmark reporting and roadmap.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Strategy & Planning", "description": "We create prioritized initiatives, timelines and KPIs for sustainable ranking growth targets.", "details": "Keyword research, topical maps, architecture planning and content workflows.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Implementation & Content", "description": "We execute technical fixes and publish optimized content that matches search intent.", "details": "On-page optimization, schema, templates, internal links and editorial briefs.", "duration": "2-6 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Authority & Optimization", "description": "We build relevant authority and iterate based on data from analytics and tools.", "details": "White‑hat outreach, digital PR, testing and continuous improvements.", "duration": "Ongoing", "icon": "Handshake" },
+      { "step": "05", "title": "Reporting & Scale", "description": "We review outcomes, refine strategy and scale programs that deliver revenue reliably.", "details": "Dashboards, stakeholder reviews and quarterly planning.", "duration": "Monthly", "icon": "BarChart3" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "SEO Maintenance & Migrations",
+    "subtitle": "Maintain gains and migrate platforms without losing rankings or critical traffic.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive monitoring and optimization to sustain performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Monthly audits and issue remediation" },
+        { "icon": "Shield", "text": "Algorithm‑safe, compliant practices" },
+        { "icon": "Zap", "text": "Core Web Vitals and performance tuning" },
+        { "icon": "Clock", "text": "Regular reporting and reviews" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "SEO‑Safe Migrations",
+      "description": "Plan, test and execute with redirects and parity checks.",
+      "features": [
+        { "icon": "Server", "text": "Infrastructure or CMS replatforming" },
+        { "icon": "Database", "text": "URL mapping and content parity" },
+        { "icon": "FileCode", "text": "Schema and metadata preservation" },
+        { "icon": "Shield", "text": "Monitoring and rollback plans" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About SEO Programs", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from organic growth programs",
+    "defaultReviews": [
+      "Traffic increased and qualified leads followed quickly.",
+      "Professional reporting, transparent process and real results.",
+      "Technical fixes that finally moved our rankings.",
+      "Content strategy that actually drives conversions.",
+      "Reliable partner focused on long-term outcomes."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "SEO FAQs",
+    "items": [
+      { "question": "How long does SEO take?", "answer": "Meaningful results typically appear within three to six months depending on competition and starting point." },
+      { "question": "Do you follow Google guidelines?", "answer": "Yes. We use ethical methods aligned with Google’s guidelines to ensure durable results." },
+      { "question": "What will you need from us?", "answer": "Access to analytics, CMS and stakeholders for reviews, plus timely feedback for content approvals." },
+      { "question": "Can you help with migrations?", "answer": "Absolutely. We plan redirects, test parity and monitor post‑launch to protect rankings." },
+      { "question": "How do you report success?", "answer": "Dashboards tracking rankings, traffic, conversions and revenue where applicable." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Grow Organic",
+    "titleHighlight": "Traffic",
+    "subtitle": "Increase visibility, engagement and conversions with a resilient SEO strategy.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

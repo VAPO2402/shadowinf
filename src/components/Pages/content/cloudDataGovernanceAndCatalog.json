@@ -1,0 +1,179 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Cloud Data Governance and Catalog", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Trusted governance & catalog experts", "iconColor": "#226b6d" },
+    "title": "Cloud Data Governance and Catalog",
+    "subtitle": "Establish trust, visibility, and control across data estates with automated cloud governance.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "250+", "label": "Governed Domains", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Policy Compliance", "icon": "Shield" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our governance practice?",
+    "subtitle": "We operationalize policies with automation, lineage, and measurable data trust",
+    "features": [
+      { "icon": "Network", "title": "End‑to‑End Lineage", "description": "Capture technical and business lineage across pipelines, warehouses, and BI tools." },
+      { "icon": "Shield", "title": "Policy Automation", "description": "Apply access controls, PII masking, and retention with rules and workflows." },
+      { "icon": "KeyRound", "title": "Federated Stewardship", "description": "Role‑based stewardship, approvals, and audits with collaborative experiences." }
+    ],
+    "stats": [
+      { "value": "10x", "label": "Faster Discovery", "icon": "Zap" },
+      { "value": "70%", "label": "Manual Effort Saved", "icon": "Timer" },
+      { "value": "100%", "label": "Critical Data Covered", "icon": "Star" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises modernizing data governance on cloud",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand policies, lineage, and catalog adoption with our detailed walkthrough",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Cloud Data Governance and Catalog",
+    "videoInfo": { "title": "Governance FAQ", "subtitle": "Your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Program Timelines", "description": "Phase‑wise rollout and stakeholder engagement" },
+      { "icon": "Shield", "title": "Controls & Audits", "description": "Security, compliance, and audit readiness" },
+      { "icon": "Handshake", "title": "Adoption", "description": "Driving stewardship and business buy‑in" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "Cloud Governance Services",
+    "subtitle": "Latest, trending, and high‑demand services for governed, discoverable, compliant data",
+    "services": [
+      { "name": "Enterprise Data Catalog", "suffix": "Metadata", "description": "Centralized catalog with automated harvesting and business glossary", "shortDescription": "Automated data catalog", "icon": "BookOpen", "features": ["Connectors & scanners", "Business glossary", "Search & ratings"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "End‑to‑End Data Lineage", "suffix": "Lineage", "description": "Column‑level lineage across ETL, lakehouse, warehouse, and BI", "shortDescription": "Technical & business lineage", "icon": "Network", "features": ["ETL & SQL parsing", "Impact analysis", "Visual graphs"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Policy & Access Management", "suffix": "Controls", "description": "Centralized policies for access, masking, and retention across platforms", "shortDescription": "Unified policy engine", "icon": "KeyRound", "features": ["ABAC/RBAC", "PII masking", "Retention & legal hold"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Data Quality & Observability", "suffix": "Trust", "description": "Rules, thresholds, and monitoring with SLAs and ownership", "shortDescription": "Continuous data trust", "icon": "CheckCircle", "features": ["Profiling & rules", "DQ dashboards", "Alerts & SLAs"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Cloud Privacy & Compliance", "suffix": "GRC", "description": "GDPR/CCPA alignment, consent, and audit reporting on cloud", "shortDescription": "Privacy & regulatory", "icon": "Shield", "features": ["Consent & purpose", "Audit trails", "Evidence readiness"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Glossary & Stewardship", "suffix": "Adoption", "description": "Business glossary with roles, approvals, and stewardship workflows", "shortDescription": "Federated stewardship", "icon": "Users", "features": ["Roles & ownership", "Approvals & tasks", "Term lifecycle"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Cloud Data Catalog UX", "suffix": "Enablement", "description": "Tailored search, collections, and curation for analysts and engineers", "shortDescription": "Catalog experience", "icon": "Layers", "features": ["Collections & tags", "Saved queries", "Curation tooling"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Platform Integrations", "suffix": "Connect", "description": "Snowflake, Databricks, BigQuery, Redshift, Power BI, Tableau", "shortDescription": "Cloud & BI integrations", "icon": "Server", "features": ["Warehouses & lakes", "ETL/ELT tools", "BI connectors"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Governance Operating Model", "suffix": "Strategy", "description": "Target operating model, KPIs, and governance council setup", "shortDescription": "Program strategy", "icon": "Braces", "features": ["KPIs & scorecards", "Council & roles", "Roadmaps"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern data stack for governed analytics",
+    "list": ["Snowflake", "Databricks", "BigQuery", "Redshift", "AWS", "GCP", "Azure", "Apache Atlas", "Collibra", "Informatica", "OpenLineage", "Great Expectations", "dbt", "Airflow", "Git"],
+    "brandColors": {
+      "Snowflake": "#29B5E8",
+      "Databricks": "#FF3621",
+      "BigQuery": "#4285F4",
+      "Redshift": "#205493",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Azure": "#0078D4",
+      "Apache Atlas": "#4B5563",
+      "Collibra": "#58B957",
+      "Informatica": "#FF4D00",
+      "OpenLineage": "#0C344B",
+      "Great Expectations": "#0EA5E9",
+      "dbt": "#FF694B",
+      "Airflow": "#17A2B8",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A structured approach aligning governance goals with measurable business outcomes.",
+    "steps": [
+      { "step": "01", "title": "Assess & Discover", "description": "We profile data, map lineage, and assess policies against clearly defined business objectives.", "details": "Stakeholder interviews, platform discovery, policy and lineage assessment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Design Operating Model", "description": "Define roles, ownership, workflows, and KPIs enabling sustainable governance adoption across teams and platforms.", "details": "RACI, stewardship model, workflows, scorecards and SLAs.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Enable Catalog & Lineage", "description": "Implement harvesting, glossary, and column‑level lineage across prioritized data products with validation and monitoring.", "details": "Connectors, scanners, term curation, lineage ingestion and validation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Automate Policies", "description": "Roll out unified access, masking, and retention policies with approvals, audits, and continuous conformance checks.", "details": "ABAC/RBAC, masking policies, retention and audit logging.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Adopt & Iterate", "description": "Drive usage with enablement, dashboards, iterative improvements, and governance council cadences ensuring measurable outcomes.", "details": "Training, catalogs UX, adoption levers, program governance and improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Governance Operations & Migration",
+    "subtitle": "Keep policies enforced, lineage fresh, and catalogs accurate across evolving platforms.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Governance Ops",
+      "description": "Ongoing curation, policy tuning, and lineage refresh across environments.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Weekly scans & lineage refresh" },
+        { "icon": "Shield", "text": "Policy drift detection & fixes" },
+        { "icon": "Zap", "text": "Performance & SLA tracking" },
+        { "icon": "Clock", "text": "Monthly reports & council updates" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Migration",
+      "description": "Replatform catalogs, policies, and lineage with validated cutovers.",
+      "features": [
+        { "icon": "Server", "text": "Warehouse/lake migration planning" },
+        { "icon": "Database", "text": "Metadata & lineage transfer" },
+        { "icon": "FileCode", "text": "Policy mapping & testing" },
+        { "icon": "Shield", "text": "Compliance preserved end‑to‑end" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Operations & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from governed data programs",
+    "defaultReviews": [
+      "Outstanding enablement and measurable governance outcomes.",
+      "Automated lineage delivered clarity across teams.",
+      "Policies enforced consistently across platforms.",
+      "Catalog adoption exceeded expectations.",
+      "Great collaboration and transparent delivery."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Cloud Data Governance & Catalog FAQs",
+    "items": [
+      { "question": "What is cloud data governance?", "answer": "It defines roles, policies, processes, and controls ensuring trusted, compliant, and usable data." },
+      { "question": "How does a data catalog help?", "answer": "It centralizes metadata, improves discovery, captures lineage, and drives data product adoption." },
+      { "question": "Which platforms do you support?", "answer": "Snowflake, Databricks, BigQuery, Redshift, Power BI, Tableau, and more." },
+      { "question": "Can you automate policies?", "answer": "Yes, we implement access, masking, and retention with approvals and detailed audits." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale governance?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Establish Data",
+    "titleHighlight": "Trust at Scale",
+    "subtitle": "Operationalize governance and catalog for faster insights and confident decisions.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

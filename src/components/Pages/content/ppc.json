@@ -1,0 +1,182 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "PPC", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Performance-first PPC specialists", "iconColor": "#226b6d" },
+    "title": "Pay Per Click (PPC)",
+    "subtitle": "We run high-intent campaigns that convert reliably while maximizing return on ad spend.",
+    "primaryButton": { "text": "Launch Your Campaign", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "See Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200%+", "label": "Avg ROAS Lift", "icon": "BarChart3" },
+      { "value": "98%", "label": "Retention", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We are data-driven PPC partners focused on measurable growth",
+    "features": [
+      { "icon": "Zap", "title": "Rapid Testing", "description": "Aggressive experimentation to identify winners and scale efficiently." },
+      { "icon": "Shield", "title": "Brand Safe", "description": "Tight controls and negative lists protect spend and reputation." },
+      { "icon": "Handshake", "title": "Aligned Goals", "description": "Transparent reporting, weekly syncs, and shared KPIs that matter." }
+    ],
+    "stats": [
+      { "value": "7+", "label": "Ad Platforms", "icon": "BarChart3" },
+      { "value": "50%+", "label": "CPL Reduction", "icon": "Smile" },
+      { "value": "<30d", "label": "Time To Value", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we plan, launch, and optimize PPC campaigns across channels",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - PPC Campaigns",
+    "videoInfo": { "title": "Complete PPC FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Roadmap from discovery to scale up" },
+      { "icon": "Shield", "title": "Quality Controls", "description": "Brand safety and policy compliance" },
+      { "icon": "Handshake", "title": "Collaboration", "description": "Reporting cadence and shared KPIs" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Run", "iconColor": "#10b981" },
+    "title": "Modern PPC Services",
+    "subtitle": "Performance-focused campaigns tailored to intent, funnel stage, and business goals",
+    "services": [
+      { "name": "Google Search Ads", "suffix": "Core", "description": "Capture high-intent queries with tightly themed, relevant ad groups.", "shortDescription": "High-intent search capture", "icon": "Code2", "features": ["SKAG / STAG setup", "Exact/Phrase structure", "QA & negatives"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Google Performance Max", "suffix": "AI Mix", "description": "Leverage Google AI to extend reach while maintaining profitable CPA.", "shortDescription": "Profitable PMax scaling", "icon": "Server", "features": ["Asset groups", "Signals & audience", "Budget control"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Display Remarketing", "suffix": "Retargeting", "description": "Bring back engaged visitors with sequenced, context-aware creatives.", "shortDescription": "Smart remarketing", "icon": "BrainCircuit", "features": ["Audience lists", "Frequency caps", "Exclusions"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "YouTube Ads", "suffix": "Video", "description": "Reach, educate, and convert with targeted in-stream and discovery formats.", "shortDescription": "Targeted video reach", "icon": "Play", "features": ["In-stream / discovery", "Hooks & CTAs", "Lift studies"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Microsoft Ads", "suffix": "Search", "description": "Unlock incremental search volume with Bing’s high-value audience.", "shortDescription": "Incremental search volume", "icon": "Blocks", "features": ["Import & adapt", "Audience targeting", "Scripts"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Shopping Ads", "suffix": "eCommerce", "description": "Optimize feeds and bidding to maximize revenue and ROAS.", "shortDescription": "High-ROAS shopping", "icon": "ShoppingBag", "features": ["Feed hygiene", "Smart bidding", "Conversion value"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Landing Page CRO", "suffix": "Conversion", "description": "Test messaging, UX, and offers to systematically lift conversion rates.", "shortDescription": "Systematic CRO", "icon": "Box", "features": ["A/B testing", "Analytics & heatmaps", "Messaging"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Lead Gen Funnels", "suffix": "Acquisition", "description": "Build and optimize full-funnel systems that reduce CPL sustainably.", "shortDescription": "Full-funnel lead gen", "icon": "FileCode", "features": ["Forms & CRM", "Qualification", "Follow-ups"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Analytics & Tracking", "suffix": "Attribution", "description": "Implement accurate tracking to guide bids and budget decisions.", "shortDescription": "Accurate attribution", "icon": "Database", "features": ["GA4 & GTM", "Offline conversions", "Call tracking"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern stack for precise measurement and optimization",
+    "list": ["GA4", "GTM", "Google Ads", "Microsoft Ads", "Looker Studio", "BigQuery", "Meta Pixel", "Floodlight", "Segment", "Zapier", "HubSpot", "Salesforce"],
+    "brandColors": {
+      "GA4": "#F9AB00",
+      "GTM": "#1A73E8",
+      "Google Ads": "#4285F4",
+      "Microsoft Ads": "#00A4EF",
+      "Looker Studio": "#1A73E8",
+      "BigQuery": "#4285F4",
+      "Meta Pixel": "#0866FF",
+      "Floodlight": "#34A853",
+      "Segment": "#33D9A1",
+      "Zapier": "#FF4F00",
+      "HubSpot": "#FF7A59",
+      "Salesforce": "#00A1E0"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative, iterative approach that scales winning PPC strategies efficiently.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Goals", "description": "We align objectives, audiences, constraints, and success metrics to guide campaign decisions.", "details": "Stakeholder inputs, ICP review, budget and timelines.", "duration": "1 week", "icon": "Users" },
+      { "step": "02", "title": "Research & Structure", "description": "We build keyword maps, audiences, and account structure for precise intent targeting and control.", "details": "Query themes, negatives, audiences, naming conventions.", "duration": "1-2 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Creatives & Tracking", "description": "We craft compelling ad variants and implement reliable tracking to measure true performance.", "details": "Ad copy, assets, GA4, tags, offline conversions.", "duration": "1-2 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Launch & Learn", "description": "We launch safely, monitor closely, and validate early signals before scaling budgets confidently.", "details": "Phased launch, QA, early optimizations, pacing.", "duration": "2-4 weeks", "icon": "Code" },
+      { "step": "05", "title": "Scale & Optimize", "description": "We iterate bids, audiences, assets, and funnels for durable improvements at efficient CPA.", "details": "Bid strategies, tests, CRO, budget reallocations.", "duration": "Ongoing", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Campaign Maintenance & Migration",
+    "subtitle": "Keep accounts clean, compliant, and performant. Migrate platforms without losing learnings.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Optimization",
+      "description": "Proactive audits and enhancements to sustain performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Search terms & negatives upkeep" },
+        { "icon": "Shield", "text": "Policy compliance & account health" },
+        { "icon": "Zap", "text": "Bid strategy and budget tuning" },
+        { "icon": "Clock", "text": "Monthly reporting & reviews" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Migration",
+      "description": "Move safely between systems with metrics continuity.",
+      "features": [
+        { "icon": "Server", "text": "Account mapping and import plans" },
+        { "icon": "Database", "text": "Historical data preservation" },
+        { "icon": "FileCode", "text": "Tagging and conversion parity" },
+        { "icon": "Shield", "text": "Redirects and policy checks" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About PPC Management", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "PPC FAQs",
+    "items": [
+      { "question": "How soon can PPC show results?", "answer": "Most accounts show meaningful signal within weeks; stable optimizations follow after enough data." },
+      { "question": "What budgets do you work with?", "answer": "We manage lean pilots to multi-geography scale. Strategy adapts to budget and goals." },
+      { "question": "Do you set up tracking?", "answer": "Yes, we implement GA4, GTM, conversion tags, and offline imports where applicable." },
+      { "question": "Which platforms do you support?", "answer": "Primarily Google and Microsoft Ads, plus YouTube, and remarketing channels." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let’s Grow With PPC",
+    "titleHighlight": "Profitably",
+    "subtitle": "Launch precise, accountable campaigns that compound results month after month.",
+    "primaryButton": { "text": "Get A Campaign Plan", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

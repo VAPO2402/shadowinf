@@ -1,0 +1,184 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "SCM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Truck", "text": "Enterprise-grade supply chain solutions", "iconColor": "#226b6d" },
+    "title": "SCM",
+    "subtitle": "Optimize sourcing, production, logistics, and fulfillment with data-driven supply chain orchestration.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "99.5%", "label": "On-time Delivery", "icon": "Clock" },
+      { "value": "30%", "label": "Inventory Savings", "icon": "BarChart3" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" },
+      { "value": "50+", "label": "Integrations", "icon": "Server" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "subtitle": "Resilient, transparent, and efficient supply chains built end-to-end",
+    "features": [
+      { "icon": "Workflow", "title": "End-to-End Visibility", "description": "Real-time tracking from suppliers to customers with proactive alerts and analytics." },
+      { "icon": "Shield", "title": "Operational Resilience", "description": "Risk-aware planning, redundancy, and compliance across global operations and partners." },
+      { "icon": "Handshake", "title": "Collaborative Execution", "description": "Integrated supplier, logistics, and warehouse coordination improving cycle times significantly." }
+    ],
+    "stats": [
+      { "value": "40%", "label": "Faster Cycles", "icon": "Zap" },
+      { "value": "-25%", "label": "Stockouts", "icon": "Timer" },
+      { "value": "+18%", "label": "Fill Rate", "icon": "Smile" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by innovators across manufacturing, retail, and logistics",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["IND"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["UAE"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["SGP"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["UK"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our approach to planning, operations, and continuous optimization for supply chains",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Supply Chain Management",
+    "videoInfo": { "title": "Complete SCM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Lead Times", "description": "How we reduce variability and improve predictability" },
+      { "icon": "Shield", "title": "Compliance", "description": "Our quality, safety, and regulatory standards" },
+      { "icon": "Handshake", "title": "Partners", "description": "How we collaborate with suppliers and carriers" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "Supply Chain Services",
+    "subtitle": "Latest, trending, and high-demand SCM services accelerating operational excellence",
+    "services": [
+      { "name": "Demand Forecasting", "suffix": "AI", "description": "ML-driven demand sensing using internal and external signals", "shortDescription": "AI demand sensing", "icon": "BrainCircuit", "features": ["Time-series models", "Causal features", "Forecast explainability"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Inventory Optimization", "suffix": "Planning", "description": "Right-size stock across network with multi-echelon optimization", "shortDescription": "MEIO optimization", "icon": "Boxes", "features": ["Safety stock", "Reorder policies", "Service levels"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "S&OP Orchestration", "suffix": "Process", "description": "Unify demand, supply, finance with collaborative workflows", "shortDescription": "S&OP governance", "icon": "Workflow", "features": ["Scenario planning", "Consensus cycles", "KPIs dashboard"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Supplier Management", "suffix": "SRM", "description": "Qualify, onboard, and score suppliers with performance metrics", "shortDescription": "SRM platform", "icon": "Handshake", "features": ["Onboarding", "Scorecards", "Risk monitoring"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Procure-to-Pay", "suffix": "Automation", "description": "Digitize RFQs, PO approvals, and invoicing with audit trails", "shortDescription": "P2P automation", "icon": "FileCode", "features": ["RFQ/PO", "3-way match", "Compliance"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Production Planning", "suffix": "APS", "description": "Constrained scheduling and capacity planning for factories", "shortDescription": "APS scheduling", "icon": "Server", "features": ["Finite capacity", "What-if", "Heuristics"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Warehouse Management", "suffix": "WMS", "description": "Inbound, picking, and outbound with labor and slotting optimization", "shortDescription": "WMS execution", "icon": "PackageSearch", "features": ["Putaway", "Wave picking", "Billing"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Transportation Management", "suffix": "TMS", "description": "Route optimization, carrier selection, and freight audit & pay", "shortDescription": "TMS optimization", "icon": "Truck", "features": ["Load planning", "Tendering", "Track & trace"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Control Tower", "suffix": "Visibility", "description": "Cross-network visibility with alerts, exceptions, and collaboration", "shortDescription": "SC control tower", "icon": "Globe", "features": ["ETA predictions", "Exceptions", "Chat & workflows"], "price": "Custom Pricing", "color": "#8b5cf6" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack powering intelligent supply chains",
+    "list": ["Python", "PostgreSQL", "MongoDB", "AWS", "Kafka", "Airflow", "dbt", "Tableau", "Power BI", "Docker", "Kubernetes", "Google Cloud", "Git"],
+    "brandColors": {
+      "Python": "#3776AB",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "Kafka": "#000000",
+      "Airflow": "#017CEE",
+      "dbt": "#FF694B",
+      "Tableau": "#E8762C",
+      "Power BI": "#F2C811",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Structured collaboration delivering measurable supply chain improvements quickly and reliably.",
+    "steps": [
+      { "step": "01", "title": "Assessment & Strategy", "description": "We map your supply chain, identify bottlenecks, and prioritize initiatives with stakeholders.", "details": "Stakeholder interviews, maturity assessment, KPI baseline, roadmap definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Design & Architecture", "description": "We blueprint data flows, processes, and integrations supporting your objectives and constraints.", "details": "Process mapping, data models, interface specs, capacity and risk considerations.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Implementation & Enablement", "description": "We configure systems, integrate partners, and train teams for sustainable operational adoption.", "details": "Configuration, integration, data quality, training, change management, documentation.", "duration": "2-6 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Validation & Optimization", "description": "We test scenarios, validate KPIs, and tune parameters to improve reliability and performance.", "details": "UAT, scenario tests, KPI validation, parameter tuning, resilience improvements.", "duration": "2-4 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We deploy with monitoring, alerts, and SLAs ensuring continuity and continuous improvements.", "details": "Cutover, runbooks, support, enhancements, quarterly optimization cycles.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "SCM Maintenance & Migration",
+    "subtitle": "Keep platforms secure, compliant, and optimized while migrating with minimal disruption and risk.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Security, patches, and performance monitoring" },
+        { "icon": "Shield", "text": "Compliance and audit controls maintained" },
+        { "icon": "Zap", "text": "Performance tuning and capacity planning" },
+        { "icon": "Clock", "text": "Monthly reports and SLA-backed support" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Data Migration",
+      "description": "Plan and execute migrations with data integrity and continuity preserved.",
+      "features": [
+        { "icon": "Server", "text": "Cloud, hybrid, or on-prem transitions" },
+        { "icon": "Database", "text": "Zero-loss data migration and validation" },
+        { "icon": "FileCode", "text": "System integrations and interface rewiring" },
+        { "icon": "Shield", "text": "Governance, risk, and compliance retained" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from resilient supply chains",
+    "defaultReviews": [
+      "Improved on-time delivery and reduced expedites.",
+      "Stabilized inventory with better visibility.",
+      "Streamlined operations across multiple sites.",
+      "Enhanced planning accuracy and collaboration.",
+      "Great team, responsive and results-focused."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "SCM FAQs",
+    "items": [
+      { "question": "What SCM platforms do you support?", "answer": "We work across leading platforms and custom solutions, integrating with ERPs, WMS, and TMS." },
+      { "question": "How long does implementation take?", "answer": "Timelines vary by scope; typical engagements range from four to twelve weeks post assessment." },
+      { "question": "Do you handle change management?", "answer": "Yes, we include training, documentation, and adoption programs ensuring sustained operational success." },
+      { "question": "Can you integrate with our partners?", "answer": "We integrate suppliers, carriers, and 3PLs via APIs, EDI, and secure data pipelines." },
+      { "question": "Do you provide ongoing support?", "answer": "Yes, with SLAs, monitoring, and optimization cycles for continuous performance improvements." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Resilient",
+    "subtitle": "Transform your supply chain into a strategic advantage with measurable outcomes.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

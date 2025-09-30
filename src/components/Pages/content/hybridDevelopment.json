@@ -1,0 +1,185 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Hybrid Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning hybrid app team", "iconColor": "#226b6d" },
+    "title": "Hybrid Development",
+    "subtitle": "Build once, deploy everywhere. Stunning, performant apps for iOS, Android, and web.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Mobile Apps", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose hybrid?",
+    "subtitle": "Faster delivery, unified codebase, native-like performance across platforms",
+    "features": [
+      { "icon": "Zap", "title": "Native-Like Speed", "description": "Optimized rendering, minimal bridges, and hardware acceleration for buttery experiences." },
+      { "icon": "Shield", "title": "Secure by Design", "description": "Hardened storage, auth best practices, and secure API communication end-to-end." },
+      { "icon": "Handshake", "title": "Business Focused", "description": "Transparent sprints, stakeholder demos, and measurable outcomes every release." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Apps Delivered", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch our guide covering hybrid stacks, performance, and publishing workflows",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Hybrid Development",
+    "videoInfo": { "title": "Complete Hybrid FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Discovery to app store release milestones" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Device matrix, automation, and release checks" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "SLA, hotfixes, and play store policies" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Hybrid App Services",
+    "subtitle": "Cross-platform apps with native performance, shared code, and faster time-to-market",
+    "services": [
+      { "name": "React Native", "suffix": "Apps", "description": "High-quality React Native apps for iOS and Android", "shortDescription": "React Native apps", "icon": "Smartphone", "features": ["Reusable components", "Native modules", "TypeScript"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Flutter", "suffix": "Apps", "description": "Beautiful multi-platform apps powered by Flutter", "shortDescription": "Flutter development", "icon": "Code2", "features": ["Material/Cupertino", "State management", "Animations"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Ionic / Capacitor", "suffix": "Apps", "description": "Enterprise-grade hybrid apps with Capacitor plugins", "shortDescription": "Ionic & Capacitor", "icon": "Box", "features": ["Capacitor plugins", "Angular/React/Vue", "Offline first"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Progressive Web Apps", "suffix": "PWA", "description": "Installable PWAs with offline support and push", "shortDescription": "Advanced PWAs", "icon": "Globe", "features": ["Service workers", "Web Push", "Add to Home"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Hybrid eCommerce", "suffix": "Solutions", "description": "Shop experiences across mobile and web channels", "shortDescription": "Hybrid commerce", "icon": "ShoppingBag", "features": ["Headless cart", "Payments", "Analytics"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "API & BFF Layer", "suffix": "Integration", "description": "Robust APIs and BFF tailored for mobile", "shortDescription": "Mobile-first APIs", "icon": "Server", "features": ["REST/GraphQL", "Auth & caching", "Observability"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Cross-platform UI/UX", "suffix": "Design", "description": "Unified design systems for consistent experiences", "shortDescription": "UI/UX systems", "icon": "Palette", "features": ["Design system", "Prototyping", "Usability tests"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "CI/CD & Release", "suffix": "Automation", "description": "App store pipelines, signing, and releases", "shortDescription": "Release automation", "icon": "Rocket", "features": ["Fastlane", "EAS/Bitrise", "Code signing"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Maintenance & Performance", "suffix": "Care", "description": "Monitoring, updates, and continuous optimization", "shortDescription": "Care & tuning", "icon": "Wrench", "features": ["Sentry/Crashlytics", "Profiling", "Upgrades"], "price": "Custom Pricing", "color": "#2563eb" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern hybrid stack for modern apps",
+    "list": ["React Native", "Flutter", "Ionic", "Capacitor", "TypeScript", "Redux/Zustand", "Node.js", "GraphQL", "REST", "Firebase", "Supabase", "AWS", "GCP", "Docker", "Git"],
+    "brandColors": {
+      "React Native": "#61DAFB",
+      "Flutter": "#02569B",
+      "Ionic": "#3880FF",
+      "Capacitor": "#119EFF",
+      "TypeScript": "#3178C6",
+      "Redux/Zustand": "#764ABC",
+      "Node.js": "#43853D",
+      "GraphQL": "#E10098",
+      "REST": "#14B8A6",
+      "Firebase": "#FFCA28",
+      "Supabase": "#3ECF8E",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Docker": "#2496ED",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A pragmatic, collaborative flow delivering reliable hybrid applications on predictable schedules.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Clarify goals, user needs, and constraints to shape a feasible hybrid strategy.", "details": "Stakeholder interviews, market research, technical feasibility, and success metrics definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Define architecture, dependencies, and roadmap aligning capabilities with clear, trackable delivery milestones.", "details": "Information architecture, platform targets, roadmap planning, and risk mitigation plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Craft cohesive cross-platform interfaces prioritizing usability, accessibility, clarity, and rigorous brand consistency across devices.", "details": "UI/UX design, interaction prototypes, design system tokens, and accessibility considerations.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Implement features incrementally with automated checks and device lab validation across platforms.", "details": "Frontend, native modules, API integration, unit tests, E2E tests, and profiling.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "Prepare stores, sign builds, monitor stability, and iterate based on actionable insights.", "details": "Store listings, code signing, phased rollouts, monitoring, analytics, and ongoing maintenance.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "App Maintenance & Migration",
+    "subtitle": "Keep your hybrid app secure, fast, and updated. Migrate stacks without user disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Dependencies and SDK upgrades" },
+        { "icon": "Shield", "text": "Security hardening and monitoring" },
+        { "icon": "Zap", "text": "Performance tuning and crash fixes" },
+        { "icon": "Clock", "text": "Monthly reports and SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Stack & Store Migration",
+      "description": "Move stacks or stores with tested, reversible rollouts.",
+      "features": [
+        { "icon": "Server", "text": "Backend replatforming and scaling" },
+        { "icon": "Database", "text": "Zero‑loss data/content migration" },
+        { "icon": "FileCode", "text": "Framework or plugin migrations" },
+        { "icon": "Shield", "text": "SEO and deep link preservation" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Hybrid Development FAQs",
+    "items": [
+      {"question": "Which hybrid framework should I choose?", "answer": "We recommend based on your team skills, ecosystem needs, and long-term roadmap."},
+      {"question": "Will performance match native apps?", "answer": "With proper architecture and profiling, hybrid apps achieve near-native performance reliably."},
+      {"question": "Can I reuse my web code?", "answer": "Yes, with PWAs and shared libraries, portions of logic and UI are reusable."},
+      {"question": "How do updates reach users?", "answer": "We automate releases and can leverage OTA updates where store policies allow."}
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Launch cross-platform apps that users love and businesses trust.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

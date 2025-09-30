@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Cloud Application Integration", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Cloud integration experts", "iconColor": "#226b6d" },
+    "title": "Cloud Application Integration",
+    "subtitle": "Connect SaaS, legacy and data systems with secure, real‑time cloud orchestration.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "500+", "label": "Integrations", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We deliver resilient, secure and observable integrations across clouds.",
+    "features": [
+      { "icon": "Zap", "title": "Event‑Driven", "description": "Low‑latency streaming, webhooks and queues for instant data propagation." },
+      { "icon": "Shield", "title": "Enterprise‑Grade", "description": "Zero‑trust design, encryption, secret rotation and policy enforcement." },
+      { "icon": "Handshake", "title": "Vendor Neutral", "description": "AWS, Azure, GCP, iPaaS and custom runtimes supported without lock‑in." }
+    ],
+    "stats": [
+      { "value": "450+", "label": "Workflows Automated", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted for business‑critical cloud integrations",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "See how we secure, orchestrate and monitor cloud integrations end‑to‑end.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Cloud Application Integration",
+    "videoInfo": { "title": "Integration FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Latency & SLAs", "description": "Benchmarks, throughput and resiliency patterns" },
+      { "icon": "Shield", "title": "Security Controls", "description": "AuthN/Z, secrets, compliance and audits" },
+      { "icon": "Handshake", "title": "Support", "description": "Runbooks, alerts and ongoing optimization" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Integrate", "iconColor": "#10b981" },
+    "title": "Cloud Integration Services",
+    "subtitle": "Design, build and operate reliable integrations across SaaS, data and infrastructure.",
+    "services": [
+      { "name": "iPaaS Implementations", "suffix": "Platforms", "description": "Implement and govern Informatica, Boomi, MuleSoft, Workato.", "shortDescription": "Implement iPaaS platforms", "icon": "Server", "features": ["Design patterns", "Reusable connectors", "Observability"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "API Management", "suffix": "Gateways", "description": "Secure APIs with throttling, auth, analytics and lifecycle.", "shortDescription": "Secure API gateways", "icon": "Braces", "features": ["OAuth2/JWT", "Rate limits", "Versioning"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Event Streaming", "suffix": "Real‑time", "description": "Kafka, Pub/Sub and EventBridge architectures for streaming.", "shortDescription": "Streaming architectures", "icon": "Zap", "features": ["Exactly‑once", "DLQs", "Replay"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Workflow Orchestration", "suffix": "Automation", "description": "Airflow, Step Functions and Workato recipes at scale.", "shortDescription": "Reliable orchestration", "icon": "Box", "features": ["Retries/Sagas", "Backoff", "Idempotency"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Data Pipelines", "suffix": "ETL/ELT", "description": "Batch and streaming pipelines to warehouses and lakes.", "shortDescription": "Modern data flows", "icon": "Database", "features": ["CDC & merges", "Lineage", "Cost control"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "SaaS Connectivity", "suffix": "Apps", "description": "Salesforce, NetSuite, ServiceNow, Shopify and more.", "shortDescription": "Hundreds of SaaS apps", "icon": "Cloud", "features": ["Prebuilt connectors", "Custom adapters", "Testing"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Identity Integration", "suffix": "Security", "description": "SCIM, SSO and role provisioning across applications.", "shortDescription": "IAM integrations", "icon": "Shield", "features": ["SCIM/LDAP", "SSO/SAML/OIDC", "JIT"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "DevOps & Cloud", "suffix": "Platform", "description": "IaC, CI/CD and observability for integration stacks.", "shortDescription": "Operate reliably", "icon": "Wrench", "features": ["Terraform", "K8s", "Observability"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Compliance & Governance", "suffix": "Policies", "description": "Logging, auditing and controls for regulated workloads.", "shortDescription": "Governance & audits", "icon": "FileCode", "features": ["PII masking", "Policies", "Evidence"], "price": "Custom Pricing", "color": "#2563eb" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern integration patterns and platforms",
+    "list": ["Informatica", "Boomi", "MuleSoft", "Workato", "Kafka", "Pub/Sub", "AWS", "Azure", "GCP", "Kubernetes", "Terraform", "PostgreSQL", "MongoDB", "Redis", "Git"],
+    "brandColors": {
+      "Informatica": "#f36f21",
+      "Boomi": "#1f6cab",
+      "MuleSoft": "#00A0DF",
+      "Workato": "#0db9a6",
+      "Kafka": "#231f20",
+      "Pub/Sub": "#4285F4",
+      "AWS": "#FF9900",
+      "Azure": "#0078D4",
+      "GCP": "#4285F4",
+      "Kubernetes": "#326CE5",
+      "Terraform": "#7B42BC",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Redis": "#D82C20",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Clear phases ensuring secure, performant and observable integrations for your enterprise.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We analyze systems, data flows, risks and objectives to define integration outcomes.", "details": "Stakeholder interviews, system inventory, data mapping, risks and success metrics.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Design target architecture, patterns, SLAs and governance for scalable operations.", "details": "Architecture diagrams, sequence diagrams, SLAs, RACI and governance model.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Validate connectors, schemas and security with prototypes before full implementation.", "details": "Connector spikes, schema contracts, security testing and observability design.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Implement workflows, APIs and events with automated tests and performance baselines.", "details": "Unit, contract, integration and performance testing with pipelines.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "Cutover with monitoring, alerts, runbooks and continuous optimization roadmaps.", "details": "Blue‑green deploys, playbooks, on‑call, SLIs/SLOs, improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Integration Maintenance & Migration",
+    "subtitle": "Keep integrations secure, observable and optimized. Migrate platforms with zero data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Connector updates and dependency patches" },
+        { "icon": "Shield", "text": "Security hardening and secret rotation" },
+        { "icon": "Zap", "text": "Performance tuning and cost optimization" },
+        { "icon": "Clock", "text": "Monthly reports and support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Cloud Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "iPaaS to iPaaS or cloud‑to‑cloud migrations" },
+        { "icon": "Database", "text": "Zero‑loss data migration with validations" },
+        { "icon": "FileCode", "text": "API and workflow refactoring where required" },
+        { "icon": "Shield", "text": "Compliance and audit trails preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from complex integrations",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Cloud Integration FAQs",
+    "items": [
+      { "question": "What platforms do you support?", "answer": "We work with Informatica, Boomi, MuleSoft, Workato, AWS native and custom runtimes." },
+      { "question": "How do you handle security?", "answer": "Zero‑trust design, encryption, secret rotation, IAM best practices and continuous audits." },
+      { "question": "Do you offer managed services?", "answer": "Yes, 24/7 monitoring, runbooks, SLIs/SLOs and ongoing optimization are available." },
+      { "question": "Can you migrate between iPaaS vendors?", "answer": "Yes, we plan, refactor and validate migrations with reversible cutovers where applicable." },
+      { "question": "How fast can data sync be?", "answer": "Event‑driven designs with streaming enable near real‑time synchronization across systems." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Connected",
+    "subtitle": "Unify your applications with secure, observable and scalable integrations.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

@@ -1,0 +1,181 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "LMS", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Enterprise-grade LMS solutions", "iconColor": "#226b6d" },
+    "title": "LMS",
+    "subtitle": "Design, build, and scale learning platforms that engage learners and deliver measurable outcomes.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "LMS Deployments", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Uptime", "icon": "Smile" },
+      { "value": "50k+", "label": "Active Learners", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our LMS?",
+    "subtitle": "Secure, scalable, and engaging learning ecosystems for enterprises and institutions.",
+    "features": [
+      { "icon": "Zap", "title": "Fast & Reliable", "description": "Optimized delivery ensures snappy experiences for every learner worldwide." },
+      { "icon": "Shield", "title": "Secure by Design", "description": "Hardened security, privacy controls, and compliance-first implementations." },
+      { "icon": "Handshake", "title": "Partnership Approach", "description": "Collaborative delivery with transparent communication and measurable milestones." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Implementations", "icon": "BarChart3" },
+      { "value": "4.8★", "label": "Learner Satisfaction", "icon": "Smile" },
+      { "value": "99.9%", "label": "SLA Uptime", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by universities, enterprises, and EdTech innovators",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "EduCorp", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "LearnPro", "countries": ["UK", "IND"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "SkillHub", "countries": ["SGP"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "CampusOne", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "BrightPath", "countries": ["UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "NextLearn", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "AcademiaX", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "OpenLearn", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "ProTraining", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our approach to designing, integrating, and scaling enterprise LMS platforms",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - LMS",
+    "videoInfo": { "title": "Complete LMS FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Phased delivery optimized for adoption" },
+      { "icon": "Shield", "title": "Security & Compliance", "description": "Enterprise-grade privacy and protection" },
+      { "icon": "Handshake", "title": "Support & Training", "description": "Enablement for admins, instructors, and learners" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Learning Platforms",
+    "subtitle": "Nine high-demand LMS services to launch, scale, and modernize learning experiences",
+    "services": [
+      { "name": "Course Authoring", "suffix": "Builder", "description": "Create structured modules, lessons, and media-rich activities", "shortDescription": "Build engaging courses", "icon": "Code2", "features": ["WYSIWYG editors", "Multimedia support", "Reusable templates"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "SCORM/xAPI", "suffix": "Compliance", "description": "Standards-compliant tracking across SCORM 1.2/2004 and xAPI", "shortDescription": "Standards compliance", "icon": "Shield", "features": ["Tin Can API", "Suspend/resume", "Secure storage"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "User & Roles", "suffix": "Management", "description": "Hierarchies, permissions, cohorts, and SSO user provisioning", "shortDescription": "User administration", "icon": "Users", "features": ["RBAC", "SCIM/SSO", "Cohorts"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Assessments", "suffix": "Quizzes", "description": "Adaptive quizzes, question banks, randomized pools, proctoring", "shortDescription": "Measure outcomes", "icon": "CheckCircle", "features": ["Timers", "Pooling", "Question banks"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Analytics", "suffix": "Reporting", "description": "Dashboards for engagement, progress, and outcomes with exports", "shortDescription": "Insights & reports", "icon": "BarChart3", "features": ["Cohort analysis", "CSV exports", "Alerts"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Integrations", "suffix": "Connectors", "description": "SSO, HRIS, CRM, and conferencing tools deeply integrated", "shortDescription": "Connect your stack", "icon": "Server", "features": ["SSO/SAML", "Zoom/Teams", "Webhook APIs"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Mobile Learning", "suffix": "mLearning", "description": "Responsive, offline-ready learning on phones and tablets", "shortDescription": "Anywhere learning", "icon": "Smartphone", "features": ["PWA/offline", "Push alerts", "Responsive UI"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Gamification", "suffix": "Engagement", "description": "Badges, points, and leaderboards to motivate learners", "shortDescription": "Drive engagement", "icon": "Trophy", "features": ["Badges", "Points", "Leaderboards"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Monetization", "suffix": "eCommerce", "description": "Sell courses with payments, coupons, and subscriptions", "shortDescription": "Sell learning", "icon": "ShoppingBag", "features": ["Stripe/PayPal", "Coupons", "Subscriptions"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Proven stack for secure, scalable learning platforms",
+    "list": ["PHP", "MySQL", "PostgreSQL", "MongoDB", "AWS", "CSS Frameworks", "JavaScript", "TypeScript", "Python", "Prisma", "Supabase", "Docker", "Kubernetes", "Google Cloud", "Git"],
+    "brandColors": {
+      "PHP": "#777BB4",
+      "MySQL": "#4479A1",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "CSS Frameworks": "#38BDF8",
+      "JavaScript": "#F7DF1E",
+      "TypeScript": "#3178C6",
+      "Python": "#3776AB",
+      "Prisma": "#0C344B",
+      "Supabase": "#3ECF8E",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Collaborative, transparent, and outcome-driven—from discovery to adoption and scale.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Alignment", "description": "Clarify learning goals, audiences, constraints, and success metrics with key stakeholders involved.", "details": "Stakeholder interviews, journey mapping, and measurable objectives definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Define information architecture, data models, integrations, and a phased rollout plan for adoption.", "details": "Flows, wireframes, technical specs, and incremental delivery roadmap.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Craft accessible, brand-aligned interfaces with prototypes validated by diverse, representative learner groups.", "details": "UI/UX, component library, accessibility, and interactive prototypes.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Implement scalable features with automated testing and compliance checks across environments consistently.", "details": "Frontend, backend, integrations, test suites, and compliance validations.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Enablement", "description": "Deploy seamlessly, train administrators and instructors, and monitor adoption with analytics continuously.", "details": "Training, documentation, go‑live support, and continuous improvement cycles.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "LMS Maintenance & Migration",
+    "subtitle": "Keep platforms secure, performant, and up-to-date. Migrate with zero learning disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Security patches and dependency updates" },
+        { "icon": "Shield", "text": "Compliance checks and monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Data Migration",
+      "description": "Move between LMS platforms or hosts with auditing and rollback.",
+      "features": [
+        { "icon": "Server", "text": "Infrastructure replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss data/content migration" },
+        { "icon": "FileCode", "text": "Standards migration (SCORM/xAPI)" },
+        { "icon": "Shield", "text": "SEO and redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from learning transformations",
+    "defaultReviews": [
+      "Engaging platform with excellent scalability.",
+      "Robust integrations simplified our workflows.",
+      "Learners loved the intuitive experience.",
+      "Smooth migration and dedicated support.",
+      "Analytics improved our training outcomes."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3"
+    ]
+  },
+  "faq": {
+    "title": "LMS FAQs",
+    "items": [
+      { "question": "Which LMS standards do you support?", "answer": "We implement SCORM 1.2/2004 and xAPI with robust tracking and reporting." },
+      { "question": "Can you integrate with our SSO?", "answer": "Yes. We support SAML, OAuth, and SCIM for provisioning and authentication." },
+      { "question": "Do you provide admin and instructor training?", "answer": "We deliver role-based training, documentation, and ongoing enablement support for teams." },
+      { "question": "How do you ensure data security and compliance?", "answer": "Hardened environments, encryption, audits, and compliance-first processes across deployments." },
+      { "question": "Is mobile learning supported?", "answer": "Yes. Responsive design, PWAs, and offline capabilities ensure seamless learning anywhere." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Your",
+    "titleHighlight": "Learning Platform",
+    "subtitle": "Launch an LMS that drives engagement, outcomes, and organizational impact.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

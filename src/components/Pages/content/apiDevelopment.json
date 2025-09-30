@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "API Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Battle‑tested API experts", "iconColor": "#226b6d" },
+    "title": "API Development",
+    "subtitle": "We design, build, and scale secure APIs that power products, partners, and platforms.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "1B+", "label": "Requests/Month", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "<50ms", "label": "p95 Latency", "icon": "Timer" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us for APIs?",
+    "subtitle": "We engineer interfaces that are predictable, resilient, and loved by developers",
+    "features": [
+      { "icon": "Zap", "title": "Low Latency", "description": "Millisecond responses using caching, pagination, and efficient data access." },
+      { "icon": "Shield", "title": "Security First", "description": "OWASP, OAuth2, mTLS, rate limits, and rigorous threat modeling." },
+      { "icon": "Handshake", "title": "DX Focused", "description": "Versioning, docs, SDKs, and changelogs for delightful integrations." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "APIs Shipped", "icon": "BarChart3" },
+      { "value": "98%", "label": "Dev Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted to connect products across the globe",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our API strategy, standards, and delivery approach from design to launch",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - API Development Process",
+    "videoInfo": { "title": "Complete API FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Roadmaps", "description": "Milestones for design, development, testing, and rollout" },
+      { "icon": "Shield", "title": "Security", "description": "Auth, permissions, and secure data handling" },
+      { "icon": "Handshake", "title": "Support", "description": "SLAs, monitoring, and post‑launch improvements" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "API Services",
+    "subtitle": "Designing scalable interfaces and ecosystems for modern products and partners",
+    "services": [
+      { "name": "RESTful API Design", "suffix": "HTTP", "description": "Clean, consistent REST with proper status codes", "shortDescription": "Predictable REST APIs", "icon": "Server", "features": ["OpenAPI/Swagger", "Idempotency & pagination", "Caching & ETags"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "GraphQL APIs", "suffix": "Schema", "description": "Typed schemas with powerful querying", "shortDescription": "Flexible GraphQL", "icon": "Braces", "features": ["Federation & gateways", "Persisted queries", "Dataloader caching"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "gRPC Services", "suffix": "Protobuf", "description": "High‑performance RPC for microservices", "shortDescription": "Fast gRPC", "icon": "Code2", "features": ["Bidirectional streaming", "Service discovery", "Observability hooks"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "API Gateway & Management", "suffix": "Platform", "description": "Centralized auth, limits, and analytics", "shortDescription": "Gateway & control", "icon": "Box", "features": ["Kong / Apigee / AWS", "Rate limiting & quotas", "Keys & subscriptions"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Partner & Public APIs", "suffix": "Ecosystem", "description": "Programs, onboarding, and developer portals", "shortDescription": "Partner programs", "icon": "Handshake", "features": ["Dev portal & docs", "Versioning & deprecation", "Changelogs & SDKs"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Webhooks & Eventing", "suffix": "Events", "description": "Reliable outbound events with retries", "shortDescription": "Robust webhooks", "icon": "Zap", "features": ["Signing & verification", "Retry & backoff", "Dead‑letter queues"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "AuthN/Z & Security", "suffix": "Security", "description": "OAuth2, JWT, mTLS, scopes and roles", "shortDescription": "Secure APIs", "icon": "Shield", "features": ["OAuth2/OIDC", "mTLS & keys", "Scopes & roles"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Monitoring & Reliability", "suffix": "SRE", "description": "SLOs, tracing, canaries, and rollbacks", "shortDescription": "Observability", "icon": "Timer", "features": ["OpenTelemetry", "SLOs & alerts", "Chaos & canaries"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Data Integrations", "suffix": "Connectors", "description": "Connect SaaS and internal systems", "shortDescription": "Integration", "icon": "Database", "features": ["ETL/ELT pipelines", "Third‑party APIs", "Sync & reconcile"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Battle‑tested stack for reliable interfaces",
+    "list": ["Node.js", "Express", "NestJS", "Go", "Python", "PostgreSQL", "MongoDB", "Redis", "Kafka", "gRPC", "GraphQL", "Kubernetes", "Docker", "AWS", "GCP"],
+    "brandColors": {
+      "Node.js": "#539E43",
+      "Express": "#404D59",
+      "NestJS": "#E0234E",
+      "Go": "#00ADD8",
+      "Python": "#3776AB",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Redis": "#DC382D",
+      "Kafka": "#231F20",
+      "gRPC": "#5EC4A6",
+      "GraphQL": "#E10098",
+      "Kubernetes": "#326CE5",
+      "Docker": "#2496ED",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach that delivers secure, scalable, well‑documented APIs fast.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Clarify business goals, consumers, data flows, constraints, environments, and measurable success criteria collaboratively.", "details": "Stakeholder interviews, use‑cases, API consumers, dependency mapping, SLAs and KPIs.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Design & Architecture", "description": "Define resources, schemas, contracts, non‑functional requirements, and a forward‑compatible versioning strategy for growth.", "details": "OpenAPI/SDL, error models, auth schemes, rate limits, performance budgets.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Build & Validate", "description": "Implement endpoints, tests, and documentation; validate performance, security, compatibility, and scalability through automated pipelines.", "details": "CI/CD, unit/integration tests, contract tests, load tests, security reviews.", "duration": "2-5 weeks", "icon": "Code" },
+      { "step": "04", "title": "Release & Observability", "description": "Roll out gradually with monitoring, actionable alerts, and feedback loops to ensure stability under load.", "details": "Canary releases, tracing, dashboards, log aggregation, error budgets.", "duration": "1-2 weeks", "icon": "Rocket" },
+      { "step": "05", "title": "Lifecycle & Governance", "description": "Manage versions, deprecations, SDKs, and developer experience improvements continuously with clear communication and governance.", "details": "Version lifecycle, deprecation policy, portal updates, SDK maintenance.", "duration": "Ongoing", "icon": "Palette" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "API Maintenance & Migration",
+    "subtitle": "Keep interfaces secure and fast. Migrate versions or platforms without breaking consumers.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Updates, security patches, and performance improvements for stable operations.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Dependency and runtime updates" },
+        { "icon": "Shield", "text": "Security scanning and hardening" },
+        { "icon": "Zap", "text": "Performance tuning and profiling" },
+        { "icon": "Clock", "text": "Monitoring, alerts, and SLOs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Version & Platform Migration",
+      "description": "Plan, test, and execute migrations with zero downtime and compatibility guarantees.",
+      "features": [
+        { "icon": "Server", "text": "Gateway and infra replatforming" },
+        { "icon": "Database", "text": "Data model and contract changes" },
+        { "icon": "FileCode", "text": "SDKs and client updates" },
+        { "icon": "Shield", "text": "Backwards compatibility & rollbacks" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About API Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Developer Love",
+    "subtitle": "Stories from teams we helped ship great APIs",
+    "defaultReviews": [
+      "Integration was effortless thanks to the clear docs.",
+      "Latency and reliability exceeded expectations.",
+      "Security reviews were thorough and effective.",
+      "Their governance process saved us months.",
+      "Exceptional support during our launch week."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "API Development FAQs",
+    "items": [
+      { "question": "Which API styles do you support?", "answer": "We design REST, GraphQL, and gRPC, selecting the best fit for each use‑case." },
+      { "question": "How do you ensure security?", "answer": "We implement OAuth2/OIDC, scopes, mTLS, input validation, and continuous scanning." },
+      { "question": "Can you handle scale?", "answer": "Yes. We design for horizontal scale, caching, queues, and observability from day one." },
+      { "question": "Do you provide documentation?", "answer": "Absolutely. OpenAPI/SDL specs, guides, examples, and SDKs for quick onboarding." },
+      { "question": "Do you offer maintenance?", "answer": "Yes, with SLAs for updates, monitoring, incident response, and version lifecycle." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Robust",
+    "subtitle": "Launch secure, reliable APIs that accelerate your product roadmap.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

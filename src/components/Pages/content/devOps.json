@@ -1,0 +1,185 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "DevOps", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Cloud-native DevOps excellence", "iconColor": "#226b6d" },
+    "title": "DevOps",
+    "subtitle": "Deliver software faster with automation, observability, and resilient cloud platforms.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "99.9%", "label": "Uptime", "icon": "Shield" },
+      { "value": "3x", "label": "Faster Releases", "icon": "Zap" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Clock" },
+      { "value": "SRE", "label": "Reliability", "icon": "Handshake" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our DevOps?",
+    "subtitle": "Automation, reliability, and measurable impact across your entire delivery pipeline",
+    "features": [
+      { "icon": "Zap", "title": "Accelerated Delivery", "description": "CI/CD pipelines automate builds, tests, and deployments across environments." },
+      { "icon": "Shield", "title": "Secure by Design", "description": "Shift-left security with policies, scanning, secrets and hardened baselines." },
+      { "icon": "Handshake", "title": "Aligned Outcomes", "description": "Workflows and SLOs tuned to business goals, not just tooling checklists." }
+    ],
+    "stats": [
+      { "value": "50%", "label": "Lead Time Cut", "icon": "BarChart3" },
+      { "value": "80%", "label": "MTTR Reduction", "icon": "Timer" },
+      { "value": "100%", "label": "Infra as Code", "icon": "Code2" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our DevOps approach, tooling preferences, and collaboration practices in detail",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - DevOps Services",
+    "videoInfo": { "title": "Complete DevOps FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Release Cadence", "description": "Versioning, releases and environment promotion" },
+      { "icon": "Shield", "title": "Security", "description": "Secrets, scanning, and policy enforcement" },
+      { "icon": "Handshake", "title": "Support", "description": "Runbooks, SLOs and on-call practices" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Operate", "iconColor": "#10b981" },
+    "title": "Modern DevOps Stack",
+    "subtitle": "End-to-end automation: provisioning, deployment, security, observability and cost control",
+    "services": [
+      { "name": "CI/CD Automation", "suffix": "Pipelines", "description": "Reliable pipelines for build, test, security and deployments", "shortDescription": "Robust CI/CD pipelines", "icon": "Box", "features": ["GitHub Actions / GitLab", "Quality gates & scans", "Blue/green & canary"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Infrastructure as Code", "suffix": "IaC", "description": "Versioned infrastructure using Terraform or AWS CDK", "shortDescription": "Terraform / CDK IaC", "icon": "Braces", "features": ["Reusable modules", "Multi-account guardrails", "Policy as Code"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Kubernetes Platforms", "suffix": "K8s", "description": "Production-grade clusters with GitOps and autoscaling", "shortDescription": "Hardened K8s platforms", "icon": "Server", "features": ["EKS / GKE / AKS", "ArgoCD / Flux", "HPA / VPA / Karpenter"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Observability", "suffix": "SRE", "description": "Metrics, logs, traces and alerting with SLO dashboards", "shortDescription": "SLO driven observability", "icon": "Database", "features": ["Prometheus / Grafana", "ELK / OpenTelemetry", "On-call & runbooks"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Cloud Security", "suffix": "DevSecOps", "description": "Security scanning, secrets, SBOMs and compliance controls", "shortDescription": "Shift-left security", "icon": "Shield", "features": ["SAST / DAST / SCA", "Secrets & IAM hygiene", "CIS benchmarks"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Cost Optimization", "suffix": "FinOps", "description": "Monitor and optimize spend with tagging and budgets", "shortDescription": "FinOps automation", "icon": "BarChart3", "features": ["Budgets & alerts", "Rightsizing & savings plans", "Chargeback/showback"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Release Engineering", "suffix": "Platforms", "description": "Versioning strategies, artifacts and environment promotion", "shortDescription": "Reliable releases", "icon": "FileCode", "features": ["Semantic versioning", "SBOM & signatures", "Promotion workflows"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Secrets & Config", "suffix": "Management", "description": "Centralized secrets and config with dynamic reloads", "shortDescription": "Secure config", "icon": "Code2", "features": ["Vault / SSM / Secret Manager", "Dynamic reloads", "RBAC and audit"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Edge & CDN", "suffix": "Performance", "description": "Global delivery, caching and WAF at edge", "shortDescription": "Fast and protected", "icon": "Globe", "features": ["CloudFront / Fastly", "Caching & invalidations", "WAF & bot protection"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we operate",
+    "subtitle": "Cloud, containers, automation and security",
+    "list": ["Terraform", "AWS", "GCP", "Azure", "Docker", "Kubernetes", "GitHub Actions", "GitLab", "ArgoCD", "Flux", "Prometheus", "Grafana", "OpenTelemetry", "ELK", "Vault"],
+    "brandColors": {
+      "Terraform": "#7B42BC",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Azure": "#0078D4",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "GitHub Actions": "#2DA44E",
+      "GitLab": "#FC6D26",
+      "ArgoCD": "#F54E00",
+      "Flux": "#1F9CF0",
+      "Prometheus": "#E6522C",
+      "Grafana": "#F46800",
+      "OpenTelemetry": "#425CC7",
+      "ELK": "#005571",
+      "Vault": "#000000"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative DevOps practice enabling rapid, reliable change while safeguarding stability.",
+    "steps": [
+      { "step": "01", "title": "Assess & Plan", "description": "We evaluate delivery pipelines, environments, security controls, and reliability constraints through collaborative discovery.", "details": "Discovery workshops, toolchain inventory, SLO definition, roadmap proposal.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Design Foundations", "description": "Blueprint target architecture, guardrails, and reusable IaC modules with explicit outcomes and measures defined.", "details": "Reference architectures, policies, reusable modules, environment strategy.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Automate & Integrate", "description": "Implement CI/CD workflows, security scans, and infrastructure automation across prioritized cloud platforms and environments.", "details": "Pipelines, IaC, secrets, policy as code, environment promotion.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Harden & Observe", "description": "Enable observability, incident response, and tuning with SLO dashboards, actionable alerts, runbooks, and ownership.", "details": "Metrics, logs, traces, runbooks, on-call and optimization.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Operate & Improve", "description": "Operate platforms with reliability engineering, retrospectives, and prioritized improvements guided by SLO performance.", "details": "SRE practices, reliability reviews, backlog grooming and enablement.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Platform Maintenance & Migration",
+    "subtitle": "Keep platforms secure, observable and efficient. Migrate workloads with minimal downtime risk.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Platform Care",
+      "description": "Proactive updates, monitoring and reliability engineering for sustained performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Patch management and dependency updates" },
+        { "icon": "Shield", "text": "Security posture monitoring and audits" },
+        { "icon": "Zap", "text": "Performance tuning and capacity planning" },
+        { "icon": "Clock", "text": "SLO reporting and support SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Cloud & Platform Migration",
+      "description": "Plan, test and execute safe migrations across environments and providers.",
+      "features": [
+        { "icon": "Server", "text": "Replatforming to AWS, GCP or Azure" },
+        { "icon": "Database", "text": "Zero‑loss data migration and cutovers" },
+        { "icon": "FileCode", "text": "Modernization and containerization guidance" },
+        { "icon": "Shield", "text": "Compliance and governance alignment" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from platform teams and builders",
+    "defaultReviews": [
+      "Observed tangible improvements in reliability and speed.",
+      "Excellent automation and strong enablement for teams.",
+      "Security and compliance were handled thoughtfully.",
+      "Clear communication and measurable delivery milestones.",
+      "Great collaboration with our engineering leadership."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "DevOps & SRE FAQs",
+    "items": [
+      { "question": "How do you choose DevOps tooling?", "answer": "We select tools based on goals, constraints, team skills, and ecosystem maturity." },
+      { "question": "Can you work with our existing pipelines?", "answer": "Yes. We extend or replace stepwise while ensuring continuity and quality gates." },
+      { "question": "How do you ensure security in pipelines?", "answer": "Policies, scanning, secrets rotation, least privilege and continuous compliance checks." },
+      { "question": "Do you provide ongoing SRE support?", "answer": "We offer runbooks, on-call enablement, SLO reviews and reliability roadmaps." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Resilient",
+    "subtitle": "Empower your teams with a platform that delivers secure, reliable, rapid change.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

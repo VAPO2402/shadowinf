@@ -1,0 +1,377 @@
+/* ========================================
+   SHARED STYLES FOR ALL SERVICE PAGES
+   ======================================== */
+
+/* Testimonials Container Styles */
+.testimonials-container {
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+}
+
+.testimonials-container:active {
+  cursor: grabbing;
+}
+
+.testimonials-wrapper {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.5rem;
+  width: max-content;
+  transition: transform 0.1s linear; /* Smooth movement */
+}
+
+.testimonial-card {
+  flex-shrink: 0;
+  min-width: 320px;
+  max-width: 320px;
+  font-family: inherit;
+}
+
+/* YouTube Video Overlay Styles */
+.yt-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yt-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(transparent, rgba(0,0,0,0.35));
+}
+
+.yt-play {
+  width: 54px;
+  height: 54px;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* FAQ Smooth Accordion */
+.faq-item .faq-panel {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-4px);
+  will-change: max-height, opacity, transform;
+  transition: max-height 800ms cubic-bezier(0.22, 1, 0.36, 1), opacity 600ms ease, transform 600ms ease;
+}
+
+.faq-item.open .faq-panel {
+  max-height: 800px; /* generous cap for smooth expansion */
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================================
+   RESPONSIVE BREAKPOINTS
+   ======================================== */
+
+/* Tablet and below (768px) */
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 280px !important;
+    max-width: 280px !important;
+  }
+  
+  .yt-play {
+    width: 46px;
+    height: 46px;
+  }
+  
+  /* General mobile layout improvements */
+  .responsive-container { 
+    padding-left: 16px; 
+    padding-right: 16px; 
+  }
+  
+  .hero-title { 
+    font-size: 32px; 
+    line-height: 1.15; 
+  }
+  
+  .hero-subtitle { 
+    font-size: 14px; 
+  }
+  
+  .hero-buttons { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: stretch; 
+    gap: 10px; 
+  }
+  
+  .hero-stats { 
+    display: grid; 
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+    gap: 12px; 
+  }
+  
+  .stats-item { 
+    padding: 10px; 
+  }
+  
+  .why-us-grid { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 12px; 
+  }
+  
+  .cta-title { 
+    font-size: 34px; 
+    line-height: 1.2; 
+  }
+  
+  .cta-subtitle { 
+    font-size: 14px; 
+  }
+  
+  /* FAQ footer row under video - keep items horizontal */
+  .faq-section .flex.items-center.justify-between { 
+    flex-direction: row; 
+    align-items: center; 
+    gap: 10px; 
+  }
+  
+  .faq-section .grid { 
+    gap: 8px; 
+  }
+  
+  .faq-section button { 
+    width: auto; 
+  }
+}
+
+/* Below 600px, make testimonial cards smaller */
+@media (max-width: 600px) {
+  .testimonial-card {
+    min-width: 260px !important;
+    max-width: 260px !important;
+  }
+}
+
+/* Below 480px, shrink further and tighten spacing & text */
+@media (max-width: 480px) {
+  .testimonials-wrapper { 
+    gap: 1rem; 
+  }
+  
+  .testimonial-card { 
+    min-width: 240px !important; 
+    max-width: 240px !important; 
+  }
+  
+  .testimonial-card p { 
+    font-size: 13px; 
+  }
+}
+
+/* Below 482px, make them even smaller than 480px rule */
+@media (max-width: 482px) {
+  .testimonials-wrapper { 
+    gap: 0.9rem; 
+  }
+  
+  .testimonial-card { 
+    min-width: 232px !important; 
+    max-width: 232px !important; 
+  }
+  
+  .testimonial-card p { 
+    font-size: 12.5px; 
+  }
+}
+
+/* Very small devices */
+@media (max-width: 380px) {
+  .testimonials-wrapper { 
+    gap: 0.75rem; 
+  }
+  
+  .testimonial-card { 
+    min-width: 220px !important; 
+    max-width: 220px !important; 
+  }
+  
+  .yt-play { 
+    width: 40px; 
+    height: 40px; 
+  }
+}
+
+/* FAQ section responsive adjustments */
+@media (max-width: 500px) {
+  .faq-section .grid h4 { 
+    font-size: 11px !important; 
+    line-height: 1.2; 
+  }
+}
+
+@media (max-width: 440px) {
+  .faq-section .grid { 
+    display: none; 
+  }
+  
+  .faq-section .flex.items-center.justify-between { 
+    gap: 12px; 
+  }
+  
+  .faq-section button { 
+    width: 100%; 
+    justify-content: center; 
+    padding: 14px 18px; 
+    font-size: 13.5px; 
+  }
+}
+
+/* FAQ accordion responsive typography */
+@media (max-width: 530px) {
+  .faq-accordion-section h2 { 
+    font-size: 28px !important; 
+    line-height: 1.2; 
+  }
+  
+  .faq-accordion-section .faq-item button { 
+    padding: 10px 14px; 
+  }
+  
+  .faq-accordion-section .faq-item button span { 
+    font-size: 15px !important; 
+  }
+  
+  .faq-accordion-section .faq-panel p { 
+    font-size: 13px !important; 
+  }
+}
+
+@media (max-width: 400px) {
+  .faq-accordion-section h2 { 
+    font-size: 24px !important; 
+    line-height: 1.2; 
+  }
+  
+  .faq-accordion-section .faq-item button span { 
+    font-size: 14px !important; 
+  }
+  
+  .faq-accordion-section .faq-panel p { 
+    font-size: 12px !important; 
+  }
+}
+
+/* Client list: two columns and smaller logos on very small screens */
+@media (max-width: 400px) {
+  .client-list-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 10px;
+    justify-items: center;
+    align-items: center;
+  }
+  
+  .client-list-grid .client-logo-item { 
+    padding: 6px; 
+  }
+  
+  .client-list-grid img { 
+    height: 44px !important; 
+    max-width: 120px !important; 
+  }
+}
+
+/* Specific fixes for Website Development demo under 460px */
+@media (max-width: 460px) {
+  /* Hide the first card (Lightning Fast) */
+  .why-us-grid > *:first-child { 
+    display: none !important; 
+  }
+
+  /* Reflow the stats row and See impact button to prevent overflow */
+  .stats-grid { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 8px; 
+  }
+  
+  .stats-grid > * { 
+    padding: 8px 6px !important; 
+  }
+  
+  .stats-grid .text-3xl, 
+  .stats-grid .md\:text-4xl { 
+    font-size: 24px !important; 
+  }
+  
+  .stats-grid .text-\[11px\], 
+  .stats-grid .md\:text-xs { 
+    font-size: 10px !important; 
+  }
+  
+  .stats-grid .sm\:text-right { 
+    text-align: left !important; 
+  }
+  
+  .stats-grid a { 
+    width: 100%; 
+    display: inline-flex; 
+    justify-content: center; 
+    padding: 10px 14px; 
+  }
+}
+
+/* Website Development hero adjustments under 500px */
+@media (max-width: 500px) {
+  .dev-hero { 
+    min-height: 80vh; 
+    padding: 16px 0; 
+  }
+  
+  .dev-hero h1 { 
+    font-size: 34px !important; 
+    line-height: 1.15; 
+    margin-bottom: 14px; 
+  }
+  
+  .dev-hero p { 
+    font-size: 15px !important; 
+    margin-bottom: 18px; 
+    padding: 0 8px; 
+  }
+  
+  .dev-hero .flex { 
+    gap: 10px; 
+  }
+  
+  .dev-hero .flex > button { 
+    width: 100%; 
+    padding: 12px 16px; 
+    font-size: 14px; 
+  }
+  
+  .dev-hero .grid { 
+    grid-template-columns: 1fr !important; 
+    gap: 10px; 
+    margin-top: 16px; 
+  }
+  
+  .dev-hero .grid > div { 
+    padding: 10px !important; 
+  }
+  
+  .dev-hero .grid .text-3xl, 
+  .dev-hero .grid .md\:text-4xl { 
+    font-size: 24px !important; 
+  }
+  
+  .dev-hero .grid .text-sm { 
+    font-size: 12px !important; 
+  }
+}

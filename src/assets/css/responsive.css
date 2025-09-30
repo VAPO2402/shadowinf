@@ -1,0 +1,899 @@
+/* ========================================
+   RESPONSIVE DESIGN - WEBSITE DEVELOPMENT DEMO & SERVICES
+   ======================================== */
+
+/* Base responsive utilities */
+.responsive-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Prevent horizontal overflow on tiny viewports */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.page-content {
+  overflow-x: hidden;
+}
+
+/* Media elements should never overflow */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   WEBSITE DEVELOPMENT DEMO PAGE RESPONSIVE
+   ======================================== */
+
+/* Hero Section Responsive */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 4vw, 1.5rem);
+  line-height: 1.4;
+  margin-bottom: 2rem;
+  max-width: min(90vw, 800px);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Why Us Section Responsive */
+.why-us-section {
+  padding: clamp(2rem, 5vw, 4rem) 20px;
+}
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(1.5rem, 3vw, 2rem);
+  margin-top: 2rem;
+}
+
+.why-us-card {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Stats Section Responsive */
+.stats-section {
+  padding: clamp(2rem, 4vw, 3rem) 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: center;
+}
+
+.stats-item {
+  padding: clamp(1rem, 2vw, 1.5rem);
+  text-align: center;
+}
+
+.stats-number {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stats-label {
+  font-size: clamp(0.75rem, 2vw, 0.875rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Services Section Responsive */
+.services-section {
+  padding: clamp(3rem, 6vw, 5rem) 20px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(1.5rem, 3vw, 2rem);
+  margin-top: 2rem;
+}
+
+.service-card {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border-radius: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.service-icon {
+  width: clamp(3rem, 6vw, 4rem);
+  height: clamp(3rem, 6vw, 4rem);
+  border-radius: clamp(0.75rem, 1.5vw, 1rem);
+}
+
+/* Technologies Section Responsive */
+.technologies-section {
+  padding: clamp(3rem, 6vw, 5rem) 20px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: clamp(0.75rem, 1.5vw, 1rem);
+  margin-top: 2rem;
+}
+
+.tech-item {
+  padding: clamp(0.75rem, 1.5vw, 1rem);
+  border-radius: 0.75rem;
+  font-size: clamp(0.875rem, 2vw, 1rem);
+}
+
+/* Testimonials Section Responsive */
+.testimonials-section {
+  padding: clamp(3rem, 6vw, 5rem) 20px;
+  overflow: hidden;
+}
+
+.testimonials-wrapper {
+  display: flex;
+  gap: clamp(1.5rem, 3vw, 2rem);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card {
+  min-width: clamp(280px, 80vw, 400px);
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border-radius: 1.5rem;
+  flex-shrink: 0;
+}
+
+/* FAQ Section Responsive */
+.faq-section {
+  padding: clamp(3rem, 6vw, 5rem) 20px;
+}
+
+.faq-item {
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.faq-question {
+  padding: clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+}
+
+.faq-answer {
+  padding: clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(0.875rem, 2vw, 1rem);
+}
+
+/* CTA Section Responsive */
+.cta-section {
+  padding: clamp(3rem, 6vw, 5rem) 20px;
+  text-align: center;
+}
+
+.cta-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
+}
+
+.cta-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  max-width: min(90vw, 800px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: center;
+}
+
+/* (Reverted hero equal-width md overrides at user's request) */
+
+/* ========================================
+   SERVICES PAGE RESPONSIVE
+   ======================================== */
+
+/* Hero Banner Responsive */
+.services-hero {
+  height: clamp(200px, 40vh, 320px);
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.services-hero-title {
+  font-size: clamp(2rem, 6vw, 3.125rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: white;
+}
+
+.services-hero-subtitle {
+  font-size: clamp(0.875rem, 2.5vw, 1rem);
+  max-width: min(90vw, 768px);
+  margin: 0 auto;
+  opacity: 0.9;
+  color: white;
+}
+
+/* Main Content Responsive */
+.services-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 4rem) 20px;
+}
+
+/* Mobile horizontal category nav */
+.mobile-category-nav {
+  margin-bottom: 1rem;
+}
+
+.mobile-cat-scroll {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.25rem 0.25rem 0.5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobile-cat-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.mobile-cat-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+.mobile-cat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f172a;
+  white-space: nowrap;
+  scroll-snap-align: start;
+}
+
+.mobile-cat-item.is-active {
+  background: #226b6d;
+  color: #ffffff;
+  border-color: #226b6d;
+}
+
+.mobile-cat-icon {
+  display: inline-flex;
+}
+
+.mobile-cat-label {
+  font-size: 0.875rem;
+  line-height: 1;
+}
+
+.services-layout {
+  display: flex;
+  gap: clamp(2rem, 4vw, 3rem);
+}
+
+/* Sidebar Responsive */
+.services-sidebar {
+  width: clamp(280px, 25vw, 320px);
+  flex-shrink: 0;
+}
+
+.services-sidebar-content {
+  position: sticky;
+  top: 2rem;
+  border-radius: 0.75rem;
+  padding: clamp(1rem, 2.5vw, 1.25rem);
+  background-color: #246b6d;
+}
+
+.sidebar-title {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.category-item {
+  height: clamp(48px, 6vh, 56px);
+  padding: 0 clamp(1rem, 2vw, 1.25rem);
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-icon {
+  width: clamp(1.25rem, 2.5vw, 1.5rem);
+  height: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.category-label {
+  font-size: clamp(0.875rem, 2vw, 1rem);
+}
+
+/* Content Area Responsive */
+.services-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.content-header {
+  margin-bottom: clamp(2rem, 4vw, 2.5rem);
+}
+
+.content-title {
+  font-size: clamp(1.875rem, 4vw, 2.25rem);
+  margin-bottom: 0.75rem;
+}
+
+.content-accent {
+  width: clamp(4rem, 8vw, 6rem);
+  height: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.content-description {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  margin-top: 1rem;
+}
+
+/* Service Grid Responsive */
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.service-item {
+  min-height: 64px;
+  height: auto;
+  padding: clamp(0.75rem, 2vw, 1rem);
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+
+.service-icon-wrapper {
+  width: clamp(36px, 6vw, 48px);
+  height: clamp(36px, 6vw, 48px);
+  border-radius: 0.75rem;
+  flex-shrink: 0;
+}
+
+.service-icon-inner {
+  width: clamp(18px, 3vw, 24px);
+  height: clamp(18px, 3vw, 24px);
+}
+
+.service-name {
+  font-size: clamp(0.95rem, 2.4vw, 1.1rem);
+  line-height: 1.35;
+}
+
+/* ========================================
+   MEDIA QUERIES
+   ======================================== */
+
+/* Mobile-first approach - Base styles for all devices */
+.hero-buttons {
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-stats {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.why-us-grid {
+  grid-template-columns: 1fr;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.services-grid {
+  grid-template-columns: 1fr;
+}
+/* SMO services grid (Digital experiences variant) */
+.seo-services-grid {
+  grid-template-columns: 1fr;
+}
+
+.tech-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.services-layout {
+  flex-direction: column;
+}
+
+.services-sidebar {
+  width: 100%;
+  order: 2;
+}
+
+.services-content {
+  order: 1;
+}
+
+.service-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Extra Small Devices (phones, 320px and up) */
+@media (min-width: 320px) {
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .why-us-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .seo-services-grid {
+    grid-template-columns: 1fr;
+  }
+  .seo-services-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .services-layout {
+    flex-direction: column;
+  }
+  
+  .services-sidebar {
+    width: 100%;
+    order: 2;
+  }
+  
+  .services-content {
+    order: 1;
+  }
+  
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Ultra-small devices: tighten paddings and gaps (<=360px) */
+@media (max-width: 360px) {
+  .responsive-container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-buttons {
+    gap: 0.75rem;
+  }
+
+  .tech-grid {
+    gap: 0.5rem;
+  }
+}
+
+/* How We Work description size tweak (<=371px) */
+@media (max-width: 371px) {
+  /* First paragraph (description) inside step text content */
+  #process-section .flex-1 p:first-of-type,
+  #process-section .flex-1 p:nth-of-type(1) {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+    margin-bottom: 0.45rem !important;
+  }
+  /* Apply same tweak to SEO Process section */
+  #process-section-seo .flex-1 p:first-of-type,
+  #process-section-seo .flex-1 p:nth-of-type(1) {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+    margin-bottom: 0.45rem !important;
+  }
+  /* Apply same tweak to SMO Process section */
+  #process-section-smo .flex-1 p:first-of-type,
+  #process-section-smo .flex-1 p:nth-of-type(1) {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+    margin-bottom: 0.45rem !important;
+  }
+}
+
+/* How We Work (ProcessSection) tweaks for small devices (<=542px) */
+@media (max-width: 542px) {
+  /* Hide the second paragraph inside the text content to keep cards concise */
+  #process-section .flex-1 p:nth-of-type(2) {
+    display: none;
+  }
+
+  /* Tighten card paddings */
+  #process-section .px-5 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  #process-section .pt-5 { padding-top: 0.875rem !important; }
+  #process-section .pb-4 { padding-bottom: 0.75rem !important; }
+
+  /* Bring content closer to the timeline */
+  #process-section .ml-24 { margin-left: 2.75rem !important; }
+
+  /* Nudge timeline slightly left to reclaim space */
+  #process-section .left-12 { left: 1.75rem !important; }
+
+  /* Slightly smaller icon block for compactness */
+  #process-section .w-14.h-14 { width: 2.75rem !important; height: 2.75rem !important; }
+
+  /* Apply identical tweaks to SEO Process section */
+  /* Hide the second paragraph inside the text content to keep cards concise */
+  #process-section-seo .flex-1 p:nth-of-type(2) {
+    display: none;
+  }
+
+  /* Tighten card paddings */
+  #process-section-seo .px-5 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  #process-section-seo .pt-5 { padding-top: 0.875rem !important; }
+  #process-section-seo .pb-4 { padding-bottom: 0.75rem !important; }
+
+  /* Bring content closer to the timeline */
+  #process-section-seo .ml-24 { margin-left: 2.75rem !important; }
+
+  /* Nudge timeline slightly left to reclaim space */
+  #process-section-seo .left-12 { left: 1.75rem !important; }
+
+  /* Slightly smaller icon block for compactness */
+  #process-section-seo .w-14.h-14 { width: 2.75rem !important; height: 2.75rem !important; }
+
+  /* Apply identical tweaks to SMO Process section */
+  #process-section-smo .flex-1 p:nth-of-type(2) {
+    display: none;
+  }
+  #process-section-smo .px-5 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  #process-section-smo .pt-5 { padding-top: 0.875rem !important; }
+  #process-section-smo .pb-4 { padding-bottom: 0.75rem !important; }
+  #process-section-smo .ml-24 { margin-left: 2.75rem !important; }
+  #process-section-smo .left-12 { left: 1.75rem !important; }
+  #process-section-smo .w-14.h-14 { width: 2.75rem !important; height: 2.75rem !important; }
+}
+
+/* Small Devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .hero-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .hero-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .tech-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seo-services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Medium Devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: clamp(4rem, 8vw, 6rem);
+  }
+  
+  .hero-subtitle {
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
+  }
+  
+  .why-us-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .seo-services-grid { grid-template-columns: repeat(2, 1fr); }
+  
+  .tech-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .services-layout {
+    flex-direction: row;
+  }
+  
+  .services-sidebar {
+    width: clamp(280px, 25vw, 320px);
+    order: 1;
+  }
+  
+  .services-content {
+    order: 2;
+  }
+  
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Large Devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .hero-title {
+    font-size: clamp(5rem, 8vw, 7rem);
+  }
+  
+  .hero-subtitle {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .seo-services-grid { grid-template-columns: repeat(3, 1fr); }
+  .seo-services-grid { grid-template-columns: repeat(3, 1fr); }
+  
+  .tech-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Extra Large Devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 7rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 2rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .tech-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* 2XL Devices (1536px and up) */
+@media (min-width: 1536px) {
+  .hero-title {
+    font-size: 8rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 2.25rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .seo-services-grid { grid-template-columns: repeat(4, 1fr); }
+  
+  .tech-grid {
+    grid-template-columns: repeat(7, 1fr);
+  }
+  
+  .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+  .hero-section,
+  .cta-section,
+  .services-hero {
+    page-break-inside: avoid;
+  }
+  
+  .hero-buttons,
+  .cta-buttons {
+    display: none;
+  }
+  
+  .services-sidebar {
+    display: none;
+  }
+  
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY & REDUCED MOTION
+   ======================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .testimonials-wrapper {
+    animation: none;
+  }
+  
+  .category-item:hover {
+    transform: none;
+  }
+  
+  .service-item:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   HIGH CONTRAST MODE
+   ======================================== */
+@media (prefers-contrast: high) {
+  .hero-title {
+    background: none;
+    color: #000000;
+    -webkit-text-fill-color: #000000;
+  }
+  
+  .service-item {
+    border-width: 2px;
+  }
+  
+  .category-item {
+    border-width: 2px;
+  }
+}
+
+/* ========================================
+   MOBILE-SPECIFIC IMPROVEMENTS
+   ======================================== */
+
+/* Touch-friendly interactions for mobile */
+@media (hover: none) and (pointer: coarse) {
+  .hero-buttons button,
+  .cta-buttons button,
+  .service-item,
+  .category-item {
+    min-height: 44px; /* Apple's recommended minimum touch target size */
+  }
+  
+  .hero-buttons button,
+  .cta-buttons button {
+    padding: 1rem 2rem;
+  }
+  
+  .service-item {
+    padding: 1.25rem;
+  }
+  
+  .category-item {
+    padding: 1rem 1.25rem;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero-section {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  
+  .hero-title {
+    font-size: clamp(2rem, 6vw, 4rem);
+    margin-bottom: 1rem;
+  }
+  
+  .hero-subtitle {
+    font-size: clamp(0.875rem, 3vw, 1.25rem);
+    margin-bottom: 1.5rem;
+  }
+  
+  .hero-stats {
+    margin-top: 2rem;
+  }
+}
+
+/* ========================================
+   DARK MODE SUPPORT
+   ======================================== */
+@media (prefers-color-scheme: dark) {
+  .page-content {
+    background-color: #0f172a;
+    color: #f1f5f9;
+  }
+  
+  .hero-section {
+    background-color: #0f172a;
+  }
+  
+  .why-us-card,
+  .service-card,
+  .testimonial-card,
+  .faq-item,
+  .service-item {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #f1f5f9;
+  }
+  
+  .stats-item {
+    background-color: #1e293b;
+    border-color: #334155;
+  }
+  
+  .services-sidebar-content {
+    background-color: #246b6d;
+  }
+}

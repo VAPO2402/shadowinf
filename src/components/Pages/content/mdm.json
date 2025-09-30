@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "MDM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Enterprise-grade master data experts", "iconColor": "#226b6d" },
+    "title": "MDM",
+    "subtitle": "Establish a single source of truth with governed, high-quality master data across systems.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "99.9%", "label": "Data Accuracy", "icon": "BarChart3" },
+      { "value": "24/7", "label": "Governance", "icon": "Shield" },
+      { "value": "5 yrs", "label": "Avg Tenure", "icon": "Handshake" },
+      { "value": "+120", "label": "Integrations", "icon": "Database" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Proven MDM implementations that reduce risk and unlock trusted analytics",
+    "features": [
+      { "icon": "Zap", "title": "Faster Time-to-Value", "description": "Accelerators standardize models, mappings, match-merge and validations for rapid delivery." },
+      { "icon": "Shield", "title": "Governed by Design", "description": "Policies, lineage, stewardship workflows and audits embedded into every domain." },
+      { "icon": "Handshake", "title": "Enterprise Partnership", "description": "We collaborate closely with stakeholders to land adoption and measurable outcomes." }
+    ],
+    "stats": [
+      { "value": "30%", "label": "Fewer Duplicates", "icon": "Smile" },
+      { "value": "6 mo", "label": "Go‑Live Typical", "icon": "Timer" },
+      { "value": "+3x", "label": "Analytics Trust", "icon": "Star" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises across retail, manufacturing, and financial services",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["IND"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 5", "countries": ["SGP"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 8", "countries": ["USA"], "image": "../../images/client/webdesign/nail_rituals.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our approach to governance, data quality, domains, and reference master data",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - MDM Programs",
+    "videoInfo": { "title": "Complete MDM FAQ", "subtitle": "Key concepts and delivery model overview" },
+    "features": [
+      { "icon": "Clock", "title": "Phased Rollouts", "description": "Domain-by-domain deployments with measurable milestones" },
+      { "icon": "Shield", "title": "Quality Gates", "description": "Stewardship approvals and automated validations" },
+      { "icon": "Handshake", "title": "Change Management", "description": "Training, champions, adoption tracking and feedback" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "MDM Capabilities",
+    "subtitle": "Domain modeling, match-merge, survivorship, governance, and omnichannel syndication",
+    "services": [
+      { "name": "Customer MDM", "suffix": "Domain", "description": "Golden customer profiles for personalization and compliance", "shortDescription": "Customer 360 foundation", "icon": "Users", "features": ["Identity resolution", "Consent & privacy", "360 profiles"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Product MDM", "suffix": "Domain", "description": "Standardized product data for marketplaces and catalogs", "shortDescription": "PIM-aligned product master", "icon": "Box", "features": ["Taxonomy", "Attributes", "Digital assets"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Supplier MDM", "suffix": "Domain", "description": "Trusted supplier records enabling procurement and risk controls", "shortDescription": "Vendor master governance", "icon": "Handshake", "features": ["Onboarding", "Risk scoring", "Contracts"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Location MDM", "suffix": "Domain", "description": "Unified locations and hierarchies for logistics and reporting", "shortDescription": "Sites and hierarchies", "icon": "Globe", "features": ["Geocoding", "Hierarchies", "Addresses"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Reference Data", "suffix": "Standards", "description": "Managed codesets with lineage and impact analysis", "shortDescription": "Authoritative reference data", "icon": "FileCode", "features": ["Versioning", "Stewardship", "Impact analysis"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Data Quality", "suffix": "Assurance", "description": "Profiling, rules, deduplication and continuous monitoring", "shortDescription": "DQ rules and dashboards", "icon": "CheckCircle", "features": ["Profiling", "Standardization", "Monitoring"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Integration", "suffix": "Pipelines", "description": "Real-time and batch integrations across enterprise systems", "shortDescription": "APIs and events", "icon": "Server", "features": ["APIs", "Streams", "ETL/ELT"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Stewardship", "suffix": "Workflows", "description": "Tasking, approvals, and remediation for governed operations", "shortDescription": "Operational governance", "icon": "Wrench", "features": ["Queues", "Approvals", "Audits"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Security & Compliance", "suffix": "Controls", "description": "Policies, masking, and access management for sensitive data", "shortDescription": "Defense in depth", "icon": "Shield", "features": ["RBAC", "Masking", "Audit trails"], "price": "Custom Pricing", "color": "#ef4444" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern data stack for resilient master data",
+    "list": ["Informatica", "IDMC", "Kafka", "PostgreSQL", "MongoDB", "AWS", "Azure", "Python", "Airflow", "DBT", "Docker", "Kubernetes", "Snowflake", "Google Cloud", "Git"],
+    "brandColors": {
+      "Informatica": "#ff4f1f",
+      "IDMC": "#ff4f1f",
+      "Kafka": "#231f20",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "Azure": "#0067b8",
+      "Python": "#3776AB",
+      "Airflow": "#017cee",
+      "DBT": "#ff694b",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Snowflake": "#29b5e8",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Structured, governed delivery aligned to your data strategy and operating model.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We align stakeholders, define domains, and clarify governance objectives with measurable outcomes.", "details": "Stakeholder alignment, current-state assessment, domain scoping, governance goals.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Design target architecture, operating model, and prioritized roadmap across systems and data domains.", "details": "Target architecture, platform choices, backlog creation, dependency mapping.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Model entities, relationships, match‑merge rules and stewardship workflows through iterative, validated prototypes.", "details": "Entity modeling, survivorship, workflow design, prototype iterations.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Implement pipelines, rules, APIs and dashboards with automated tests and performance validations.", "details": "Pipelines, APIs, DQ rules, automated testing, performance checks.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "Cutover in phases, monitor quality, and operationalize stewardship with training and documentation.", "details": "Phased rollout, monitoring, runbooks, enablement, continuous improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "MDM Operations & Migration",
+    "subtitle": "Keep masters clean, governed, and synchronized. Migrate platforms without disrupting downstream consumers.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Operational Stewardship",
+      "description": "Ongoing curation, anomaly resolution, and compliance reporting.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Steward queues and SLAs" },
+        { "icon": "Shield", "text": "Policy enforcement and audits" },
+        { "icon": "Zap", "text": "Proactive data quality fixes" },
+        { "icon": "Clock", "text": "Monthly metrics and reviews" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Model Migration",
+      "description": "Plan, test and execute migrations preserving lineage and history.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/on‑prem replatforming" },
+        { "icon": "Database", "text": "Schema and history migration" },
+        { "icon": "FileCode", "text": "API and integration cutover" },
+        { "icon": "Shield", "text": "Validation and reconciliation" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Operations & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Outcomes from successful MDM programs",
+    "defaultReviews": [
+      "Improved trust in analytics and reporting.",
+      "Faster onboarding and cleaner supplier data.",
+      "Customer 360 enabled better personalization.",
+      "Governance streamlined with clear stewardship.",
+      "Reduced duplication across multiple systems."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "MDM FAQs",
+    "items": [
+      { "question": "What is MDM and why do we need it?", "answer": "Master Data Management standardizes critical entities for consistent analytics, operations, and compliance." },
+      { "question": "How long does an MDM program take?", "answer": "Typical phased rollouts deliver initial domain value within months, scaling iteratively thereafter." },
+      { "question": "Which domains should we start with?", "answer": "Prioritize high-impact domains like customer, product, supplier, or location based on goals." },
+      { "question": "How do you handle data quality?", "answer": "Profiling, standardization, deduplication and continuous monitoring with stewardship workflows resolve issues." },
+      { "question": "Will this disrupt our systems?", "answer": "We design integrations to minimize disruption, using phased cutovers and robust validations." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Reliable",
+    "subtitle": "Unify your data foundation with governed masters that everyone can trust.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

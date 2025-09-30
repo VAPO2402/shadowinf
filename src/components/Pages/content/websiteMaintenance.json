@@ -1,0 +1,185 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Website Maintenance", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Proactive maintenance experts", "iconColor": "#226b6d" },
+    "title": "Website Maintenance",
+    "subtitle": "Keep your website secure, fast, and always available with proactive monitoring and care.",
+    "primaryButton": { "text": "Start Maintenance", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Plans", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "24/7", "label": "Monitoring", "icon": "Clock" },
+      { "value": "99.9%", "label": "Uptime", "icon": "Trophy" },
+      { "value": "500+", "label": "Websites Managed", "icon": "BarChart3" },
+      { "value": "ISO", "label": "Security Practices", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "subtitle": "Dependable care that prevents issues and improves performance continuously",
+    "features": [
+      { "icon": "Shield", "title": "Security First", "description": "Continuous hardening, malware scanning, backups, and rapid incident response." },
+      { "icon": "Zap", "title": "Performance Focused", "description": "Ongoing CWV tuning, database cleanup, and CDN optimization." },
+      { "icon": "Handshake", "title": "Transparent Reports", "description": "Clear monthly reports, KPIs, and prioritized improvement roadmap." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Active SLAs", "icon": "BarChart3" },
+      { "value": "<2h", "label": "Avg Response", "icon": "Timer" },
+      { "value": "98%", "label": "Client Retention", "icon": "Smile" }
+    ],
+    "ctaButton": { "text": "See plans", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Trusted By", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Websites we keep healthy and secure",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Maintenance Explained",
+    "subtitle": "Understand our monitoring, response, and optimization practices for worry‑free websites",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Website Maintenance",
+    "videoInfo": { "title": "Complete Maintenance FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Response Times", "description": "SLA coverage and escalation procedures" },
+      { "icon": "Shield", "title": "Security Measures", "description": "Hardening steps and continuous monitoring" },
+      { "icon": "Zap", "title": "Performance Care", "description": "What we optimize and how often" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Maintain", "iconColor": "#10b981" },
+    "title": "Website Maintenance Services",
+    "subtitle": "Nine essential, in‑demand services to keep your website secure, fast, and reliable",
+    "services": [
+      { "name": "Security Hardening", "suffix": "Protection", "description": "Firewalls, headers, permissions, malware prevention", "shortDescription": "Hardened security", "icon": "Shield", "features": ["WAF & headers", "Bot/malware defense", "Access policies"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Core & Plugin Updates", "suffix": "Patching", "description": "CMS, plugins, dependencies updated safely", "shortDescription": "Safe patching", "icon": "RefreshCcw", "features": ["Staging first", "Rollback plan", "Changelog review"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Backups & Recovery", "suffix": "Continuity", "description": "Automated backups with tested restores", "shortDescription": "Disaster ready", "icon": "Database", "features": ["Encrypted backups", "Geo‑redundant", "Restore drills"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Uptime Monitoring", "suffix": "Reliability", "description": "24/7 checks with instant alerts", "shortDescription": "Always on", "icon": "Clock", "features": ["Multi‑region probes", "Alert routing", "Incident runbooks"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Performance Optimization", "suffix": "Speed", "description": "CWV tuning, caching, CDN, DB cleanup", "shortDescription": "Faster pages", "icon": "Zap", "features": ["Image/CDN", "Caching layers", "DB/query tuning"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Accessibility & QA", "suffix": "Quality", "description": "WCAG checks and functional testing", "shortDescription": "Usable for all", "icon": "Users", "features": ["WCAG audits", "Regression tests", "Bug triage"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Content & CMS Support", "suffix": "Updates", "description": "Edits, publishing workflows, training", "shortDescription": "Editorial help", "icon": "FileCode", "features": ["Content changes", "Workflow setup", "Team training"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Analytics & Reporting", "suffix": "Insights", "description": "Dashboards and monthly health reports", "shortDescription": "Actionable data", "icon": "BarChart3", "features": ["GA4/Tagging", "KPI dashboards", "Monthly reports"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Migration & Hosting Care", "suffix": "Platform", "description": "Safe moves and hosting optimization", "shortDescription": "Seamless moves", "icon": "Server", "features": ["Replatforming", "TLS/HTTP3", "Cost/perf tuning"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we use",
+    "subtitle": "Modern platforms and services for dependable maintenance",
+    "list": ["WordPress", "Shopify", "Magento", "PHP", "Node.js", "MySQL", "PostgreSQL", "MongoDB", "AWS", "Cloudflare", "Docker", "Kubernetes", "Git", "Linux", "Prisma"],
+    "brandColors": {
+      "WordPress": "#21759B",
+      "Shopify": "#96BF48",
+      "Magento": "#F26322",
+      "PHP": "#777BB4",
+      "Node.js": "#339933",
+      "MySQL": "#4479A1",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "Cloudflare": "#F38020",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Git": "#F05032",
+      "Linux": "#FCC624",
+      "Prisma": "#0C344B"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A dependable routine that prevents issues and continuously improves site health.",
+    "steps": [
+      { "step": "01", "title": "Assess & Stabilize", "description": "We audit configurations, performance, and security, then stabilize critical risks immediately, effectively.", "details": "Baseline audit, fixes, and stabilization priorities.", "duration": "1 week", "icon": "Users" },
+      { "step": "02", "title": "Plan Maintenance", "description": "We define cadence, SLAs, and reporting with a clear backlog of prioritized improvements.", "details": "Maintenance calendar, SLAs, and roadmap.", "duration": "1 week", "icon": "Lightbulb" },
+      { "step": "03", "title": "Execute & Monitor", "description": "We ship updates safely, monitor uptime, and optimize performance with measurable results.", "details": "Patching, monitoring, tuning, and alerting.", "duration": "Ongoing", "icon": "Palette" },
+      { "step": "04", "title": "Review & Improve", "description": "We share reports, review incidents, and refine the roadmap to drive continuous improvements.", "details": "Reports, postmortems, and roadmap updates.", "duration": "Monthly", "icon": "Code" },
+      { "step": "05", "title": "Evolve & Scale", "description": "We support migrations, new features, and scaling initiatives while keeping reliability strong.", "details": "Migrations and platform changes.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Website Maintenance & Migration",
+    "subtitle": "Keep your site secure, fast, and up‑to‑date. Move platforms or hosting safely.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Core, plugin & dependency updates" },
+        { "icon": "Shield", "text": "Security hardening and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Server Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Hosting/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "CMS/stack migrations (WP, Shopify, custom)" },
+        { "icon": "Shield", "text": "SEO & redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Peace of mind from reliable protection and care",
+    "defaultReviews": [
+      "Our uptime and speed improved dramatically.",
+      "Security issues vanished after onboarding.",
+      "They handle changes quickly and professionally.",
+      "Reporting is clear and actionable each month.",
+      "Confident our site is in safe hands."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Website Maintenance FAQs",
+    "items": [
+      { "question": "What does a maintenance plan include?", "answer": "Security hardening, updates, performance tuning, uptime monitoring, backups, and monthly reports are covered." },
+      { "question": "Do you support WordPress and Shopify?", "answer": "Yes, we maintain WordPress, Shopify, Magento, custom PHP, Node, and more." },
+      { "question": "Can you help after a hack?", "answer": "We clean infections, restore from backups, harden security, and prevent future incidents quickly." },
+      { "question": "Will maintenance impact my SEO?", "answer": "Our process protects SEO; we test redirects, sitemaps, and core vitals before changes." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready for worry‑free uptime?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Protect And Improve",
+    "titleHighlight": "Continuously",
+    "subtitle": "Get a tailored maintenance plan aligned to your goals and technology stack.",
+    "primaryButton": { "text": "Get A Maintenance Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

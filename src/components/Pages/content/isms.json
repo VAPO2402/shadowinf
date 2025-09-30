@@ -1,0 +1,175 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "ISMS", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "ISO 27001 aligned experts", "iconColor": "#226b6d" },
+    "title": "Information Security Management System (ISMS)",
+    "subtitle": "Establish, implement, and continuously improve information security across people, process, and technology.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "50+", "label": "ISMS Programs", "icon": "BarChart3" },
+      { "value": "100%", "label": "Audit Pass", "icon": "Smile" },
+      { "value": "ISO", "label": "27001/27701", "icon": "Handshake" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Practical, audit‑ready security outcomes—not paperwork for shelves",
+    "features": [
+      { "icon": "Zap", "title": "Risk‑Driven", "description": "Controls prioritized by risk to business, not generic checklists or trends." },
+      { "icon": "Shield", "title": "Compliance‑Ready", "description": "Artifacts, evidence, and governance mapped directly to ISO clauses." },
+      { "icon": "Handshake", "title": "Enablement First", "description": "We upskill teams to own security culture beyond certification milestones." }
+    ],
+    "stats": [
+      { "value": "50+", "label": "Programs Delivered", "icon": "BarChart3" },
+      { "value": "100%", "label": "Audit Success", "icon": "Smile" },
+      { "value": "6 mo", "label": "Avg Implementation", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by regulated and high‑growth organizations",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Fintech Co", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "HealthTech", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Edu SaaS", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Retail Cloud", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Manufacturing", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Clinics", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Beauty Chain", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" },
+      { "name": "Logistics", "countries": ["CAN"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Education", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand certification scope, evidence, tooling options, and stakeholder responsibilities clearly",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "ISMS Program FAQ",
+    "videoInfo": { "title": "Complete ISMS FAQ", "subtitle": "Clarity on process and outcomes" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Typical phases and realistic schedules" },
+      { "icon": "Shield", "title": "Controls", "description": "How Annex A maps to risks" },
+      { "icon": "Handshake", "title": "Support", "description": "Post‑audit maintenance and improvements" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "ISMS Services",
+    "subtitle": "End‑to‑end implementation, audits, training and continuous improvement",
+    "services": [
+      { "name": "ISO 27001 Implementation", "suffix": "Program", "description": "Design and implement an audit‑ready ISMS tailored to your risks", "shortDescription": "End‑to‑end ISMS", "icon": "Shield", "features": ["Scope & SoA", "Annex A Controls", "Evidence & KPIs"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Risk Assessment & Treatment", "suffix": "Analysis", "description": "Identify threats, evaluate risks, and select proportionate treatments", "shortDescription": "Comprehensive risk", "icon": "BarChart3", "features": ["Context & Assets", "Risk Register", "Treatment Plan"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Policies & Procedures", "suffix": "Governance", "description": "Author enterprise security policies, SOPs, and mandatory documents", "shortDescription": "Policy suite", "icon": "FileCode", "features": ["Policy Framework", "SOPs & Templates", "Approval Workflow"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Internal ISMS Audit", "suffix": "Assurance", "description": "Independent internal audits with findings, CAPA, and readiness score", "shortDescription": "Internal audit", "icon": "RefreshCcw", "features": ["Audit Plan", "Evidence Review", "CAPA Tracking"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "SoA & Control Implementation", "suffix": "Controls", "description": "Implement technical and organizational controls mapped to risks", "shortDescription": "Control rollout", "icon": "Wrench", "features": ["Annex A Controls", "Procedural Controls", "Validation"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Security Awareness Training", "suffix": "Enablement", "description": "Role‑based training, phishing drills and culture building programs", "shortDescription": "Awareness & drills", "icon": "Users", "features": ["Role‑Based Tracks", "Simulations", "Reports"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Incident Response Planning", "suffix": "Resilience", "description": "Prepare IR playbooks, conduct tabletop exercises and after‑action reviews", "shortDescription": "IR readiness", "icon": "Rocket", "features": ["IR Plan & RACI", "Runbooks", "Exercises"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Continuous Monitoring & KPIs", "suffix": "Operations", "description": "Define metrics, dashboards, and review cadence for ongoing performance", "shortDescription": "Metrics & reviews", "icon": "Database", "features": ["Dashboards", "Alerts", "Management Reviews"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Compliance Readiness (SOC2/GDPR)", "suffix": "Mapping", "description": "Map ISMS controls to SOC2 and privacy frameworks for audits", "shortDescription": "Cross‑compliance", "icon": "Braces", "features": ["SOC2 Mapping", "GDPR Controls", "Evidence Library"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Proven platforms supporting governance, risk and compliance",
+    "list": ["SIEM", "Vulnerability Scanners", "Ticketing", "Documentation", "Cloud Security", "Password Managers", "MFA", "Backups"],
+    "brandColors": {
+      "SIEM": "#326CE5",
+      "Vulnerability Scanners": "#f59e0b",
+      "Ticketing": "#16A34A",
+      "Documentation": "#64748B",
+      "Cloud Security": "#2563EB",
+      "Password Managers": "#8B5CF6",
+      "MFA": "#F97316",
+      "Backups": "#0EA5E9"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Clear phases delivering measurable, audit‑ready outcomes on time",
+    "steps": [
+      { "step": "01", "title": "Context & Scoping", "description": "Define scope, stakeholders, assets, and compliance targets aligned with clear, measurable business priorities.", "details": "Context, scope, parties, interested stakeholders, inventory.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Risk & Governance", "description": "Assess risks, document treatment plans, and formalize governance structure, responsibilities, and organization‑wide accountability.", "details": "Risk register, SoA, RACI and governance.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Controls & Policies", "description": "Implement prioritized controls and publish policies with change management, approvals, and cross‑department adoption.", "details": "Controls implementation and policy management.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Operate & Monitor", "description": "Run ISMS operations, collect evidence, monitor KPIs, and conduct internal audits regularly.", "details": "Operations, evidence, KPIs, internal audit.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Review & Improve", "description": "Perform management reviews, address findings, and drive continual improvements for sustained security maturity.", "details": "Management reviews, CAPA, improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "ISMS Operations & Upgrades",
+    "subtitle": "Maintain certification, adapt controls, and evolve with changing risks and regulations.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Policies, training, evidence collection and periodic reviews to sustain compliance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Quarterly internal audits" },
+        { "icon": "Shield", "text": "Evidence and artifact management" },
+        { "icon": "Zap", "text": "Phishing drills and awareness" },
+        { "icon": "Clock", "text": "KPI tracking and reports" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Program Enhancements",
+      "description": "Scope expansion, framework mappings and control modernization without disruption.",
+      "features": [
+        { "icon": "Server", "text": "Cloud control hardening" },
+        { "icon": "Database", "text": "Centralized evidence repositories" },
+        { "icon": "FileCode", "text": "Framework mappings (SOC2, GDPR)" },
+        { "icon": "Shield", "text": "Business continuity improvements" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Security outcomes that auditors and teams appreciate",
+    "defaultReviews": [
+      "Structured approach and excellent documentation.",
+      "Clear timelines with effective stakeholder communication.",
+      "Practical controls that improved our posture.",
+      "Great training and culture building support.",
+      "Audit sailed smoothly with their guidance."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA"
+    ]
+  },
+  "faq": {
+    "title": "ISMS FAQs",
+    "items": [
+      { "question": "How long does ISO 27001 implementation take?", "answer": "Typical small‑to‑mid organizations complete in 4–6 months depending on scope and readiness." },
+      { "question": "Do you help post‑certification?", "answer": "Yes. We provide operations support, internal audits, metrics and continual improvement guidance." },
+      { "question": "Can we reuse existing policies?", "answer": "We assess current artifacts, align to ISO requirements, and adapt with minimal disruption." },
+      { "question": "Which tools do you recommend?", "answer": "Tooling is selected based on context and risk; we remain vendor‑neutral and practical." },
+      { "question": "Do you cover SOC2 or GDPR?", "answer": "We map ISMS controls to SOC2 and privacy frameworks for efficient multi‑compliance." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale securely?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Secure Growth With",
+    "titleHighlight": "ISMS",
+    "subtitle": "Operational security that supports audits, customers and long‑term business goals.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+
+

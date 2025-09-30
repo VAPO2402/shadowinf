@@ -1,0 +1,184 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Chatbot", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Bot", "text": "Intelligent chatbot solutions", "iconColor": "#226b6d" },
+    "title": "Chatbot",
+    "subtitle": "Design, build, and scale chatbots that automate support, boost sales, and delight users.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "100+", "label": "Bots Deployed", "icon": "BarChart3" },
+      { "value": "95%", "label": "CSAT", "icon": "Smile" },
+      { "value": "24/7", "label": "Automation", "icon": "Handshake" },
+      { "value": "99.9%", "label": "Uptime", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We craft reliable chatbots with measurable impact and enterprise-grade safety",
+    "features": [
+      { "icon": "Zap", "title": "Natural Conversations", "description": "Human-like flows with fallback, guardrails, and multilingual understanding." },
+      { "icon": "Shield", "title": "Secure By Design", "description": "PII redaction, rate limiting, audit logs, and governance controls." },
+      { "icon": "Handshake", "title": "Proven Outcomes", "description": "Reduced handle time, higher conversions, and actionable analytics dashboards." }
+    ],
+    "stats": [
+      { "value": "100+", "label": "Chatbots Delivered", "icon": "BarChart3" },
+      { "value": "95%", "label": "Avg CSAT", "icon": "Smile" },
+      { "value": "<30s", "label": "Median Resolution", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by global teams for scalable conversational experiences",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we design, secure, and scale production chatbots across platforms",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Chatbot Solutions",
+    "videoInfo": { "title": "Chatbot FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Go-Live Timelines", "description": "From prototype to production with staged rollouts" },
+      { "icon": "Shield", "title": "Safety Controls", "description": "Content filters, redaction, and incident response" },
+      { "icon": "Handshake", "title": "Post-launch Care", "description": "Tuning, monitoring, and improvement cycles" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Chatbot Services",
+    "subtitle": "End-to-end chatbot development for web, mobile, and messaging platforms",
+    "services": [
+      { "name": "GenAI Chatbots", "suffix": "LLM", "description": "RAG-enabled assistants grounded in your knowledge base", "shortDescription": "RAG assistants", "icon": "BrainCircuit", "features": ["Vector search", "Guardrails", "Observability"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Customer Support Bots", "suffix": "CX", "description": "Resolve tickets automatically with smart escalations", "shortDescription": "Automated support", "icon": "MessageCircle", "features": ["Triggers", "Fallbacks", "CSAT tracking"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Sales & Lead Bots", "suffix": "Growth", "description": "Qualify leads, schedule demos, and drive conversions", "shortDescription": "Lead conversion", "icon": "Rocket", "features": ["CRM sync", "Scoring", "Calendars"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "WhatsApp Chatbots", "suffix": "WA", "description": "Green‑tick setups, templates, and flows on WhatsApp Business", "shortDescription": "WhatsApp flows", "icon": "Smartphone", "features": ["WABA", "Broadcasts", "Catalog"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Website Chat Widgets", "suffix": "Web", "description": "Drop‑in chat widgets with brand styling and analytics", "shortDescription": "Web widget", "icon": "Globe", "features": ["Theming", "Events", "A/B"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Voicebots & IVR", "suffix": "Voice", "description": "Telephony bots with natural speech and call routing", "shortDescription": "Voice assistants", "icon": "Play", "features": ["STT/TTS", "DTMF", "Call flows"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Agent Assist", "suffix": "Copilot", "description": "Suggest replies and knowledge while agents chat live", "shortDescription": "Agent copilot", "icon": "Users", "features": ["Knowledge", "Snippets", "Shortcuts"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Analytics & Monitoring", "suffix": "Ops", "description": "Dashboards, alerts, and continuous improvement loops", "shortDescription": "Bot analytics", "icon": "BarChart3", "features": ["Funnel", "NPS/CSAT", "Replay"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Compliance & Security", "suffix": "GRC", "description": "Data retention, access control, and regulatory compliance", "shortDescription": "Governance", "icon": "Shield", "features": ["PII control", "RBAC", "Audits"], "price": "Custom Pricing", "color": "#ef4444" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern stack for safe, reliable chat experiences",
+    "list": ["OpenAI", "Anthropic", "Vertex AI", "LangChain", "Python", "Node.js", "PostgreSQL", "MongoDB", "Redis", "Docker", "Kubernetes", "Supabase", "Twilio", "WhatsApp Business", "React"],
+    "brandColors": {
+      "OpenAI": "#74AA9C",
+      "Anthropic": "#000000",
+      "Vertex AI": "#4285F4",
+      "LangChain": "#16a34a",
+      "Python": "#3776AB",
+      "Node.js": "#3C873A",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Redis": "#DC382D",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Supabase": "#3ECF8E",
+      "Twilio": "#F22F46",
+      "WhatsApp Business": "#25D366",
+      "React": "#61DAFB"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Clear phases ensure dependable delivery and measurable outcomes for every chatbot project.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Align goals, users, channels, and constraints to define chatbot success criteria.", "details": "Stakeholder interviews, channel selection, risk assessment, KPI alignment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Conversation Design", "description": "Map intents, entities, guardrails, and fallbacks for natural, safe conversations.", "details": "Flows, edge cases, multilingual support, escalation paths, compliance.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Build & Integrations", "description": "Implement NLU, RAG, and API integrations with testable modular architecture.", "details": "Knowledge ingestion, CRM sync, analytics events, QA environments.", "duration": "2-4 weeks", "icon": "Code" },
+      { "step": "04", "title": "Evaluation & Hardening", "description": "Test safety, load, and quality; improve responses and reduce hallucinations.", "details": "Safety filters, red-teaming, latency tuning, failover, observability.", "duration": "2-3 weeks", "icon": "Shield" },
+      { "step": "05", "title": "Launch & Optimization", "description": "Gradual rollout, monitor metrics, and iterate for retention and satisfaction.", "details": "A/B tests, alerting, dashboards, weekly reviews, continuous improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Chatbot Maintenance & Migration",
+    "subtitle": "Keep bots accurate, secure, and compliant. Migrate platforms without disruption or data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates, monitoring, and tuning for best performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Prompt, policy, and model updates" },
+        { "icon": "Shield", "text": "Safety reviews and anomaly alerts" },
+        { "icon": "Zap", "text": "Latency, cost, and quality optimization" },
+        { "icon": "Clock", "text": "Monthly reports with improvement plan" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Channel Migration",
+      "description": "Switch providers or channels with structured validation and rollbacks.",
+      "features": [
+        { "icon": "Server", "text": "Provider or hosting replatforming" },
+        { "icon": "Database", "text": "Knowledge and context migration" },
+        { "icon": "FileCode", "text": "Flow and integration portability" },
+        { "icon": "Shield", "text": "Compliance mapping and retention" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Results from conversational experiences people enjoy",
+    "defaultReviews": [
+      "Response quality significantly improved support satisfaction.",
+      "Great implementation speed and thoughtful conversation design.",
+      "Analytics drove steady gains after launch.",
+      "Reliable uptime with strong security posture.",
+      "Meaningful automation without compromising experience."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Chatbot FAQs",
+    "items": [
+      { "question": "How quickly can we launch a chatbot?", "answer": "Most projects launch within weeks depending on scope, integrations, and channel approvals." },
+      { "question": "Do you support WhatsApp, web, and other channels?", "answer": "Yes, we build for web, WhatsApp, voice, and more with unified management." },
+      { "question": "How do you ensure chatbot safety?", "answer": "We implement guardrails, redaction, monitoring, and policies to prevent harmful outputs." },
+      { "question": "Can the bot use our documents and data?", "answer": "Yes, through secure knowledge ingestion with permissions, retention, and audit logs." },
+      { "question": "What ongoing support is included?", "answer": "We provide tuning, analytics, updates, and maintenance with clear SLAs." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Launch dependable chat experiences that reduce costs and increase satisfaction.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}

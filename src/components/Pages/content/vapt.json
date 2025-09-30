@@ -1,0 +1,176 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "VAPT", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Certified security experts", "iconColor": "#226b6d" },
+    "title": "VAPT",
+    "subtitle": "Identify vulnerabilities and validate defenses with comprehensive, real‑world security testing across environments.",
+    "primaryButton": { "text": "Start Your Assessment", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Methodology", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "500+", "label": "Assessments", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" },
+      { "value": "ISO", "label": "27001 Aligned", "icon": "Trophy" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "subtitle": "Security-first partners delivering measurable risk reduction and clear remediation guidance",
+    "features": [
+      { "icon": "Zap", "title": "Threat‑Led", "description": "Real attacker techniques, tooling, and playbooks reflect credible threat actors." },
+      { "icon": "Shield", "title": "Actionable", "description": "Prioritized fixes with proof, severity, impact, and hardening recommendations." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Collaborative reviews, retests, and continuous guidance until closure." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Enterprises Secured", "icon": "BarChart3" },
+      { "value": "98%", "label": "Remediation Rate", "icon": "Smile" },
+      { "value": "24h", "label": "Initial Report", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises across regulated industries",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Banking", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Healthcare", "countries": ["IND"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Retail", "countries": ["UK"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Logistics", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "SaaS", "countries": ["SGP"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Manufacturing", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Education", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Energy", "countries": ["UAE"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Telecom", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our approach to vulnerability assessment and penetration testing in plain language",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - VAPT Methodology",
+    "videoInfo": { "title": "Complete VAPT FAQ", "subtitle": "Scope, methodology, deliverables, and retesting" },
+    "features": [
+      { "icon": "Clock", "title": "Engagement Timelines", "description": "Clear phases and expected durations" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Rigorous validation and peer reviews" },
+      { "icon": "Handshake", "title": "Post‑engagement Support", "description": "Remediation assistance and retesting" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Test", "iconColor": "#10b981" },
+    "title": "VAPT Services",
+    "subtitle": "Latest, trending, and high‑demand security assessments for modern attack surfaces",
+    "services": [
+      { "name": "Web Applications", "suffix": "Testing", "description": "OWASP‑aligned testing for modern web stacks", "shortDescription": "OWASP web testing", "icon": "Code", "features": ["Auth & session", "Business logic", "API integration"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "APIs & Microservices", "suffix": "Security", "description": "API abuse, authorization flaws, and injection defects", "shortDescription": "API security tests", "icon": "Server", "features": ["AuthZ bypass", "Rate limiting", "Schema attacks"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Mobile Apps", "suffix": "VAPT", "description": "Android/iOS testing including storage and transport", "shortDescription": "Mobile security", "icon": "Smartphone", "features": ["Runtime hooks", "Insecure storage", "Cert pinning"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Cloud Infrastructure", "suffix": "Assessment", "description": "Misconfigurations, exposed services, and privilege escalation", "shortDescription": "Cloud posture", "icon": "Box", "features": ["IAM drift", "Network exposure", "Logging gaps"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "External Network", "suffix": "Pentest", "description": "Internet‑facing assets enumeration and exploitation", "shortDescription": "Perimeter testing", "icon": "Globe", "features": ["Attack surface", "Service exploits", "Credential attacks"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Internal Network", "suffix": "Pentest", "description": "Lateral movement, privilege escalation, and data exposure", "shortDescription": "Inside threat", "icon": "Database", "features": ["AD attacks", "Segmentation", "Data exfiltration"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Wireless", "suffix": "Security", "description": "Rogue APs, encryption weaknesses, and captive portals", "shortDescription": "Wi‑Fi testing", "icon": "Wifi", "features": ["WPA flaws", "Evil twin", "Captive portal"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Red Team", "suffix": "Simulation", "description": "Goal‑oriented adversary emulation across vectors", "shortDescription": "Adversary simulation", "icon": "Braces", "features": ["OSINT & phishing", "Initial access", "Persistence"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Compliance", "suffix": "Assessments", "description": "Security validation aligned to ISO, PCI, HIPAA, and SOC2", "shortDescription": "Compliance checks", "icon": "Shield", "features": ["Gap analysis", "Controls testing", "Evidence mapping"], "price": "Custom Pricing", "color": "#16a34a" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we use",
+    "subtitle": "Industry‑standard frameworks, methodologies, and security platforms",
+    "list": ["OWASP", "NIST", "MITRE ATT&CK", "Burp Suite", "Nmap", "Kali", "Metasploit", "AWS", "Azure", "GCP", "Wireshark"],
+    "brandColors": {
+      "OWASP": "#2F65A7",
+      "NIST": "#00467F",
+      "MITRE ATT&CK": "#D2322D",
+      "Burp Suite": "#FF6633",
+      "Nmap": "#2B6CB0",
+      "Kali": "#2aa3db",
+      "Metasploit": "#1f2937",
+      "AWS": "#FF9900",
+      "Azure": "#0078D4",
+      "GCP": "#4285F4",
+      "Wireshark": "#1679A7"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Collaborative, evidence‑driven workflow that finds vulnerabilities and accelerates remediation",
+    "steps": [
+      { "step": "01", "title": "Scoping & Objectives", "description": "We define systems, objectives, and constraints to ensure focused, effective security testing.", "details": "Targets, constraints, timelines, and communications", "duration": "1-3 days", "icon": "Users" },
+      { "step": "02", "title": "Recon & Threat Modeling", "description": "We enumerate assets and model realistic threats to prioritize impactful attack paths.", "details": "Discovery, fingerprinting, threat modeling", "duration": "3-7 days", "icon": "Lightbulb" },
+      { "step": "03", "title": "Exploitation & Validation", "description": "We exploit confirmed weaknesses and validate impact with careful, controlled proof.", "details": "Exploit development, impact validation", "duration": "1-2 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Reporting & Fix Guidance", "description": "We deliver prioritized findings with reproduction steps and clear remediation guidance.", "details": "Prioritized report, severity, repro steps", "duration": "2-4 days", "icon": "Code" },
+      { "step": "05", "title": "Retest & Assurance", "description": "We verify implemented fixes and provide assurance on residual risk and posture.", "details": "Retesting, validation, assurance letter", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Continuous Security", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Security Hardening & Remediation Support",
+    "subtitle": "Keep environments hardened with guidance, monitoring, and periodic validation.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Hardening",
+      "description": "Proactive updates and reviews to reduce attack surface.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Patch & dependency management" },
+        { "icon": "Shield", "text": "Security controls validation" },
+        { "icon": "Zap", "text": "Performance and stability tuning" },
+        { "icon": "Clock", "text": "Monthly reports & SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Architecture Improvements",
+      "description": "Plan and validate changes for stronger security posture.",
+      "features": [
+        { "icon": "Server", "text": "Network segmentation and zoning" },
+        { "icon": "Database", "text": "Secrets and data protection" },
+        { "icon": "FileCode", "text": "Secure SDLC integration" },
+        { "icon": "Shield", "text": "Compliance mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Security", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Trust",
+    "subtitle": "Validated impact with measurable security outcomes",
+    "defaultReviews": [
+      "Clear, actionable findings that our teams could implement fast.",
+      "Professional, thorough, and focused on real‑world risk.",
+      "Best reporting and remediation guidance we have seen.",
+      "Transparent process with constant collaboration.",
+      "Excellent retesting and assurance after fixes."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_"
+    ]
+  },
+  "faq": {
+    "title": "VAPT FAQs",
+    "items": [
+      { "question": "What is VAPT?", "answer": "Vulnerability Assessment and Penetration Testing identifies weaknesses and validates exploitability for practical risk reduction." },
+      { "question": "How long does a VAPT take?", "answer": "Timelines depend on scope and complexity; we define phases, milestones, and deliverables up front." },
+      { "question": "Will testing impact production?", "answer": "We coordinate windows, safeguards, and non‑destructive methods; production testing is controlled and approved." },
+      { "question": "Do you provide retesting?", "answer": "Yes, we verify fixes and update the report with status and evidence." },
+      { "question": "Which standards do you follow?", "answer": "OWASP, NIST, and industry best practices aligned with your compliance requirements." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to strengthen security?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Improve",
+    "titleHighlight": "Security",
+    "subtitle": "Get a clear picture of your risk and a prioritized plan to fix it.",
+    "primaryButton": { "text": "Get A VAPT Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

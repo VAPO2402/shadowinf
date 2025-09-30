@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "OSInt", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Expert Open-Source Intelligence", "iconColor": "#226b6d" },
+    "title": "Open Source Intelligence (OSINT)",
+    "subtitle": "Actionable intelligence from public data to mitigate risk, monitor threats, and protect brands.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" },
+      { "value": "50+", "label": "Data Sources", "icon": "Database" },
+      { "value": "98%", "label": "Accuracy", "icon": "CheckCircle" },
+      { "value": "Global", "label": "Coverage", "icon": "Globe" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Specialized OSInt analysts, secure workflows, and verifiable, decision‑ready intelligence.",
+    "features": [
+      { "icon": "Zap", "title": "Real-Time Signals", "description": "Stream alerts from diverse sources with prioritized context and confidence scoring." },
+      { "icon": "Shield", "title": "Secure & Compliant", "description": "Hardened processes, privacy‑first methods, and auditable reporting pipelines." },
+      { "icon": "Handshake", "title": "Analyst Partnership", "description": "Collaborate with experienced researchers for tailored investigations and deeper insights." }
+    ],
+    "stats": [
+      { "value": "10k+", "label": "Indicators Tracked", "icon": "BarChart3" },
+      { "value": "120+", "label": "Countries Covered", "icon": "Globe" },
+      { "value": "<2h", "label": "Avg Response", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by security teams, enterprises, and fast‑growing brands",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "See how our OSInt workflows deliver timely, relevant, and actionable intelligence.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - OSInt Services",
+    "videoInfo": { "title": "Complete OSInt FAQ", "subtitle": "Methods, ethics, sources, and delivery formats" },
+    "features": [
+      { "icon": "Clock", "title": "Alert SLAs", "description": "Response targets and escalation paths" },
+      { "icon": "Shield", "title": "Data Handling", "description": "Compliance and privacy safeguards" },
+      { "icon": "Handshake", "title": "Engagement", "description": "Analyst collaboration and reporting cadence" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "OSInt Services",
+    "subtitle": "Nine in‑demand services providing proactive visibility, risk reduction, and investigative depth.",
+    "services": [
+      { "name": "Threat Intelligence", "suffix": "Monitoring", "description": "Continuously track indicators, campaigns, and chatter for emerging threats.", "shortDescription": "Track active threats", "icon": "Shield", "features": ["IOC tracking", "Actor profiling", "Campaign watch"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Digital Footprint Analysis", "suffix": "Exposure", "description": "Map exposed assets, leaked data, and public identifiers across platforms.", "shortDescription": "Surface exposures", "icon": "Globe", "features": ["Asset inventory", "Leak discovery", "Remediation tips"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Dark Web Monitoring", "suffix": "Recon", "description": "Monitor marketplaces and forums for stolen data, access, or brand abuse.", "shortDescription": "Watch dark markets", "icon": "Box", "features": ["Marketplace scanning", "Credential dumps", "Brand abuse"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Brand & Executive Protection", "suffix": "Risk", "description": "Detect impersonation, doxxing attempts, and targeted narratives before escalation.", "shortDescription": "Protect reputation", "icon": "Users", "features": ["Impersonation alerts", "Doxxing signals", "Narrative tracking"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Social Media Intelligence", "suffix": "SOCMINT", "description": "Extract insights from public posts, comments, and communities at scale.", "shortDescription": "Analyze social data", "icon": "MessageCircle", "features": ["Community mapping", "Trend detection", "Sentiment signals"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Technical Footprinting", "suffix": "Recon", "description": "Identify infrastructure, technologies, and misconfigurations revealing attack surfaces.", "shortDescription": "Map infrastructure", "icon": "Server", "features": ["DNS/host intel", "Stack enumeration", "Misconfig alerts"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Data Breach Investigation", "suffix": "Forensics", "description": "Correlate leaked records, validate sources, and assess breach scope and impact.", "shortDescription": "Validate breaches", "icon": "Database", "features": ["Leak correlation", "Source validation", "Impact analysis"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Attack Surface Mapping", "suffix": "ASM", "description": "Continuously discover internet‑facing assets and prioritize remediation actions.", "shortDescription": "Discover assets", "icon": "Braces", "features": ["Auto discovery", "Risk scoring", "Remediation"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Incident Support Reporting", "suffix": "Response", "description": "Rapid analyst reports consolidating evidence, context, and recommended actions.", "shortDescription": "Rapid reports", "icon": "FileCode", "features": ["Evidence packs", "Context briefs", "Action plans"], "price": "Custom Pricing", "color": "#2563eb" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we apply",
+    "subtitle": "Open‑source frameworks, data stores, and automation to scale OSInt operations",
+    "list": ["Python", "PostgreSQL", "MongoDB", "AWS", "Google Cloud", "Docker", "Kubernetes", "JavaScript", "TypeScript", "Git"],
+    "brandColors": {
+      "Python": "#3776AB",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "Google Cloud": "#4285F4",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "JavaScript": "#F7DF1E",
+      "TypeScript": "#3178C6",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Standardized investigations delivering verified, contextual intelligence you can act upon.",
+    "steps": [
+      { "step": "01", "title": "Scoping & Objectives", "description": "Clarify goals, risk profile, and coverage scope to align deliverables with operational needs.", "details": "Stakeholder alignment and objective definition", "duration": "1-3 days", "icon": "Users" },
+      { "step": "02", "title": "Collection Plan", "description": "Design targeted collection across sources, automate retrieval, and define validation checkpoints.", "details": "Source list and automation setup", "duration": "2-5 days", "icon": "Lightbulb" },
+      { "step": "03", "title": "Enrichment & Correlation", "description": "Normalize, enrich, and correlate data to reveal entities, relationships, and meaningful patterns.", "details": "Entity resolution and context building", "duration": "3-7 days", "icon": "Palette" },
+      { "step": "04", "title": "Analysis & Verification", "description": "Apply analytic methods, verify claims, and prioritize findings with confidence scoring.", "details": "Verification and priority scoring", "duration": "3-7 days", "icon": "Code" },
+      { "step": "05", "title": "Reporting & Handover", "description": "Deliver concise reports with evidence, context, and recommended actions for timely decisions.", "details": "Briefings and delivery", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Operational Support & Transitions",
+    "subtitle": "Sustain monitoring, adapt sources, and migrate infrastructure without losing coverage or fidelity.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Monitoring",
+      "description": "Keep watchlists fresh and alerting tuned for evolving threats.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Source updates and tuning" },
+        { "icon": "Shield", "text": "Access hygiene and controls" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Transitions",
+      "description": "Plan and execute platform moves while preserving critical pipelines and history.",
+      "features": [
+        { "icon": "Server", "text": "Infra replatforming (cloud/VPS)" },
+        { "icon": "Database", "text": "Data migration without loss" },
+        { "icon": "FileCode", "text": "Pipeline portability" },
+        { "icon": "Shield", "text": "Compliance and audit continuity" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Support & Transitions", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Validated by teams that depend on timely intelligence",
+    "defaultReviews": [
+      "Rapid insights with clear, practical next steps.",
+      "Reliable alerts and thorough investigative support.",
+      "Professional analysts who understand our risk context.",
+      "Consistent quality and measurable impact.",
+      "Trusted partner for ongoing monitoring."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "OSInt FAQs",
+    "items": [
+      { "question": "What sources are included in OSInt?", "answer": "We cover surface web, social platforms, code repositories, paste sites, forums, and select dark‑web sources." },
+      { "question": "How do you ensure data privacy and compliance?", "answer": "We only use publicly available information and follow strict privacy, compliance, and ethical guidelines." },
+      { "question": "What deliverables do we receive?", "answer": "You get analyst reports, dashboards, alerts, and evidence packs with context and actions." },
+      { "question": "How fast are alerts delivered?", "answer": "We operate 24/7 monitoring with SLAs tailored to severity and client requirements." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to monitor globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Intelligence",
+    "titleHighlight": "That Matters",
+    "subtitle": "Activate proactive visibility with OSInt that supports decisions and reduces risk.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

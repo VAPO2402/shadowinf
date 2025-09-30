@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "ERM Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning ERM engineering team", "iconColor": "#226b6d" },
+    "title": "ERM Development",
+    "subtitle": "We build enterprise risk platforms that streamline governance, strengthen controls, and deliver measurable resilience.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "ERM Deployments", "icon": "BarChart3" },
+      { "value": "99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "7 yrs", "label": "Avg Engagement", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We deliver secure, scalable ERM systems tailored to your regulatory and operational context",
+    "features": [
+      { "icon": "Zap", "title": "Lightning Fast", "description": "Sub‑3s loads via smart assets, caching & code‑splitting." },
+      { "icon": "Shield", "title": "Rock Solid", "description": "Hardened configs, secure code & proactive monitoring." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Weekly demos, clear comms & transparent progress." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "ERM Programs", "icon": "BarChart3" },
+      { "value": "99%", "label": "SLA Adherence", "icon": "Smile" },
+      { "value": "7 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises across regulated and high-growth industries",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we implement ERM platforms with strong governance, automation, and analytics",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - ERM Development Process",
+    "videoInfo": { "title": "Complete Development FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Project Timelines", "description": "Detailed breakdown of implementation phases" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Our testing and security protocols" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post-launch maintenance and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "ERM Modules & Integrations",
+    "subtitle": "Nine essential, high-demand ERM services for modern, compliant, and resilient organizations",
+    "services": [
+      { "name": "Risk Identification", "suffix": "& Assessment", "description": "Systematic risk capture with scoring models", "shortDescription": "Capture and assess risks", "icon": "Users", "features": ["Likelihood & impact", "Risk taxonomy", "KRIs"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Risk Register", "suffix": "Implementation", "description": "Centralized risk repository with workflows", "shortDescription": "Unified risk register", "icon": "Database", "features": ["Ownership", "Lifecycle", "Reviews"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Controls", "suffix": "Design & Automation", "description": "Map controls, automate tests, and evidence", "shortDescription": "Automate control testing", "icon": "Wrench", "features": ["Control library", "RACI & tasks", "Evidence vault"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Compliance", "suffix": "Management", "description": "Framework mapping across ISO, SOC, PCI", "shortDescription": "Unified compliance ops", "icon": "Shield", "features": ["Gap analysis", "Mappings", "Audits"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Third-Party", "suffix": "Risk Management", "description": "Vendor onboarding, assessments, and monitoring", "shortDescription": "TPRM automation", "icon": "Handshake", "features": ["Questionnaires", "SLAs & issues", "Scorecards"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Incidents", "suffix": "& Issue Management", "description": "Capture, triage, remediate with SLAs", "shortDescription": "Incident workflows", "icon": "AlertTriangle", "features": ["Root cause", "CAPA", "Status"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Risk", "suffix": "Modeling & Analytics", "description": "Dashboards, heatmaps, and trend analysis", "shortDescription": "Risk analytics", "icon": "BarChart3", "features": ["Heatmaps", "Trends", "Forecasts"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Policy", "suffix": "Management", "description": "Policy lifecycle with attestations", "shortDescription": "Policy governance", "icon": "FileCode", "features": ["Versions", "Attestations", "Reviews"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Reporting", "suffix": "Dashboards", "description": "Executive and operational reporting suites", "shortDescription": "Stakeholder reporting", "icon": "Globe", "features": ["Exec dashboards", "Exports", "Schedules"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for secure, scalable ERM solutions",
+    "list": ["PHP", "MySQL", "PostgreSQL", "MongoDB", "AWS", "CSS Frameworks", "JavaScript", "TypeScript", "Python", "Prisma", "Supabase", "Docker", "Kubernetes", "Google Cloud", "Git"],
+    "brandColors": {
+      "PHP": "#777BB4",
+      "MySQL": "#4479A1",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "CSS Frameworks": "#38BDF8",
+      "JavaScript": "#F7DF1E",
+      "TypeScript": "#3178C6",
+      "Python": "#3776AB",
+      "Prisma": "#0C344B",
+      "Supabase": "#3ECF8E",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A structured approach delivering compliant, auditable, and business-aligned ERM outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We clarify risk objectives, stakeholders, and constraints to define measurable ERM outcomes.", "details": "Stakeholder interviews, risk vision, constraints, and measurable outcomes.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design workflows, integrations, and data models aligned with frameworks and governance.", "details": "Architecture, workflows, integrations, data model, and governance alignment.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We prototype risk, control, and compliance experiences for clarity, adoption, and usability.", "details": "UI/UX, prototypes, validation, and design system for ERM modules.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement modules, automate tests, and validate controls with security-first engineering practices.", "details": "Module development, automation, integration, and security validations.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We deploy, train users, track metrics, and continuously improve program effectiveness and value.", "details": "Deployment, training, metrics tracking, and improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "ERM Maintenance & Migration",
+    "subtitle": "Keep your ERM platform secure, performant, and audit-ready. Migrate with zero disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Platform and dependency updates" },
+        { "icon": "Shield", "text": "Security hardening and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Server Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Hosting/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "Module and workflow migrations" },
+        { "icon": "Shield", "text": "SEO & redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from ERM transformations",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "ERM Development FAQs",
+    "items": [
+      { "question": "What ERM frameworks do you support?", "answer": "We support ISO 31000, COSO ERM, and integrate controls across ISO, SOC, and PCI." },
+      { "question": "Can you migrate our existing ERM?", "answer": "Yes, we plan and migrate platforms, preserving history, permissions, and audit trails." },
+      { "question": "Do you integrate with third-party tools?", "answer": "We integrate SSO, HRIS, ticketing, cloud, and BI tools to streamline ERM workflows." },
+      { "question": "How do you ensure security?", "answer": "We apply secure SDLC, role-based access, encryption, audits, and continuous monitoring." },
+      { "question": "What post‑launch support is included?", "answer": "We offer SLAs, monitoring, updates, training, and iterative improvements based on KPIs." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Resilient",
+    "subtitle": "Launch an ERM platform that reduces risk, improves compliance, and accelerates decisions.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

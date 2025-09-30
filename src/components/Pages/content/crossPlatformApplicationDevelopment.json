@@ -1,0 +1,187 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Cross-Platform Application Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning mobile and desktop app team", "iconColor": "#226b6d" },
+    "title": "Cross-Platform Application Development",
+    "subtitle": "Build once, deploy everywhere—native-quality apps for iOS, Android, web, and desktop.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Apps Shipped", "icon": "BarChart3" },
+      { "value": "4.8★", "label": "Store Ratings", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We deliver native-like performance with one codebase across platforms",
+    "features": [
+      { "icon": "Zap", "title": "Native Performance", "description": "Smooth animations, low latency, and optimized builds for demanding real-time experiences." },
+      { "icon": "Shield", "title": "Secure By Design", "description": "Hardened storage, secure APIs, and rigorous testing across devices and platforms." },
+      { "icon": "Smartphone", "title": "Unified Codebase", "description": "Ship faster with shared logic, components, and CI/CD pipelines for every platform." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Apps Delivered", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by global brands for multi-platform product delivery",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our cross-platform approach, tooling choices, and release strategies across ecosystems",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Cross-Platform App Development",
+    "videoInfo": { "title": "Complete Development FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Release Cadence", "description": "Coordinated app releases across app stores and web" },
+      { "icon": "Shield", "title": "Security Models", "description": "Data protection, auth flows, and secure storage" },
+      { "icon": "Smartphone", "title": "Device Coverage", "description": "Testing matrices for devices, OS versions, and browsers" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Cross-Platform Products",
+    "subtitle": "From consumer apps to enterprise platforms—engineered for consistency, performance, and maintainability",
+    "services": [
+      { "name": "React Native", "suffix": "Mobile", "description": "High-performance iOS and Android apps with shared code", "shortDescription": "iOS and Android apps", "icon": "Smartphone", "features": ["Native modules", "Animations & gestures", "App Store/Play Store"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Flutter", "suffix": "Mobile/Desktop", "description": "Pixel-perfect apps for mobile and desktop from single codebase", "shortDescription": "Mobile and desktop apps", "icon": "Code2", "features": ["Material/Cupertino", "Platform channels", "Desktop builds"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Electron", "suffix": "Desktop", "description": "Cross-platform desktop apps with seamless auto-updates", "shortDescription": "Windows, macOS, Linux", "icon": "Box", "features": ["Auto-update", "Native integrations", "Secure packaging"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Backend APIs", "suffix": "Services", "description": "Robust APIs that power your multi-platform products", "shortDescription": "Reliable backend services", "icon": "Server", "features": ["REST/GraphQL", "Auth & payments", "Scalability"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Data & Storage", "suffix": "Sync", "description": "Offline-first data sync with conflict resolution", "shortDescription": "Sync and caching", "icon": "Database", "features": ["SQLite/Room", "Realm/MMKV", "Background sync"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "DevOps & CI/CD", "suffix": "Pipelines", "description": "Automated builds, tests, and releases for every platform", "shortDescription": "Ship confidently", "icon": "Box", "features": ["Fastlane/Gradle", "Bitrise/GitHub Actions", "CodePush/OTA"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "UI Systems", "suffix": "Design", "description": "Accessible, consistent design systems across screen sizes", "shortDescription": "Design system foundations", "icon": "Palette", "features": ["Design tokens", "Theming", "Component libraries"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Commerce", "suffix": "Payments", "description": "In-app purchases and subscriptions with analytics", "shortDescription": "IAP and subscriptions", "icon": "ShoppingBag", "features": ["App Store/Play Billing", "Stripe/Razorpay", "CRO & telemetry"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "CMS & Headless", "suffix": "Content", "description": "Manage multi-channel content with headless CMS", "shortDescription": "Headless CMS", "icon": "FileCode", "features": ["Contentful/Strapi", "Localization", "Preview & webhooks"], "price": "Custom Pricing", "color": "#0ea5e9" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for multi-platform delivery",
+    "list": ["React Native", "Flutter", "Electron", "Capacitor", "Swift", "Kotlin", "TypeScript", "Node.js", "GraphQL", "PostgreSQL", "MongoDB", "Firebase", "Supabase", "Docker", "Kubernetes", "GitHub Actions"],
+    "brandColors": {
+      "React Native": "#61DAFB",
+      "Flutter": "#02569B",
+      "Electron": "#47848F",
+      "Capacitor": "#119EFF",
+      "Swift": "#F05138",
+      "Kotlin": "#7F52FF",
+      "TypeScript": "#3178C6",
+      "Node.js": "#68A063",
+      "GraphQL": "#E10098",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Firebase": "#FFCA28",
+      "Supabase": "#3ECF8E",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "GitHub Actions": "#2088FF"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A pragmatic, collaborative approach delivering consistent outcomes across platforms and devices.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We align business goals, user needs, and platform constraints to shape clear priorities.", "details": "Stakeholder interviews, market research, competitive analysis, roadmap workshops, and measurable success criteria definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Define architecture, navigation, and data flows ensuring scalability, security, and maintainability from start.", "details": "Information architecture, user flow mapping, annotated wireframes, backlog prioritization, and risk assessment with milestones.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Craft intuitive interfaces and prototypes that feel native while staying consistent across platforms.", "details": "UI and UX design, brand integration, interactive prototypes, component library, and accessible design system guidelines.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Implement shared logic and native bridges with automated tests covering devices, OS versions, and browsers.", "details": "Frontend and backend development, API integration, automated tests, performance profiling, and continuous quality reviews.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "Coordinate store submissions and web releases with monitoring, analytics, and continuous maintenance cycles.", "details": "Comprehensive testing, performance optimization, security audits, staged deployment, training, documentation, and ongoing maintenance.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "App Maintenance & Migration",
+    "subtitle": "Keep your apps secure, fast, and compliant. Migrate stacks or stores with zero downtime.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Dependency and OS compatibility updates" },
+        { "icon": "Shield", "text": "Security hardening and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & crash analytics" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Store Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Backend/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "Framework migrations (RN, Flutter, Electron)" },
+        { "icon": "Shield", "text": "SEO/ASO preserved and redirect mapping" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Cross-Platform App Development FAQs",
+    "items": [
+      { "question": "Which frameworks do you use?", "answer": "We use React Native, Flutter, Electron, and modern web stacks depending on product needs." },
+      { "question": "How do you ensure performance?", "answer": "Through profiling, native modules, lazy loading, caching, and platform-optimized build configurations." },
+      { "question": "Can you handle offline-first?", "answer": "Yes, we implement offline-first patterns with robust sync and conflict resolution strategies." },
+      { "question": "How do releases work?", "answer": "We coordinate app store submissions and web deployments with CI/CD and staged rollouts." },
+      { "question": "What about app security?", "answer": "We implement secure storage, encryption, strong auth, and rigorous threat modeling practices." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Deliver delightful cross-platform experiences that drive real business outcomes.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

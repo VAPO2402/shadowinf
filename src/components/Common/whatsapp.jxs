@@ -1,0 +1,91 @@
+import React, { useState } from "react";
+
+const WhatsAppForm = () => {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    message: "",
+  });
+
+  const [status, setStatus] = useState("");
+
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    });
+  };
+
+  const sendToWhatsApp = (e) => {
+    e.preventDefault();
+
+    const { name, email, phone, message } = formData;
+
+    if (!name || !email || !phone || !message) {
+      setStatus("Please fill in all fields before sending.");
+      return;
+    }
+
+    const whatsappNumber = "6281977094280"; // Replace with your WhatsApp number
+    const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+      `Hello, my name is ${name}.\nEmail: ${email}\nPhone: ${phone}\nMessage: ${message}`
+    )}`;
+
+    window.open(whatsappURL, "_blank");
+    setStatus("Message sent successfully!");
+  };
+
+  return (
+    <div style={styles.container}>
+      <h2>Contact via WhatsApp</h2>
+      <form onSubmit={sendToWhatsApp} style={styles.form}>
+        <input
+          type="text"
+          name="name"
+          placeholder="Your Name"
+          value={formData.name}
+          onChange={handleChange}
+          style={styles.input}
+        />
+        <input
+          type="email"
+          name="email"
+          placeholder="Your Email"
+          value={formData.email}
+          onChange={handleChange}
+          style={styles.input}
+        />
+        <input
+          type="tel"
+          name="phone"
+          placeholder="Your Phone Number"
+          value={formData.phone}
+          onChange={handleChange}
+          style={styles.input}
+        />
+        <textarea
+          name="message"
+          placeholder="Your Message"
+          value={formData.message}
+          onChange={handleChange}
+          style={styles.textarea}
+        ></textarea>
+        <button type="submit" style={styles.button}>Send to WhatsApp</button>
+      </form>
+      {status && <p style={styles.status}>{status}</p>}
+    </div>
+  );
+};
+
+// Basic inline styles for simplicity
+const styles = {
+  container: { maxWidth: "400px", margin: "auto", textAlign: "center" },
+  form: { display: "flex", flexDirection: "column", gap: "10px" },
+  input: { padding: "10px", fontSize: "16px", borderRadius: "5px", border: "1px solid #ccc" },
+  textarea: { padding: "10px", fontSize: "16px", borderRadius: "5px", border: "1px solid #ccc", height: "80px" },
+  button: { padding: "10px", fontSize: "16px", backgroundColor: "#25D366", color: "#fff", border: "none", borderRadius: "5px", cursor: "pointer" },
+  status: { marginTop: "10px", fontWeight: "bold", color: "#333" }
+};
+
+export default WhatsAppForm;

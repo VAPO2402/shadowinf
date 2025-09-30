@@ -1,0 +1,176 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "ChatGPT", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Leading conversational AI solutions", "iconColor": "#226b6d" },
+    "title": "ChatGPT",
+    "subtitle": "Deploy secure, reliable ChatGPT experiences that elevate workflows and customer interactions across channels.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Bots Deployed", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Uptime", "icon": "Smile" },
+      { "value": "<2w", "label": "Avg Launch", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We build compliant, production-grade ChatGPT systems with measurable ROI",
+    "features": [
+      { "icon": "Zap", "title": "Fast & Reliable", "description": "Low-latency responses with caching, streaming, retries, and graceful fallbacks engineered in." },
+      { "icon": "Shield", "title": "Secure by Design", "description": "Guardrails, PII redaction, rate limits, abuse filters, and observability for safe operations." },
+      { "icon": "Handshake", "title": "Partner First", "description": "Transparent communication, weekly demos, and outcomes aligned tightly with business goals." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Solutions Delivered", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "SLA Uptime", "icon": "Smile" },
+      { "value": "<2w", "label": "Avg Go‑live", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises and startups for mission‑critical AI",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["IND"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["UAE"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["SGP"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["CAN"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand how ChatGPT integrates, scales, and stays compliant in production environments",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - ChatGPT Solutions",
+    "videoInfo": { "title": "Complete ChatGPT FAQ", "subtitle": "Architecture, guardrails, and monitoring" },
+    "features": [
+      { "icon": "Clock", "title": "Response Times", "description": "Caching, streaming, and token limits" },
+      { "icon": "Shield", "title": "Safety & Privacy", "description": "Grounding, redaction, and policy enforcement" },
+      { "icon": "Handshake", "title": "Support", "description": "SLA, incident response, and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "ChatGPT Services",
+    "subtitle": "Nine high‑demand offerings tailored for measurable business outcomes",
+    "services": [
+      { "name": "RAG Chatbots", "suffix": "Retrieval", "description": "Grounded answers on your documents", "shortDescription": "RAG over your data", "icon": "Database", "features": ["Vector indexing", "Hybrid search", "Freshness policy"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Agentic Workflows", "suffix": "Automation", "description": "Multi‑step agents executing tasks", "shortDescription": "Autonomous agents", "icon": "BrainCircuit", "features": ["Planners", "Tools & APIs", "Guardrails"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Support Assistants", "suffix": "CX", "description": "Omnichannel support with handoff", "shortDescription": "AI helpdesk", "icon": "MessageCircle", "features": ["Zendesk/HubSpot", "Escalations", "Analytics"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Sales Copilots", "suffix": "Revenue", "description": "Prospecting, summaries, and replies", "shortDescription": "AI for sales", "icon": "Rocket", "features": ["Email drafting", "CRM sync", "Insights"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Content Generation", "suffix": "Studio", "description": "On‑brand content at scale", "shortDescription": "GenAI content", "icon": "FileCode", "features": ["Style guides", "Approvals", "Brand memory"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Data Extraction", "suffix": "Parsing", "description": "Structured data from documents", "shortDescription": "Doc to data", "icon": "Braces", "features": ["Schema mapping", "Validation", "Webhooks"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Workflow Integrations", "suffix": "APIs", "description": "ChatGPT inside your systems", "shortDescription": "Integrations", "icon": "Plug", "features": ["ERP/CRM", "Webhook tools", "Zaps"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Compliance Guardrails", "suffix": "Trust", "description": "Policies, PII redaction, audit", "shortDescription": "Safety layer", "icon": "Shield", "features": ["Policies", "PII filters", "Audit logs"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Analytics & Monitoring", "suffix": "Ops", "description": "Usage, quality, costs, drift", "shortDescription": "AI analytics", "icon": "BarChart3", "features": ["Dashboards", "Tracing", "Alerts"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Battle‑tested stack for ChatGPT systems",
+    "list": ["OpenAI", "Azure OpenAI", "PostgreSQL", "Pinecone", "Weaviate", "Redis", "AWS", "GCP", "Kafka", "LangChain", "LlamaIndex", "Python", "Node.js", "TypeScript"],
+    "brandColors": {
+      "OpenAI": "#74aa9c",
+      "Azure OpenAI": "#0078D4",
+      "PostgreSQL": "#336791",
+      "Pinecone": "#00A389",
+      "Weaviate": "#00B8D9",
+      "Redis": "#D82C20",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Kafka": "#231F20",
+      "LangChain": "#16a34a",
+      "LlamaIndex": "#8b5cf6",
+      "Python": "#3776AB",
+      "Node.js": "#339933",
+      "TypeScript": "#3178C6"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach delivering safe, reliable, and scalable ChatGPT solutions.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Scoping", "description": "We align objectives, success metrics, risks, and constraints through focused stakeholder interviews and workshops.", "details": "Use cases, KPIs, constraints, risk assessment", "duration": "3-5 days", "icon": "Users" },
+      { "step": "02", "title": "Design & Architecture", "description": "We define architecture, data flows, guardrails, and compliance frameworks tailored to your environment and policies.", "details": "System design, policies, integrations, privacy", "duration": "1-2 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Build & Integrate", "description": "We develop features, connect tools and data, and implement monitoring, tracing, and cost controls for reliability.", "details": "Implementation, integrations, observability, cost", "duration": "2-4 weeks", "icon": "Code" },
+      { "step": "04", "title": "Validate & Harden", "description": "We test quality, safety, redaction, and performance, tuning prompts, policies, and latency for production readiness.", "details": "QA, evals, safety, load, latency", "duration": "1-2 weeks", "icon": "Palette" },
+      { "step": "05", "title": "Launch & Operate", "description": "We deploy with incident response, dashboards, SLAs, and continuous improvements based on usage analytics.", "details": "Deploy, monitor, iterate", "duration": "Ongoing", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Operations & Upgrades",
+    "subtitle": "Keep assistants secure, fast, and compliant as models and usage evolve.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Proactive Maintenance",
+      "description": "Updates, monitoring, and tuning to maintain performance and safety.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Policy updates and evaluations" },
+        { "icon": "Shield", "text": "PII redaction and guardrails" },
+        { "icon": "Zap", "text": "Latency, cost, quality tuning" },
+        { "icon": "Clock", "text": "Monthly reports & SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Model & Platform Migration",
+      "description": "Seamless upgrades across models and providers without breaking workflows.",
+      "features": [
+        { "icon": "Server", "text": "Provider abstraction & fallbacks" },
+        { "icon": "Database", "text": "Embedding and index refresh" },
+        { "icon": "FileCode", "text": "Schema/version migrations" },
+        { "icon": "Shield", "text": "Policy parity and testing" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Stories from successful ChatGPT deployments",
+    "defaultReviews": [
+      "Outstanding reliability and safety guardrails.",
+      "Seamless integration with our CRM and support tools.",
+      "Excellent latency and thoughtful cost optimizations.",
+      "Clear communication and measurable outcomes.",
+      "Fast delivery with enterprise-grade compliance."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_"
+    ]
+  },
+  "faq": {
+    "title": "ChatGPT FAQs",
+    "items": [
+      { "question": "How do you ensure compliant ChatGPT usage?", "answer": "We implement guardrails, PII redaction, audit logging, and policy enforcement matched to your regulations." },
+      { "question": "Which data sources can you integrate?", "answer": "CRMs, ERPs, knowledge bases, cloud storage, and custom APIs using robust connectors and ETL." },
+      { "question": "Can you reduce latency and cost?", "answer": "Yes. We optimize prompts, caching, streaming, model selection, and batching to improve efficiency." },
+      { "question": "Do you support on‑prem or VPC deployments?", "answer": "We can design for private networking, enterprise SSO, secrets management, and provider abstraction." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Powerful",
+    "subtitle": "Ship ChatGPT assistants that are safe, fast, and truly helpful.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}

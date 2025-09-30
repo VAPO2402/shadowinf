@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "AWS Services", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "AWS certified cloud experts", "iconColor": "#FF9900" },
+    "title": "AWS Services",
+    "subtitle": "We architect, migrate, and optimize on AWS to deliver resilient, scalable, and cost‑efficient outcomes.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "AWS Projects", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "8 yrs", "label": "Cloud Experience", "icon": "Handshake" },
+      { "value": "24/7", "label": "Managed Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why build on AWS with us?",
+    "subtitle": "Certified specialists delivering secure, scalable, and cost‑optimized AWS architectures",
+    "features": [
+      { "icon": "Zap", "title": "Elastic at Scale", "description": "Auto scaling architectures optimized for predictable performance under heavy load." },
+      { "icon": "Shield", "title": "Security First", "description": "IAM hardening, VPC isolation, encryption, and continuous compliance monitoring." },
+      { "icon": "Handshake", "title": "Partner Approach", "description": "Transparent sprints, clear deliverables, and measurable cloud cost governance." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "AWS Deployments", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "8 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#FF9900", "backgroundColor": "#FFF7E6" },
+    "title": "Client List",
+    "subtitle": "Trusted by teams running business‑critical workloads on AWS",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#FF9900" },
+    "title": "Everything Explained",
+    "subtitle": "Understand environments, security, observability, and cost controls for production‑grade AWS workloads",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - AWS Services",
+    "videoInfo": { "title": "Complete AWS FAQ", "subtitle": "Your cloud questions answered" },
+    "features": [
+      { "icon": "Clock", "title": "Migration Timelines", "description": "Phase plans for discovery, cutover, and validation" },
+      { "icon": "Shield", "title": "Security Controls", "description": "Guardrails, encryption, and least privilege access" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Monitoring, incident response, and optimization" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#FF9900" },
+    "title": "Latest AWS Services",
+    "subtitle": "Production‑ready architectures using proven AWS building blocks and best practices",
+    "services": [
+      { "name": "Compute on EC2", "suffix": "Elastic", "description": "Highly available EC2 fleets with autoscaling", "shortDescription": "EC2 autoscaling", "icon": "Server", "features": ["Auto Scaling Groups", "Load Balancing", "Spot Optimization"], "price": "Custom Pricing", "color": "#FF9900" },
+      { "name": "Serverless with Lambda", "suffix": "Event‑driven", "description": "Zero‑ops backends powered by Lambda", "shortDescription": "Lambda functions", "icon": "Zap", "features": ["API Gateway", "EventBridge", "Step Functions"], "price": "Custom Pricing", "color": "#F59E0B" },
+      { "name": "Containers on ECS/EKS", "suffix": "Orchestration", "description": "Container platforms with observability", "shortDescription": "EKS/ECS platforms", "icon": "Box", "features": ["Fargate/EKS", "Service Mesh", "Autoscaling"], "price": "Custom Pricing", "color": "#F97316" },
+      { "name": "Storage with S3 & Glacier", "suffix": "Durable", "description": "Secure object storage and lifecycle policies", "shortDescription": "S3/Glacier", "icon": "Database", "features": ["Lifecycle Rules", "S3 IA/Glacier", "Replication"], "price": "Custom Pricing", "color": "#EA580C" },
+      { "name": "Databases on RDS & DynamoDB", "suffix": "Managed", "description": "Reliable SQL/NoSQL with backups and DR", "shortDescription": "RDS/DynamoDB", "icon": "Database", "features": ["Multi‑AZ", "Point‑in‑Time Restore", "Global Tables"], "price": "Custom Pricing", "color": "#D97706" },
+      { "name": "Networking & VPC", "suffix": "Secure", "description": "Isolated networks with gateways and firewalls", "shortDescription": "VPC design", "icon": "Shield", "features": ["Private Subnets", "Transit Gateway", "WAF/Shield"], "price": "Custom Pricing", "color": "#B45309" },
+      { "name": "CI/CD with CodePipeline", "suffix": "Delivery", "description": "Pipelines for reliable deployments", "shortDescription": "CodePipeline", "icon": "FileCode", "features": ["CodeBuild/Deploy", "Blue/Green", "Artifacts"], "price": "Custom Pricing", "color": "#A16207" },
+      { "name": "Observability & Logging", "suffix": "Insights", "description": "CloudWatch, X‑Ray and centralized logs", "shortDescription": "Monitoring", "icon": "BarChart3", "features": ["Metrics & Alarms", "Tracing", "Log Aggregation"], "price": "Custom Pricing", "color": "#92400E" },
+      { "name": "Cost Optimization", "suffix": "FinOps", "description": "Rightsizing, reservations and budgets", "shortDescription": "AWS FinOps", "icon": "Timer", "features": ["Compute Savings", "Storage Tiers", "Budgets & Alerts"], "price": "Custom Pricing", "color": "#78350F" }
+    ]
+  },
+  "technologies": {
+    "title": "AWS we use",
+    "subtitle": "Battle‑tested AWS services for reliable platforms",
+    "list": ["EC2", "Lambda", "ECS", "EKS", "S3", "Glacier", "RDS", "DynamoDB", "VPC", "CloudFront", "Route 53", "CloudWatch", "X-Ray", "API Gateway", "IAM"],
+    "brandColors": {
+      "EC2": "#FF9900",
+      "Lambda": "#FF9900",
+      "ECS": "#FF9900",
+      "EKS": "#FF9900",
+      "S3": "#FF9900",
+      "Glacier": "#FF9900",
+      "RDS": "#FF9900",
+      "DynamoDB": "#FF9900",
+      "VPC": "#FF9900",
+      "CloudFront": "#FF9900",
+      "Route 53": "#FF9900",
+      "CloudWatch": "#FF9900",
+      "X-Ray": "#FF9900",
+      "API Gateway": "#FF9900",
+      "IAM": "#FF9900"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#FF9900" },
+    "title": "How We Work",
+    "subtitle": "A transparent AWS delivery approach that prioritizes performance, security, and sustainability.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Assessment", "description": "We analyze workloads, objectives, constraints, and risks to define measurable AWS outcomes.", "details": "Discovery workshops, current state assessment, risk mapping, and outcome alignment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Architecture & Planning", "description": "We design secure, scalable blueprints with cost models, guardrails, and clear milestones.", "details": "Reference architectures, IaC strategy, security baselines, and rollout plans.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Build & Automate", "description": "We implement infrastructure as code, pipelines, and services aligned with best practices.", "details": "Terraform/CDK, automated deployments, environment parity, and validation.", "duration": "2-6 weeks", "icon": "Code" },
+      { "step": "04", "title": "Migrate & Validate", "description": "We execute migrations, verify reliability, and harden security with comprehensive validation tests.", "details": "Cutover rehearsals, load testing, failover drills, and security verification.", "duration": "2-4 weeks", "icon": "Rocket" },
+      { "step": "05", "title": "Operate & Optimize", "description": "We monitor workloads, manage incidents, and continuously optimize performance, reliability, and cloud spend.", "details": "Observability setup, SLOs, incident management, cost controls, and governance.", "duration": "Ongoing", "icon": "Wrench" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#FF9900", "backgroundColor": "#FFF7E6" },
+    "title": "AWS Managed Services & Migration",
+    "subtitle": "Proactive maintenance and risk‑free migrations with security, observability and zero‑downtime focus.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Management",
+      "description": "Continuous updates, patching, monitoring and incident response.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Patching, backups and health checks" },
+        { "icon": "Shield", "text": "Security monitoring and threat protection" },
+        { "icon": "Zap", "text": "Performance tuning and scaling policies" },
+        { "icon": "Clock", "text": "Monthly reports and SLA coverage" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Cloud Migration",
+      "description": "Plan, migrate and validate with rollback and observability.",
+      "features": [
+        { "icon": "Server", "text": "Lift‑and‑shift or re‑architect strategies" },
+        { "icon": "Database", "text": "Zero‑loss database migration" },
+        { "icon": "FileCode", "text": "Application modernization pathways" },
+        { "icon": "Shield", "text": "DNS, SEO and redirect preservation" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About AWS Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from AWS transformations",
+    "defaultReviews": [
+      "Outstanding migration with zero downtime and great communication.",
+      "Our costs reduced while reliability significantly improved.",
+      "Security posture strengthened with clear operational visibility.",
+      "Smoother deploys and faster recovery thanks to automation.",
+      "Excellent partnership delivering measurable cloud outcomes."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA"
+    ]
+  },
+  "faq": {
+    "title": "AWS Services FAQs",
+    "items": [
+      { "question": "How do you estimate AWS costs?", "answer": "We model workloads, select pricing options, forecast usage, and set budgets with alerts." },
+      { "question": "Can you migrate with zero downtime?", "answer": "We plan blue‑green or rolling strategies, test thoroughly, and validate post‑cutover." },
+      { "question": "How is security handled on AWS?", "answer": "We apply least privilege IAM, encryption, logging, guardrails, and regular audits." },
+      { "question": "Do you provide 24/7 support?", "answer": "Yes, our managed services cover monitoring, incident response, and on‑call rotations." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build on",
+    "titleHighlight": "AWS",
+    "subtitle": "Launch secure, scalable AWS platforms that deliver business impact and value.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

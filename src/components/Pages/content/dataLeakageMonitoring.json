@@ -1,0 +1,170 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Data Leakage Monitoring", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Proactive data protection", "iconColor": "#226b6d" },
+    "title": "Data Leakage Monitoring",
+    "subtitle": "Detect, prevent, and respond to data exfiltration attempts across cloud, apps, and endpoints.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "99.9%", "label": "Detection", "icon": "BarChart3" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Clock" },
+      { "value": "ISO", "label": "Compliance", "icon": "Shield" },
+      { "value": "<1m", "label": "Alert Time", "icon": "Timer" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our monitoring?",
+    "subtitle": "Security-first approach with continuous visibility and rapid incident response",
+    "features": [
+      { "icon": "Eye", "title": "Deep Visibility", "description": "Inspect data flows across SaaS, email, endpoints and cloud workloads." },
+      { "icon": "Lock", "title": "Policy Driven", "description": "Granular policies enforce least-privilege, encryption, and safe sharing." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Weekly reviews, transparent reporting, and measurable protection outcomes." }
+    ],
+    "stats": [
+      { "value": "500+", "label": "Policies Deployed", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises for resilient data protection",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our data leakage monitoring methodology and response workflows in detail",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Data Leakage Monitoring",
+    "videoInfo": { "title": "Complete DLP FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Response SLAs", "description": "How we triage, contain, and communicate incidents" },
+      { "icon": "Shield", "title": "Controls", "description": "Policies, encryption, tokenization, and redaction" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Continuous tuning and compliance reporting" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Monitor", "iconColor": "#10b981" },
+    "title": "Data Leakage Monitoring Services",
+    "subtitle": "Holistic coverage across endpoints, networks, SaaS, cloud, and collaboration tools",
+    "services": [
+      { "name": "Endpoint DLP", "suffix": "Devices", "description": "Prevent exfiltration via USB, print, clipboard, and apps", "shortDescription": "Block risky endpoint actions", "icon": "Shield", "features": ["USB and print control", "App and process rules", "Context-aware policies"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Cloud DLP (CASB)", "suffix": "Cloud", "description": "Discover, classify, and protect data across cloud apps", "shortDescription": "SaaS and IaaS coverage", "icon": "Cloud", "features": ["Shadow IT discovery", "DLP for SaaS", "Inline and API modes"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Email DLP", "suffix": "Mail", "description": "Scan and prevent sensitive data leaving through email", "shortDescription": "Email content controls", "icon": "MessageCircle", "features": ["Pattern and keyword rules", "Attachment inspection", "Quarantine and encryption"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Network DLP", "suffix": "Traffic", "description": "Monitor egress traffic for sensitive data signatures", "shortDescription": "Inline traffic inspection", "icon": "Server", "features": ["SSL inspection", "Protocol decoding", "File fingerprinting"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Insider Risk Monitoring", "suffix": "Users", "description": "Detect anomalous behavior and risky data access patterns", "shortDescription": "User risk analytics", "icon": "Eye", "features": ["UEBA signals", "Privileged user monitoring", "Session recording"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data Classification & Labeling", "suffix": "Govern", "description": "Automate discovery, tagging, and labeling for sensitive data", "shortDescription": "PII/PCI discovery", "icon": "Database", "features": ["Prebuilt classifiers", "Custom patterns", "Auto-label and protect"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Tokenization & Redaction", "suffix": "Protect", "description": "Mask or tokenize sensitive fields in transit and at rest", "shortDescription": "Protect data exposure", "icon": "FileCode", "features": ["Format-preserving", "Field-level security", "Policy-based masking"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Third-Party & Vendor Monitoring", "suffix": "Supply", "description": "Control data sharing with vendors and external collaborators", "shortDescription": "Secure external sharing", "icon": "Handshake", "features": ["Link access controls", "Watermarking", "Expiry and revocation"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Incident Response & Reporting", "suffix": "IR", "description": "Triage, containment, forensics, and executive compliance reports", "shortDescription": "Operational response", "icon": "Wrench", "features": ["Playbooks and automation", "Forensic collection", "Board-ready reporting"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we use",
+    "subtitle": "Enterprise-grade platforms and proven open-source stacks",
+    "list": ["DLP Platforms", "CASB", "SIEM", "SOAR", "EDR/XDR", "Data Discovery", "Encryption", "Tokenization", "UEBA", "Email Security", "API Security", "SASE"],
+    "brandColors": {}
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A structured program that rapidly establishes visibility, control, and measurable protection.",
+    "steps": [
+      { "step": "01", "title": "Assessment & Discovery", "description": "We map sensitive data flows, identify exposure points, and prioritize protection needs.", "details": "Data sources, apps, users, and channels", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Policy Design", "description": "Collaboratively define classification, handling rules, and enforcement levels for governance.", "details": "Classification schema, rules, actions", "duration": "1-2 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Implementation", "description": "Deploy controls across endpoints, network, email, and cloud with safe pilot rollouts.", "details": "Phased deployment with guardrails", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Monitoring & Tuning", "description": "Enable alerting, triage workflows, and iterative tuning to reduce noise significantly.", "details": "Dashboards, alerts, analytics", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Response & Reporting", "description": "Establish playbooks, SLAs, stakeholder reporting, and compliance-ready documentation.", "details": "IR plans and audits", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Operations & Lifecycle",
+    "subtitle": "Sustain controls, adapt policies, and evolve coverage as threats and tools change.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Policy reviews and updates" },
+        { "icon": "Shield", "text": "Threat intel and signatures" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Changes",
+      "description": "Move vendors or architectures with planned, reversible transitions.",
+      "features": [
+        { "icon": "Server", "text": "Hybrid or cloud replatforming" },
+        { "icon": "Database", "text": "Zero‑loss config and data migration" },
+        { "icon": "FileCode", "text": "Policy and rule translation" },
+        { "icon": "Shield", "text": "Compliance and logging preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Data Protection Ops", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Successful monitoring programs with tangible risk reduction",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Data Leakage Monitoring FAQs",
+    "items": [
+      { "question": "What types of data can be monitored?", "answer": "We monitor PII, PCI, PHI, source code, financial data, and custom patterns." },
+      { "question": "Will this impact user productivity?", "answer": "Policies are tuned to minimize false positives; we pilot and iterate with stakeholders." },
+      { "question": "Do you integrate with our tools?", "answer": "Yes, we integrate with SIEM, SOAR, ticketing, IDP, MDM, and collaboration platforms." },
+      { "question": "How fast can alerts be generated?", "answer": "Most detections trigger within seconds, with escalations aligned to agreed SLAs." },
+      { "question": "Can we start small and scale later?", "answer": "Absolutely. Begin with priority channels, then expand coverage as value is demonstrated." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale securely?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Safeguard",
+    "titleHighlight": "Your Data",
+    "subtitle": "Establish continuous protection against data loss across your entire digital estate.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

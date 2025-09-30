@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Automotive CRM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Industry-grade automotive CRM", "iconColor": "#226b6d" },
+    "title": "AutomotiveCRM",
+    "subtitle": "Drive dealer growth with a CRM optimized for leads, sales, and service operations.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "120K+", "label": "Leads Managed", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We build automotive CRMs that accelerate pipelines and service outcomes.",
+    "features": [
+      { "icon": "Zap", "title": "Faster Conversions", "description": "Instant lead routing, smart follow‑ups, and automated triggers boost close rates." },
+      { "icon": "Shield", "title": "Secure & Compliant", "description": "Hardened access, audit trails, and data controls protect customer information." },
+      { "icon": "Handshake", "title": "Dealer‑First", "description": "Built with dealer workflows, role permissions, and on‑floor usability in mind." }
+    ],
+    "stats": [
+      { "value": "35%", "label": "Faster Response", "icon": "Timer" },
+      { "value": "+22%", "label": "Sales Uplift", "icon": "BarChart3" },
+      { "value": "<2s", "label": "Avg Load", "icon": "Zap" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by modern dealerships and automotive groups",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Dealer Group A", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Luxury Autos", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "EV Motors", "countries": ["EU"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Truck Hub", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "City Cars", "countries": ["IND"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "MotoCare", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "AutoClinic", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Prime Wheels", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "DriveNow", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how our automotive CRM streamlines lead management and service operations end‑to‑end.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Automotive CRM",
+    "videoInfo": { "title": "Complete CRM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Faster Response", "description": "Automations ensure quick follow‑ups and scheduled reminders" },
+      { "icon": "Shield", "title": "Data Security", "description": "Compliance‑ready security and permission controls" },
+      { "icon": "Handshake", "title": "After‑Sales Care", "description": "Service scheduling and proactive customer communication" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Automotive CRM Services",
+    "subtitle": "Nine specialized, trending, high‑demand services tailored for modern automotive businesses",
+    "services": [
+      { "name": "Lead Management", "suffix": "CRM", "description": "Capture, score, route leads across channels instantly", "shortDescription": "Smart multi‑channel lead capture", "icon": "Code2", "features": ["Source attribution", "Routing rules", "Auto follow‑ups"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Sales Pipeline", "suffix": "Workflow", "description": "Kanban stages, tasks, SLAs, and approvals", "shortDescription": "Structured deal progression", "icon": "Server", "features": ["Configurable stages", "Task automation", "Win/loss insights"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Service Scheduling", "suffix": "After‑Sales", "description": "Book, remind, and track service appointments", "shortDescription": "Frictionless service booking", "icon": "Wrench", "features": ["Reminders", "Calendar sync", "Technician slots"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Inventory Sync", "suffix": "Vehicles", "description": "Real‑time vehicle inventory and pricing updates", "shortDescription": "Live inventory visibility", "icon": "Blocks", "features": ["VIN decoding", "Feeds & DMS", "Price rules"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Omnichannel", "suffix": "Messaging", "description": "WhatsApp, SMS, email, and calls in one inbox", "shortDescription": "Unified communications hub", "icon": "MessageCircle", "features": ["Templates", "Sequences", "Recording"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Analytics & KPIs", "suffix": "Insights", "description": "Dashboards for leads, sales, and service performance", "shortDescription": "Operational intelligence", "icon": "BarChart3", "features": ["Funnel analytics", "Cohorts", "SLA tracking"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Integrations", "suffix": "DMS & Ads", "description": "DMS, portal feeds, Meta, Google Ads integrations", "shortDescription": "Ecosystem connectivity", "icon": "Box", "features": ["OEM feeds", "Webhook APIs", "Leads API"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Mobile CRM", "suffix": "Apps", "description": "Field‑friendly apps for test drives and deliveries", "shortDescription": "On‑the‑go CRM", "icon": "Smartphone", "features": ["Geo tagging", "Checklists", "Offline mode"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Compliance", "suffix": "Security", "description": "Roles, audits, encryption, and retention policies", "shortDescription": "Governed and secure", "icon": "Shield", "features": ["RBAC", "Audit logs", "Data retention"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for automotive CRM",
+    "list": ["PHP", "MySQL", "PostgreSQL", "MongoDB", "AWS", "CSS Frameworks", "JavaScript", "TypeScript", "Python", "Prisma", "Supabase", "Docker", "Kubernetes", "Google Cloud", "Git"],
+    "brandColors": {
+      "PHP": "#777BB4",
+      "MySQL": "#4479A1",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "AWS": "#FF9900",
+      "CSS Frameworks": "#38BDF8",
+      "JavaScript": "#F7DF1E",
+      "TypeScript": "#3178C6",
+      "Python": "#3776AB",
+      "Prisma": "#0C344B",
+      "Supabase": "#3ECF8E",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach delivering reliable, usable, and measurable automotive CRM outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We clarify dealership goals and workflows, defining measurable outcomes and integration needs.", "details": "Stakeholder interviews, sales and service mapping, integration assessment, roadmap.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We document user journeys, data models, and roles for scalable, secure CRM architecture.", "details": "Information model, permissions, API contracts, delivery plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Interfaces emphasize speed, clarity, and fewer clicks for showroom and field usage.", "details": "UI/UX prototypes, brand adaptation, usability validation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We ship secure, reliable features with automated tests and performance checks each sprint.", "details": "APIs, workflows, automation, QA, performance, security.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We deploy, monitor adoption, and iterate based on analytics and team feedback quickly.", "details": "Training, rollout, monitoring, enhancements, SLAs.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "CRM Maintenance & Migration",
+    "subtitle": "Keep your CRM secure, fast, and integrated. Migrate systems without downtime.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Feature updates and bug fixes" },
+        { "icon": "Shield", "text": "Security patches and audits" },
+        { "icon": "Zap", "text": "Performance tuning and monitoring" },
+        { "icon": "Clock", "text": "Monthly reports and SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Data Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Infra and hosting replatforming" },
+        { "icon": "Database", "text": "Zero‑loss customer and lead migration" },
+        { "icon": "FileCode", "text": "Legacy CRM to modern stack transitions" },
+        { "icon": "Shield", "text": "SEO and redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Dealers succeeding with our automotive CRM",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Automotive CRM FAQs",
+    "items": [
+      { "question": "How does the CRM handle multi‑source leads?", "answer": "We capture leads from web, ads, marketplaces, and calls with routing and deduplication." },
+      { "question": "Can we integrate our DMS and OEM feeds?", "answer": "Yes, we support DMS connectors, OEM feeds, and custom APIs for data syncs." },
+      { "question": "Is there a mobile app for sales teams?", "answer": "Mobile apps enable test drives, checklists, notes, and offline access for representatives." },
+      { "question": "What analytics do managers get?", "answer": "Managers view funnels, SLAs, rep performance, campaigns, and service utilization dashboards." },
+      { "question": "How secure is customer data?", "answer": "Role‑based access, encryption, logging, and retention policies ensure strong data protection." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Transform dealership operations with a CRM that accelerates sales and service outcomes.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

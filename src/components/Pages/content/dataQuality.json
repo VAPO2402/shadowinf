@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Data Quality", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Trusted data quality experts", "iconColor": "#226b6d" },
+    "title": "Data Quality",
+    "subtitle": "We ensure your data is accurate, complete, consistent, and reliable across systems.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "10TB+", "label": "Cleansed Data", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Accuracy", "icon": "Smile" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" },
+      { "value": "100+", "label": "Workflows", "icon": "CheckCircle" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our data quality services?",
+    "subtitle": "We deliver reliable, governed, and compliant data for confident decisions",
+    "features": [
+      { "icon": "Zap", "title": "Real-time Validation", "description": "Detect and correct data issues instantly at ingestion and integration points." },
+      { "icon": "Shield", "title": "Governance First", "description": "Policies, lineage, and controls ensure data is compliant and trustworthy." },
+      { "icon": "Handshake", "title": "Business Alignment", "description": "Collaborative rules align quality metrics with measurable business outcomes." }
+    ],
+    "stats": [
+      { "value": "50%+", "label": "Error Reduction", "icon": "BarChart3" },
+      { "value": "3x", "label": "Faster Remediation", "icon": "Timer" },
+      { "value": "0", "label": "Critical Incidents", "icon": "Shield" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises for robust data quality",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our data quality assessment, rule design, automation, and monitoring practices",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Data Quality Programs",
+    "videoInfo": { "title": "Complete Data Quality FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Discovery to production deployment" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Testing, monitoring, and controls" },
+      { "icon": "Handshake", "title": "Operating Model", "description": "Ownership, SLAs, and governance" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "Data Quality Services",
+    "subtitle": "Foundation for analytics, AI, and compliance through clean, consistent, and governed data",
+    "services": [
+      { "name": "Data Profiling", "suffix": "Assessment", "description": "Discover anomalies and patterns across datasets", "shortDescription": "Profile datasets at scale", "icon": "BarChart3", "features": ["Column stats", "Nulls & outliers", "Drift trends"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Data Cleansing", "suffix": "Standardization", "description": "Normalize formats and correct inconsistent values", "shortDescription": "Standardize and normalize", "icon": "RefreshCcw", "features": ["Parsing & formatting", "Reference data", "Dedup rules"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Data Matching", "suffix": "Deduplication", "description": "Resolve entities using fuzzy and exact techniques", "shortDescription": "Entity resolution", "icon": "Users", "features": ["Fuzzy matching", "Survivorship", "Golden record"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "DQ Rules Engine", "suffix": "Automation", "description": "Design, implement, and orchestrate reusable rules", "shortDescription": "Reusable quality rules", "icon": "Code2", "features": ["Rule catalogs", "Versioning", "CI/CD"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Master Data Quality", "suffix": "MDM", "description": "Stewardship and validation for master domains", "shortDescription": "MDM data quality", "icon": "Database", "features": ["Model alignment", "Steward workflows", "SLA metrics"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data Observability", "suffix": "Monitoring", "description": "Proactive monitoring for freshness, completeness, accuracy", "shortDescription": "Monitor data health", "icon": "Shield", "features": ["Anomaly alerts", "Lineage-aware", "SLAs & SLOs"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Metadata & Lineage", "suffix": "Catalog", "description": "Document sources, lineage, and ownership", "shortDescription": "Trust through lineage", "icon": "FileCode", "features": ["Business glossary", "Impact analysis", "Ownership"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "DQ for AI/ML", "suffix": "Readiness", "description": "Prepare high-quality datasets for model training", "shortDescription": "AI-ready datasets", "icon": "BrainCircuit", "features": ["Bias checks", "Sampling", "Versioning"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Data Quality Platform", "suffix": "Enablement", "description": "Central platform with governance, workflows, reporting", "shortDescription": "Enterprise DQ platform", "icon": "Server", "features": ["RBAC & audit", "Self-service", "Dashboards"], "price": "Custom Pricing", "color": "#0ea5e9" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern DQ stack for modern problems",
+    "list": ["Informatica DQ", "IDMC", "MDM", "Great Expectations", "Soda", "dbt", "Airflow", "Kafka", "AWS", "GCP", "Python", "SQL", "Looker", "Power BI", "Grafana"],
+    "brandColors": {
+      "Informatica DQ": "#ff4d00",
+      "IDMC": "#f15a24",
+      "MDM": "#ef4444",
+      "Great Expectations": "#3b82f6",
+      "Soda": "#22c55e",
+      "dbt": "#ff694b",
+      "Airflow": "#16a34a",
+      "Kafka": "#000000",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Python": "#3776AB",
+      "SQL": "#38BDF8",
+      "Looker": "#7c3aed",
+      "Power BI": "#f59e0b",
+      "Grafana": "#f97316"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach that delivers measurable, sustainable improvements in data quality.",
+    "steps": [
+      { "step": "01", "title": "Assess & Profile", "description": "We profile datasets, identify issues, and prioritize improvements based on business impact.", "details": "Automated profiling, stakeholder interviews, and baseline metric definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Define Rules", "description": "We design validation rules and standards aligned to governance, stewardship, and policies.", "details": "Business rule workshops, catalogs, and sign-offs.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Implement & Test", "description": "We implement rules, pipelines, and monitors with automated testing and version control.", "details": "Reusable components, CI/CD, test coverage, and documentation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Orchestrate & Monitor", "description": "We schedule jobs, monitor SLAs, and enable observability for proactive issue detection.", "details": "Schedulers, lineage-aware alerts, dashboards, and SLOs.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Improve & Govern", "description": "We iterate with feedback, steward workflows, and scale governance across domains.", "details": "Backlogs, ownership, audits, and continuous improvement.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Data Operations & Migration",
+    "subtitle": "Keep pipelines reliable and compliant. Migrate platforms with zero disruption to downstream consumers.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Operations",
+      "description": "Proactive monitoring, patching, and quality gate enforcement.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Schema & contract checks" },
+        { "icon": "Shield", "text": "Access controls and audit trails" },
+        { "icon": "Zap", "text": "Performance tuning & batch SLAs" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Migration",
+      "description": "Move tools or clouds with preserved quality controls and lineage.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/on‑prem replatforming" },
+        { "icon": "Database", "text": "Zero‑loss dataset migration" },
+        { "icon": "FileCode", "text": "Rule & job portability" },
+        { "icon": "Shield", "text": "Compliance & audit preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Data Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from data leaders",
+    "defaultReviews": [
+      "Accuracy improved and dashboards finally aligned.",
+      "Quality gates caught issues before business impact.",
+      "Governance strengthened with clear ownership.",
+      "Monitoring reduced incidents across pipelines.",
+      "Data products became reliably trustworthy."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Data Quality FAQs",
+    "items": [
+      { "question": "What is data quality?", "answer": "Data quality measures accuracy, completeness, consistency, timeliness, and validity across datasets and systems." },
+      { "question": "How do you measure data quality?", "answer": "We define metrics and rules, then track thresholds through dashboards, alerts, and SLAs." },
+      { "question": "Which tools do you support?", "answer": "We implement with Informatica, Great Expectations, Soda, dbt, and cloud-native services." },
+      { "question": "Can you integrate with MDM?", "answer": "Yes, we align DQ rules with MDM models, stewardship, and survivorship strategies." },
+      { "question": "How long does implementation take?", "answer": "Typical programs run 4–12 weeks depending on scope, complexity, and data volumes." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale data trust?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Trustworthy",
+    "subtitle": "Deliver reliable analytics and AI with governed, accurate, and consistent data.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

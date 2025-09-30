@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "VPS Hosting", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Premium VPS hosting team", "iconColor": "#226b6d" },
+    "title": "VPS Hosting",
+    "subtitle": "Powerful virtual servers with dedicated resources, fast NVMe storage, and rock‑solid security.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Plans", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "99.99%", "label": "Uptime", "icon": "Shield" },
+      { "value": "<50ms", "label": "Latency", "icon": "Zap" },
+      { "value": "24/7", "label": "Support", "icon": "Clock" },
+      { "value": "NVMe", "label": "Storage", "icon": "Database" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why host with us?",
+    "subtitle": "Performance, security, and reliability engineered for scalable workloads",
+    "features": [
+      { "icon": "Zap", "title": "Hyper‑fast", "description": "KVM virtualization with NVMe storage and optimized CPU scheduling." },
+      { "icon": "Shield", "title": "Secure by Default", "description": "DDoS protection, firewalls, hardened OS images, and patch management." },
+      { "icon": "Handshake", "title": "Managed Care", "description": "Proactive monitoring, updates, and expert support around the clock." }
+    ],
+    "stats": [
+      { "value": "15+", "label": "Global POPs", "icon": "Globe" },
+      { "value": "10Gbps", "label": "Network", "icon": "BarChart3" },
+      { "value": "AES‑256", "label": "Encryption", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by fast‑growing startups and enterprises worldwide",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand our VPS architecture, security posture, and management practices in detail",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - VPS Hosting",
+    "videoInfo": { "title": "Complete VPS FAQ", "subtitle": "All your hosting questions answered" },
+    "features": [
+      { "icon": "Clock", "title": "Provisioning Times", "description": "How quickly we get your server online" },
+      { "icon": "Shield", "title": "Security Model", "description": "Isolation, firewalls, backups, and hardening" },
+      { "icon": "Handshake", "title": "Managed Support", "description": "What we cover and where you have control" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Offer", "iconColor": "#10b981" },
+    "title": "VPS Hosting Plans",
+    "subtitle": "Nine in‑demand VPS offerings with dedicated resources, security, and scalability",
+    "services": [
+      { "name": "Managed VPS", "suffix": "Linux", "description": "Fully managed Linux VPS with updates and monitoring", "shortDescription": "Managed Linux VPS", "icon": "Server", "features": ["KVM virtualization", "24/7 monitoring", "OS hardening"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Managed VPS", "suffix": "Windows", "description": "Managed Windows VPS with licensing and patching", "shortDescription": "Managed Windows VPS", "icon": "Server", "features": ["Windows Server", "IIS/RDP", "Automated patching"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "High‑CPU VPS", "suffix": "Compute", "description": "Optimized for CPU‑bound workloads and build pipelines", "shortDescription": "CPU‑optimized VPS", "icon": "Zap", "features": ["High vCPU", "Burst capacity", "NUMA aware"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "High‑Memory VPS", "suffix": "Memory", "description": "RAM‑heavy instances for caching and in‑memory databases", "shortDescription": "Memory‑optimized VPS", "icon": "Database", "features": ["Large RAM", "Swap tuning", "NUMA tuning"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "NVMe SSD VPS", "suffix": "Storage", "description": "Ultra‑fast NVMe storage for databases and analytics", "shortDescription": "NVMe storage VPS", "icon": "HardDrive", "features": ["PCIe NVMe", "RAID options", "I/O tuning"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "cPanel VPS", "suffix": "Control", "description": "cPanel/WHM on VPS with automated backups", "shortDescription": "cPanel on VPS", "icon": "Box", "features": ["WHM/cPanel", "Email & DNS", "Auto backups"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Docker/K8s on VPS", "suffix": "Containers", "description": "Containerized deployments with orchestration and observability", "shortDescription": "Containers on VPS", "icon": "Braces", "features": ["Docker runtime", "K3s/K8s", "Monitoring stack"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Secure VPS", "suffix": "Hardened", "description": "Security‑focused VPS with WAF, IDS, and zero‑trust access", "shortDescription": "Hardened VPS", "icon": "Shield", "features": ["WAF/Fail2ban", "IDS/IPS", "MFA & SSO"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Backup & DR", "suffix": "Resilience", "description": "Automated snapshots, offsite backups and disaster recovery", "shortDescription": "Backups and DR", "icon": "RefreshCcw", "features": ["Snapshots", "Offsite backups", "Runbooks"], "price": "Custom Pricing", "color": "#0ea5e9" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we use",
+    "subtitle": "Modern virtualization, storage, and networking",
+    "list": ["KVM", "Proxmox", "VMware", "Ceph", "ZFS", "NVMe", "Ubuntu", "CentOS", "Windows Server", "Docker", "Kubernetes", "Ansible", "Terraform", "Prometheus", "Grafana"],
+    "brandColors": {
+      "KVM": "#777BB4",
+      "Proxmox": "#E57000",
+      "VMware": "#607078",
+      "Ceph": "#EF3B2D",
+      "ZFS": "#0C344B",
+      "NVMe": "#2496ED",
+      "Ubuntu": "#E95420",
+      "CentOS": "#932279",
+      "Windows Server": "#00A4EF",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Ansible": "#EE0000",
+      "Terraform": "#7B42BC",
+      "Prometheus": "#E6522C",
+      "Grafana": "#F46800"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A reliable, transparent process for provisioning and managing production‑ready VPS environments.",
+    "steps": [
+      { "step": "01", "title": "Assessment & Planning", "description": "We assess performance goals, compliance needs, budget, and growth projections for right‑sized VPS.", "details": "Discovery workshops, workload analysis, security review, and capacity planning.", "duration": "1‑3 days", "icon": "Users" },
+      { "step": "02", "title": "Architecture & Hardening", "description": "Design server architecture, networks, and security controls including firewalls, access, and patch baselines.", "details": "Network design, OS hardening, firewall policies, secrets management, and auditing.", "duration": "1‑5 days", "icon": "Lightbulb" },
+      { "step": "03", "title": "Provision & Configure", "description": "Provision VPS, configure storage, monitoring, backups, and automation tailored to your workloads.", "details": "KVM provisioning, NVMe setup, agents, metrics, alerting, and backups.", "duration": "1‑2 days", "icon": "Palette" },
+      { "step": "04", "title": "Deploy & Validate", "description": "Deploy applications or stacks, validate performance, security, and reliability under realistic operating conditions.", "details": "App deployment, performance tests, security scans, failover checks, and tuning.", "duration": "2‑5 days", "icon": "Code" },
+      { "step": "05", "title": "Operate & Support", "description": "Provide continuous monitoring, updates, incident response, and optimization with transparent reporting.", "details": "24/7 monitoring, patching, runbooks, SLAs, scaling assistance, and reviews.", "duration": "Ongoing", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "VPS Management & Migration",
+    "subtitle": "Keep servers secure, performant, and resilient. Move providers or regions with zero data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Managed Operations",
+      "description": "End‑to‑end management for peace of mind.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Patching, updates, and monitoring" },
+        { "icon": "Shield", "text": "Hardened configs and incident response" },
+        { "icon": "Zap", "text": "Performance tuning and capacity planning" },
+        { "icon": "Clock", "text": "Monthly reports and SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Migrations & Upgrades",
+      "description": "Smooth transitions without downtime.",
+      "features": [
+        { "icon": "Server", "text": "Provider/region replatforming" },
+        { "icon": "Database", "text": "Data replication and verification" },
+        { "icon": "FileCode", "text": "Config parity and rollback plans" },
+        { "icon": "Shield", "text": "Security and SEO preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About VPS Management", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from reliable hosting",
+    "defaultReviews": [
+      "Outstanding performance and great support.",
+      "Secure servers and smooth migrations.",
+      "Excellent uptime and monitoring.",
+      "Transparent management and quick responses.",
+      "Fast setup and expert guidance."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "VPS Hosting FAQs",
+    "items": [
+      { "question": "How fast is provisioning?", "answer": "Most VPS instances are provisioned within minutes after verification and initial configuration checks." },
+      { "question": "Do you manage security updates?", "answer": "Yes, managed plans include OS patching, configuration hardening, monitoring, and incident response." },
+      { "question": "Can I scale resources easily?", "answer": "You can scale CPU, RAM, and storage with minimal downtime depending on plan and region." },
+      { "question": "Do you provide backups?", "answer": "We offer automated snapshots, offsite backups, and disaster recovery runbooks on managed plans." },
+      { "question": "Which operating systems are supported?", "answer": "Popular Linux distributions and Windows Server editions are fully supported on our VPS platform." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Launch High‑Performance",
+    "titleHighlight": "VPS",
+    "subtitle": "Get dedicated resources, enterprise‑grade security, and proactive management for your workloads.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

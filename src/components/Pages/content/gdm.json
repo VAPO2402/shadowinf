@@ -1,0 +1,182 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "GDM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award‑winning GDM team", "iconColor": "#226b6d" },
+    "title": "Google Display Marketing",
+    "subtitle": "We deliver growth-driven media that captivates audiences, scales efficiently, and converts predictably.",
+    "primaryButton": { "text": "Start Your Campaign", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "2.8%", "label": "Avg CTR", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "+ROAS", "label": "Consistent Returns", "icon": "Handshake" },
+      { "value": "24/7", "label": "Campaign Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our GDM?",
+    "subtitle": "Performance media engineered with creative, data and automation working together.",
+    "features": [
+      { "icon": "Zap", "title": "Creative Velocity", "description": "Rapid ad iteration with insights, accelerating learnings and creative market fit." },
+      { "icon": "Shield", "title": "Brand Safety", "description": "Prebid filters, allowlists and verification to protect placements and reputation." },
+      { "icon": "Handshake", "title": "Transparent Partnership", "description": "Clear KPIs, weekly reviews and collaborative planning to meet growth targets." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Active Campaigns", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch our approach to planning, buying and optimizing high‑impact media.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - GDM Process",
+    "videoInfo": { "title": "Complete GDM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Discovery, setup, launch and iterative optimization" },
+      { "icon": "Shield", "title": "Quality & Safety", "description": "Verification, fraud prevention, brand controls" },
+      { "icon": "Handshake", "title": "Support", "description": "Continuous monitoring and weekly performance reviews" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Run", "iconColor": "#10b981" },
+    "title": "Growth Display & Media Services",
+    "subtitle": "Nine in‑demand services covering full‑funnel awareness, consideration and conversion.",
+    "services": [
+      { "name": "Programmatic Display", "suffix": "Awareness", "description": "High‑reach display buying with audience and context signals", "shortDescription": "Programmatic display", "icon": "Globe", "features": ["DSP setup", "Audiences", "Brand safety"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "YouTube Ads", "suffix": "Video", "description": "Video campaigns optimized for view rate, watch time and conversions", "shortDescription": "Impactful video ads", "icon": "Play", "features": ["Formats & sequencing", "Creative testing", "Lift studies"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Performance Max", "suffix": "Automation", "description": "Asset‑driven campaigns across Google inventory for incremental conversions", "shortDescription": "Google PMax", "icon": "Rocket", "features": ["Feeds & audiences", "Asset groups", "Budget pacing"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Remarketing", "suffix": "Retention", "description": "Dynamic retargeting to re‑engage site visitors and cart abandoners", "shortDescription": "Retargeting", "icon": "RefreshCcw", "features": ["Pixel setup", "Lists & sequencing", "Frequency controls"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Native Ads", "suffix": "Content", "description": "In‑feed native placements delivering contextual relevance and scale", "shortDescription": "Contextual native", "icon": "FileCode", "features": ["Content variants", "Context targeting", "Publisher lists"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "OTT / CTV", "suffix": "Streaming", "description": "Connected TV buying with household targeting and incremental reach", "shortDescription": "Streaming ads", "icon": "Box", "features": ["Household graphs", "Reach curves", "Third‑party verification"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "DOOH Programmatic", "suffix": "Outdoor", "description": "Digital out‑of‑home with location intelligence and dayparting", "shortDescription": "Digital outdoor", "icon": "Globe", "features": ["Screens & inventory", "Geo audiences", "Lift measurement"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "App Install Campaigns", "suffix": "Mobile", "description": "Acquire high‑quality users with SKAN‑aware mobile acquisition", "shortDescription": "App UA", "icon": "Smartphone", "features": ["MMP setup", "SKAN mapping", "Creative variants"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Conversion Optimization", "suffix": "CRO", "description": "Landing page experiments to improve conversion rates and reduce CAC", "shortDescription": "CRO & testing", "icon": "BarChart3", "features": ["Hypothesis backlog", "A/B tests", "Analytics"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Platforms we use",
+    "subtitle": "Modern ad tech, analytics and automation stack",
+    "list": ["Google Ads", "DV360", "CM360", "YouTube", "Meta", "LinkedIn", "Programmatic DSPs", "MMPs", "GA4", "GTM", "BigQuery"],
+    "brandColors": {
+      "Google Ads": "#1a73e8",
+      "DV360": "#34a853",
+      "CM360": "#188038",
+      "YouTube": "#ff0000",
+      "Meta": "#0866ff",
+      "LinkedIn": "#0a66c2",
+      "Programmatic DSPs": "#38BDF8",
+      "MMPs": "#6366f1",
+      "GA4": "#fbbc05",
+      "GTM": "#1a73e8",
+      "BigQuery": "#4285F4"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative cycle that aligns strategy, creative and optimization for outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Goals", "description": "Clarify business objectives, audiences and budgets to define precise measurable campaign goals.", "details": "Stakeholder interviews, market research, ICP definition and KPI alignment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Setup", "description": "Translate goals into channel mix, tracking, audiences and experiments with clear timelines.", "details": "Measurement plan, pixel setup, audience strategy and media plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Creative Production", "description": "Produce variants tailored to personas and placements, enabling rapid creative iteration cycles.", "details": "Messaging matrix, formats, motion templates and asset handoff.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Launch & Optimize", "description": "Ship campaigns, monitor signals, test hypotheses, and reallocate budgets based on performance.", "details": "Bid strategies, experiments, pacing controls and cross‑channel reporting.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Scale & Learn", "description": "Scale winning assets, expand audiences, and document learnings to inform future planning.", "details": "Lift studies, MMM inputs, incrementality analysis and roadmap updates.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Campaign Maintenance & Migration",
+    "subtitle": "Keep tracking, feeds, and structures healthy. Migrate platforms without data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive checks and updates to ensure optimal campaign performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Pixels, feeds & catalog health" },
+        { "icon": "Shield", "text": "Brand safety and fraud controls" },
+        { "icon": "Zap", "text": "Performance tuning & pacing" },
+        { "icon": "Clock", "text": "Weekly reporting & reviews" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Migration",
+      "description": "Move accounts, assets and audiences with versioned, reversible plans.",
+      "features": [
+        { "icon": "Server", "text": "Account structures and access" },
+        { "icon": "Database", "text": "Audiences, lists and data sync" },
+        { "icon": "FileCode", "text": "Creative, tags and templates" },
+        { "icon": "Shield", "text": "Attribution and redirect mapping" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "GDM FAQs",
+    "items": [
+      { "question": "How quickly can campaigns launch?", "answer": "Typical launch windows range from one to three weeks, depending on creative and tracking readiness." },
+      { "question": "Do you handle creative production?", "answer": "Yes, we produce ad variants, motion assets, and landing experiments aligned with strategy." },
+      { "question": "Can you work with existing accounts?", "answer": "We can audit, restructure or scale your existing ad accounts without losing learnings." },
+      { "question": "How is success measured?", "answer": "We track leading and lagging indicators—CTR, CVR, CAC, incrementality, and LTV." },
+      { "question": "Do you support multi‑region campaigns?", "answer": "Yes, we manage localization, budgeting, and compliance across markets and languages." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Launch performance media that compounds learnings and business outcomes.",
+    "primaryButton": { "text": "Get A Campaign Plan", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

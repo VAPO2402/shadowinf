@@ -1,0 +1,179 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Custom CRM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning CRM engineering team", "iconColor": "#226b6d" },
+    "title": "Custom CRM",
+    "subtitle": "We build CRM systems that unify data, streamline workflows, and accelerate revenue growth.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Deployments", "icon": "BarChart3" },
+      { "value": "99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We architect CRM platforms that scale with your pipeline and processes",
+    "features": [
+      { "icon": "Zap", "title": "Faster Sales Cycles", "description": "Automations remove manual steps and accelerate deal velocity significantly." },
+      { "icon": "Shield", "title": "Secure By Design", "description": "Role-based access, audit trails, and encryption-first architecture included." },
+      { "icon": "Handshake", "title": "Process Fit", "description": "We tailor pipelines, objects, and rules to match your operating playbooks." }
+    ],
+    "stats": [
+      { "value": "50%", "label": "Fewer Tasks", "icon": "BarChart3" },
+      { "value": "2x", "label": "Deal Speed", "icon": "Smile" },
+      { "value": "+35%", "label": "Win Rate", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted CRM solutions across industries",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Walkthrough of our CRM discovery, integration approaches, and governance standards",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Custom CRM",
+    "videoInfo": { "title": "Complete CRM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Phase-wise plan across discovery, build, migration" },
+      { "icon": "Shield", "title": "Security & Compliance", "description": "Data privacy, RBAC, audit logs, compliance" },
+      { "icon": "Handshake", "title": "Enablement", "description": "Training, documentation, and ongoing change management" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "CRM Capabilities",
+    "subtitle": "Configurable modules, deep integrations, and analytics tailored to your teams",
+    "services": [
+      { "name": "Lead & Opportunity", "suffix": "Management", "description": "Capture, qualify, and forecast with precision", "shortDescription": "Pipeline intelligence", "icon": "Code2", "features": ["Lead scoring", "Forecasting", "Custom stages"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Accounts & Contacts", "suffix": "360°", "description": "Unified customer profiles and relationships", "shortDescription": "Customer 360", "icon": "Server", "features": ["Hierarchies", "Activities", "Notes"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Workflows", "suffix": "Automation", "description": "No-code rules and triggers for repetitive tasks", "shortDescription": "Automations", "icon": "BrainCircuit", "features": ["Rules", "Approvals", "Notifications"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Integrations", "suffix": "APIs", "description": "Connect CTI, email, ERP, billing, and support", "shortDescription": "Connected stack", "icon": "Braces", "features": ["REST/GraphQL", "Webhooks", "iPaaS"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Dashboards", "suffix": "Analytics", "description": "Realtime dashboards for leaders and reps", "shortDescription": "Insights", "icon": "Blocks", "features": ["KPIs", "Cohorts", "Attribution"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data", "suffix": "Management", "description": "Clean, deduplicate, and govern CRM data", "shortDescription": "Quality", "icon": "Database", "features": ["Deduping", "Validation", "Merge policies"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "DevOps & Cloud", "suffix": "Platform", "description": "Infra, CI/CD, and observability for CRM", "shortDescription": "Reliability", "icon": "Box", "features": ["IaC", "Containers", "Monitoring"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "User Experience", "suffix": "UX", "description": "Responsive, accessible, and fast UI for reps", "shortDescription": "Fast UI", "icon": "FileCode", "features": ["Role-specific", "Shortcuts", "Dark mode"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Extensions", "suffix": "Apps", "description": "Custom modules for quotes, CPQ, or subscriptions", "shortDescription": "Extensible", "icon": "ShoppingBag", "features": ["CPQ", "Subscriptions", "Renewals"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for CRM programs",
+    "list": ["Node.js", "PostgreSQL", "MongoDB", "Redis", "AWS", "Kafka", "TypeScript", "Python", "Prisma", "Docker", "Kubernetes", "GCP", "Git"],
+    "brandColors": {
+      "Node.js": "#68A063",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Redis": "#D82C20",
+      "AWS": "#FF9900",
+      "Kafka": "#231F20",
+      "TypeScript": "#3178C6",
+      "Python": "#3776AB",
+      "Prisma": "#0C344B",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "GCP": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach that turns complex CRM needs into dependable systems.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We interview teams, map processes, and define measurable CRM outcomes for success.", "details": "Stakeholder workshops, current state mapping, future state design.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We blueprint data models, integrations, and security, aligned to compliance requirements.", "details": "ERDs, API contracts, RBAC design, migration plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We validate UX with reps and managers, ensuring faster workflows and adoption.", "details": "UI flows, component library, interactive prototypes.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We configure modules, build integrations, and test end-to-end with realistic data.", "details": "Config, custom code, integration tests, UAT.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We migrate data, train users, and monitor stability with clear runbooks and SLAs.", "details": "Cutover plan, training, documentation, hypercare.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "CRM Maintenance & Migration",
+    "subtitle": "Keep your CRM secure, optimized, and integrated. Replatform without downtime or data loss.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive tuning, updates, and monitoring for CRM stability.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Patches, upgrades, dependency updates" },
+        { "icon": "Shield", "text": "Security audits and role reviews" },
+        { "icon": "Zap", "text": "Performance tuning and SLA monitoring" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Data Migration",
+      "description": "Migrate CRM platforms or hosts while preserving integrations and history.",
+      "features": [
+        { "icon": "Server", "text": "Infra replatforming (AWS, GCP, on‑prem)" },
+        { "icon": "Database", "text": "Zero‑loss data and attachment migration" },
+        { "icon": "FileCode", "text": "Schema transformations and ETL" },
+        { "icon": "Shield", "text": "Compliance and redirect mapping" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from CRM transformations",
+    "defaultReviews": [
+      "Sales visibility improved and forecasting became reliable.",
+      "Smooth rollout with high adoption across teams.",
+      "Integrations reduced manual tasks dramatically.",
+      "Great collaboration, training, and support provided.",
+      "Workflows now reflect how our teams actually operate."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3"
+    ]
+  },
+  "faq": {
+    "title": "Custom CRM FAQs",
+    "items": [
+      { "question": "How is a custom CRM different from SaaS?", "answer": "Custom CRMs match your processes exactly, integrate deeply, and evolve with needs." },
+      { "question": "Do you migrate from Salesforce, HubSpot, or Zoho?", "answer": "Yes, we plan, map fields, migrate data, and validate with robust checks." },
+      { "question": "What about user training and adoption?", "answer": "We run role-based training, provide docs, and track adoption with analytics." },
+      { "question": "Can we start small and scale later?", "answer": "Absolutely. We design modularly so you can launch fast and iterate confidently." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Empower your teams with a CRM tailored for speed, clarity, and growth.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

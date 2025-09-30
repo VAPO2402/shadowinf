@@ -1,0 +1,219 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "YouTube Marketing", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning YouTube marketing team", "iconColor": "#226b6d" },
+    "title": "YouTube Marketing",
+    "subtitle": "We craft video marketing strategies that don't just look stunning—they perform flawlessly and drive real results.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "500+", "label": "Videos", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We're not just marketers — we're your video content partners",
+    "features": [
+      { "icon": "Zap", "title": "Lightning Fast", "description": "Sub‑3s loads via smart assets, caching & code‑splitting." },
+      { "icon": "Shield", "title": "Rock Solid", "description": "Hardened configs, secure code & proactive monitoring." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Weekly demos, clear comms & transparent progress." }
+    ],
+    "stats": [
+      { "value": "500+", "label": "Videos Delivered", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch our comprehensive guide covering common concerns and detailed explanations about our YouTube marketing process",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - YouTube Marketing Process",
+    "videoInfo": { "title": "Complete YouTube Marketing FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Campaign Timelines", "description": "Detailed breakdown of marketing phases" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Our testing and optimization protocols" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post-launch monitoring and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Offer", "iconColor": "#10b981" },
+    "title": "Modern YouTube Marketing Services",
+    "subtitle": "From brand awareness to lead generation—built with the right strategies for performance, engagement, and scale",
+    "services": [
+      { "name": "Video SEO", "suffix": "Optimization", "description": "Optimize videos for maximum visibility and ranking", "shortDescription": "Video SEO optimization", "icon": "Code2", "features": ["Keyword Research", "Thumbnail Design", "Description Optimization"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Content Strategy", "suffix": "Planning", "description": "Strategic content planning for consistent growth", "shortDescription": "Strategic content planning", "icon": "Server", "features": ["Content Calendar", "Topic Research", "Audience Analysis"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Channel Management", "suffix": "Administration", "description": "Complete channel management and optimization", "shortDescription": "Complete channel management", "icon": "BrainCircuit", "features": ["Upload Scheduling", "Community Management", "Analytics Tracking"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Thumbnail Design", "suffix": "Graphics", "description": "Eye-catching thumbnails that drive clicks", "shortDescription": "Eye-catching thumbnails", "icon": "Braces", "features": ["Custom Graphics", "A/B Testing", "Brand Consistency"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Video Editing", "suffix": "Production", "description": "Professional video editing and post-production", "shortDescription": "Professional video editing", "icon": "Blocks", "features": ["Color Grading", "Motion Graphics", "Sound Design"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Analytics & Reporting", "suffix": "Insights", "description": "Comprehensive analytics and performance tracking", "shortDescription": "Performance tracking", "icon": "Database", "features": ["Viewer Demographics", "Engagement Metrics", "ROI Analysis"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Paid Advertising", "suffix": "Promotion", "description": "YouTube ads and promotional campaigns", "shortDescription": "YouTube ad campaigns", "icon": "Box", "features": ["TrueView Ads", "Display Ads", "Shopping Ads"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Influencer Marketing", "suffix": "Collaboration", "description": "Strategic influencer partnerships and collaborations", "shortDescription": "Influencer partnerships", "icon": "FileCode", "features": ["Creator Outreach", "Campaign Management", "Performance Tracking"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Live Streaming", "suffix": "Events", "description": "Live streaming setup and management", "shortDescription": "Live streaming services", "icon": "ShoppingBag", "features": ["Technical Setup", "Stream Management", "Audience Engagement"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for modern video marketing",
+    "list": ["YouTube Studio", "Google Analytics", "TubeBuddy", "VidIQ", "Canva", "Adobe Creative Suite", "Hootsuite", "Buffer", "Sprout Social", "Later", "Trello", "Asana", "Slack", "Zoom", "OBS Studio"],
+    "brandColors": {
+      "YouTube Studio": "#FF0000",
+      "Google Analytics": "#4285F4",
+      "TubeBuddy": "#FF6B35",
+      "VidIQ": "#00C851",
+      "Canva": "#00C4CC",
+      "Adobe Creative Suite": "#FF0000",
+      "Hootsuite": "#1DA1F2",
+      "Buffer": "#168EEA",
+      "Sprout Social": "#00B140",
+      "Later": "#00C4CC",
+      "Trello": "#0079BF",
+      "Asana": "#F06A6A",
+      "Slack": "#4A154B",
+      "Zoom": "#2D8CFF",
+      "OBS Studio": "#302E31"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A systematic, collaborative approach that transforms your vision into exceptional YouTube marketing campaigns.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We analyze your brand and target audience to build strategic foundation.", "details": "Brand analysis, audience research, competitive analysis, and strategic planning sessions.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Content Planning", "description": "Detailed content roadmap with video concepts and posting schedules.", "details": "Content calendar creation, video concept development, posting schedule optimization, and audience targeting.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Content Creation", "description": "High-quality video content that aligns with your brand perfectly.", "details": "Video production, editing, thumbnail design, and comprehensive content creation process.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Optimization & Testing", "description": "SEO optimization and performance monitoring using cutting-edge tools.", "details": "Video SEO optimization, thumbnail testing, description optimization, and performance tracking.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Growth", "description": "Strategic publishing and community engagement to maximize growth.", "details": "Strategic publishing, community management, performance analysis, and continuous optimization.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Growth", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Channel Management & Growth",
+    "subtitle": "Keep your channel growing, engaging, and up-to-date. Scale your presence with zero downtime and maximum ROI.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Management",
+      "description": "Proactive content management and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Regular content publishing and scheduling" },
+        { "icon": "Shield", "text": "Community management and engagement" },
+        { "icon": "Zap", "text": "Performance monitoring & analytics tracking" },
+        { "icon": "Clock", "text": "Monthly reports & growth strategies" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Channel Optimization & Scaling",
+      "description": "Scale without headaches—planned, tested, and data-driven.",
+      "features": [
+        { "icon": "Server", "text": "Channel rebranding and optimization" },
+        { "icon": "Database", "text": "Content migration and playlist organization" },
+        { "icon": "FileCode", "text": "SEO optimization and metadata updates" },
+        { "icon": "Shield", "text": "Analytics setup & performance tracking" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Channel Management", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing YouTube marketing partnerships",
+    "defaultReviews": [
+      "Outstanding YouTube marketing service and timely delivery.",
+      "Professional team with great communication and results.",
+      "High-quality video content and attention to detail.",
+      "Seamless YouTube marketing process from start to finish.",
+      "Loved the collaboration and the final channel growth."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "YouTube Marketing FAQs",
+    "items": [
+      {
+        "question": "What Is The Cost Of YouTube Marketing Services?",
+        "answer": "Our YouTube marketing packages cater to both small and large businesses. If you're unsure about the suitable package or require a customized quote, feel free to contact us for assistance."
+      },
+      {
+        "question": "Do you provide support services after the YouTube marketing campaign is complete?",
+        "answer": "Yes, we provide post-campaign support services. Upon project completion, you will receive ongoing channel management, including content updates, community management, and performance optimization. This ensures that your YouTube channel remains dynamic and continues to grow."
+      },
+      {
+        "question": "Do I have to manage my YouTube channel with you?",
+        "answer": "You are not required to manage your YouTube channel with us. We're open to creating a YouTube marketing strategy for you from scratch or undertaking the optimization of an existing channel."
+      },
+      {
+        "question": "Are your YouTube marketing strategies SEO friendly?",
+        "answer": "Our YouTube marketing strategies are built with strong SEO foundations, are audience-focused, and offer excellent engagement potential. They are designed to be SEO-friendly and come equipped with implemented optimization tools. For more advanced YouTube SEO services like keyword research and content optimization, kindly consider enrolling in our dedicated YouTube SEO services."
+      },
+      {
+        "question": "Do you offer YouTube advertising packages?",
+        "answer": "Yes! Shadow infosystem provides a comprehensive range of YouTube advertising solutions. Our marketers possess vast expertise in widely-used advertising platforms like Google Ads, YouTube Studio, and more. We will create your advertising campaigns on the platform you prefer, ensuring support for essential YouTube advertising functionalities including targeting, bidding strategies, creative optimization, and performance tracking."
+      },
+      {
+        "question": "I want to optimize my existing YouTube channel. Can you help?",
+        "answer": "Yes, we provide YouTube channel optimization services for those looking to improve the performance of their existing channels. We assess the issues in your current channel and carefully comprehend your goals and objectives to propose a suitable YouTube marketing solution. Explore our services for YouTube channel optimization."
+      },
+      {
+        "question": "What is the difference between organic and paid YouTube marketing?",
+        "answer": "Organic YouTube marketing focuses on creating valuable content that naturally attracts viewers through SEO, community engagement, and content quality. On the other hand, paid YouTube marketing uses advertising to reach target audiences through YouTube ads, sponsored content, and promotional campaigns. Organic marketing builds long-term audience relationships, while paid marketing provides immediate visibility and reach. The decision to use organic or paid YouTube marketing depends on factors such as your goals, budget, timeline, and target audience."
+      },
+      {
+        "question": "Can I see some samples of YouTube marketing work?",
+        "answer": "Yes, take a look at our portfolio showcasing our YouTube marketing projects and channel growth case studies."
+      },
+      {
+        "question": "How much does YouTube marketing cost?",
+        "answer": "Determining the cost of your YouTube marketing involves taking various factors into account. For a precise estimate, please review a comprehensive package detailing the services provided."
+      },
+      {
+        "question": "How long does it take to see results from YouTube marketing?",
+        "answer": "YouTube marketing is a time-consuming endeavor that involves multiple essential steps. These include content creation, optimization, community building, and consistent publishing. It is crucial to ensure that each step is executed accurately and within the designated timeframe to achieve sustainable growth."
+      }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Transform your digital presence with YouTube marketing that delivers measurable business results.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}

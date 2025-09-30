@@ -1,0 +1,190 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Android Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning Android team", "iconColor": "#226b6d" },
+    "title": "Android Development",
+    "subtitle": "We craft Android apps that look stunning, run flawlessly, and deliver measurable business value.",
+    "primaryButton": { "text": "Start Your App", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Apps Shipped", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "We are Android specialists — from strategy to scalable release",
+    "features": [
+      { "icon": "Zap", "title": "Lightning Fast", "description": "Smooth 60fps UI with smart caching, profiling, and performance-first architecture." },
+      { "icon": "Shield", "title": "Rock Solid", "description": "Hardened security, safe storage, and proactive monitoring across environments." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Weekly demos, transparent communication, and roadmap-aligned delivery." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Apps Delivered", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch our guide covering common concerns and detailed explanations about Android app development",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Android Development Process",
+    "videoInfo": { "title": "Complete Android FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Project Timelines", "description": "Detailed breakdown of development phases" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Our testing and security protocols" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post-launch maintenance and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Android Solutions",
+    "subtitle": "From MVPs to enterprise apps—built for performance, security, and delightful experiences",
+    "services": [
+      { "name": "Kotlin Apps", "suffix": "Native", "description": "Modern Kotlin-first apps following best practices", "shortDescription": "Kotlin-first Android", "icon": "Code2", "features": ["MVVM / MVI", "Coroutines / Flows", "Jetpack libraries"], "price": "Custom Pricing", "color": "#3DDC84" },
+      { "name": "Java Apps", "suffix": "Legacy", "description": "Maintain and modernize existing Java Android projects", "shortDescription": "Java modernization", "icon": "Braces", "features": ["Refactoring", "Modularization", "Testing"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Jetpack Compose", "suffix": "UI", "description": "Declarative UI for faster builds and delightful UX", "shortDescription": "Compose UI", "icon": "Palette", "features": ["Material 3", "Animations", "Theming"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Wear OS", "suffix": "Companions", "description": "Wearable experiences that complement your Android app", "shortDescription": "Wearables", "icon": "Watch", "features": ["Tiles & Complications", "Health Services", "Sync"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Android TV", "suffix": "Leanback", "description": "TV apps optimized for 10-foot experiences", "shortDescription": "Android TV", "icon": "Play", "features": ["Leanback UI", "D-Pad Navigation", "Media"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Payments", "suffix": "Integration", "description": "Secure in-app purchases and subscription billing", "shortDescription": "Billing & wallets", "icon": "Shield", "features": ["Play Billing", "UPI / Wallets", "Receipts"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Backend APIs", "suffix": "Services", "description": "Scalable APIs powering your Android experiences", "shortDescription": "API & auth", "icon": "Server", "features": ["REST / GraphQL", "Auth & tokens", "Rate limiting"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Analytics", "suffix": "Observability", "description": "Event tracking, crash reporting, and performance insights", "shortDescription": "Measure & improve", "icon": "BarChart3", "features": ["Firebase", "Crashlytics", "A/B testing"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "App Store", "suffix": "Optimization", "description": "ASO to improve discoverability and conversion on Google Play", "shortDescription": "ASO & listings", "icon": "Star", "features": ["Keywords", "Screenshots", "Localization"], "price": "Custom Pricing", "color": "#14b8a6" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern Android stack for modern apps",
+    "list": ["Kotlin", "Java", "Jetpack Compose", "Android Jetpack", "Room", "Retrofit", "Ktor", "Firebase", "SQLite", "Realm", "GraphQL", "Node.js", "Docker", "Google Cloud", "Git"],
+    "brandColors": {
+      "Kotlin": "#7F52FF",
+      "Java": "#f89820",
+      "Jetpack Compose": "#4285F4",
+      "Android Jetpack": "#3DDC84",
+      "Room": "#1F2937",
+      "Retrofit": "#0EA5E9",
+      "Ktor": "#5A67D8",
+      "Firebase": "#FFCA28",
+      "SQLite": "#0C4A6E",
+      "Realm": "#4C1D95",
+      "GraphQL": "#E10098",
+      "Node.js": "#339933",
+      "Docker": "#2496ED",
+      "Google Cloud": "#4285F4",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A systematic, collaborative approach that transforms your Android vision into outstanding applications.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We analyze goals, audiences, and constraints to define Android strategy and measurable outcomes.", "details": "Stakeholder interviews, market research, platform constraints, success metrics.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design flows, data models, and modules ensuring scalable, testable, and maintainable Android foundations.", "details": "Information architecture, data schemas, navigation graphs, module boundaries.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We craft Material-compliant designs and prototypes emphasizing accessibility, clarity, and conversion-driven interactions.", "details": "Material 3, motion guidelines, interactive prototypes, design system tokens.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement Kotlin-first features with CI, automation, and rigorous testing for reliability and performance.", "details": "Unit/UI tests, instrumentation, CI/CD, performance profiling, code review.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We finalize QA, publish to Google Play, monitor health, and iterate with data-informed improvements.", "details": "Release tracks, crash monitoring, analytics dashboards, maintenance plan.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "App Maintenance & Migration",
+    "subtitle": "Keep your Android app secure, fast, and current. Migrate backends or SDKs without disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "SDK, library & dependency updates" },
+        { "icon": "Shield", "text": "Security patches and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & ANR reduction" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Backend Migration",
+      "description": "Move services or architectures with planned, tested, reversible steps.",
+      "features": [
+        { "icon": "Server", "text": "Backend/platform replatforming (GCP, AWS, custom)" },
+        { "icon": "Database", "text": "Zero‑loss data and content migration" },
+        { "icon": "FileCode", "text": "SDK upgrades and architectural refactors" },
+        { "icon": "Shield", "text": "Compliance, SEO, and redirect strategies" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Android Development FAQs",
+    "items": [
+      { "question": "What is the cost of Android app development?", "answer": "Budgets vary by scope, integrations, and timelines. Contact us for tailored estimates." },
+      { "question": "Do you provide post‑launch support?", "answer": "Yes. We include maintenance plans, updates, monitoring, and optimization after launch." },
+      { "question": "Can you work with existing Android codebases?", "answer": "Absolutely. We modernize, refactor, and extend Kotlin/Java apps with minimal disruption." },
+      { "question": "Are your Android apps SEO/ASO friendly?", "answer": "We implement deep links, indexing, and ASO best practices for better discoverability." },
+      { "question": "Which Android technologies do you use?", "answer": "Kotlin, Jetpack, Compose, coroutines, Retrofit, Room, Firebase, and more." },
+      { "question": "Can you redesign or re‑architect my current app?", "answer": "Yes. We evaluate architecture, UX, and performance; then propose a phased improvement plan." },
+      { "question": "Do you build multi‑platform apps?", "answer": "Yes. We also deliver cross‑platform solutions when goals and budgets align." },
+      { "question": "How long does Android development take?", "answer": "Depends on features and complexity; timelines are planned during discovery and planning." },
+      { "question": "Can I see Android app samples?", "answer": "Yes. Explore our portfolio for selected Android case studies and releases." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Transform your business with Android apps that users love and keep using.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

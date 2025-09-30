@@ -1,0 +1,161 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "HR Management", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award‑winning HR technology team", "iconColor": "#226b6d" },
+    "title": "HR Management",
+    "subtitle": "We modernize people operations with scalable HR platforms that improve engagement and compliance.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "HR Launches", "icon": "BarChart3" },
+      { "value": "99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "15+", "label": "Sectors", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why partner with us?",
+    "subtitle": "Human‑centric HR solutions, engineered for reliability and scale",
+    "features": [
+      { "icon": "Users", "title": "People‑First", "description": "Accessible, intuitive experiences for employees, managers, and HR leaders." },
+      { "icon": "Shield", "title": "Compliant", "description": "Hardened security, audit trails, and policy‑driven access controls." },
+      { "icon": "Zap", "title": "Automated", "description": "Workflows eliminate manual effort across onboarding, payroll, and reviews." }
+    ],
+    "stats": [
+      { "value": "3x", "label": "Faster HR cycles", "icon": "Timer" },
+      { "value": "40%", "label": "Admin time saved", "icon": "BarChart3" },
+      { "value": "+CSAT", "label": "Employee satisfaction", "icon": "Smile" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by HR teams across industries",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we deliver secure, scalable HR platforms with measurable outcomes",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - HR Management",
+    "videoInfo": { "title": "HR Platform FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Discovery, rollout, and change management" },
+      { "icon": "Shield", "title": "Security & Compliance", "description": "Data protection and role controls" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Enhancements, training, and governance" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "HR Management Services",
+    "subtitle": "Modern HR capabilities for streamlined operations and strategic decision‑making",
+    "services": [
+      { "name": "Core HRIS", "suffix": "Employee Records", "description": "Unified employee data, org charts, and role permissions", "shortDescription": "Unified employee data", "icon": "Users", "features": ["Profiles & org", "Roles & access", "Audits"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Payroll Automation", "suffix": "Global", "description": "Multi‑country payroll with tax rules and statutory compliance", "shortDescription": "Automated payroll", "icon": "FileCode", "features": ["Tax engines", "Payslips", "Compliance"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Recruitment ATS", "suffix": "Hiring", "description": "Pipeline management, job boards, and collaborative hiring workflows", "shortDescription": "Modern ATS", "icon": "Braces", "features": ["Job posts", "Pipelines", "Interview kits"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Onboarding", "suffix": "Digital", "description": "Paperless onboarding with e‑sign, provisioning, and checklists", "shortDescription": "Paperless onboarding", "icon": "Box", "features": ["E‑sign", "Tasks", "Provisioning"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Performance", "suffix": "Reviews", "description": "OKRs, check‑ins, and review cycles with calibration", "shortDescription": "OKRs & reviews", "icon": "BarChart3", "features": ["OKRs", "1:1s", "360° reviews"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Learning LMS", "suffix": "Training", "description": "Courses, certifications, and skills tracking with pathways", "shortDescription": "Learning paths", "icon": "Database", "features": ["SCORM", "Quizzes", "Certificates"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Time & Attendance", "suffix": "Leave", "description": "Shifts, leave, and timesheets with geo and biometrics", "shortDescription": "Shifts & leave", "icon": "Clock", "features": ["Geo & bio", "Policies", "Approvals"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Employee Engagement", "suffix": "Surveys", "description": "Pulse surveys, recognition, and insights dashboards", "shortDescription": "Pulse & recognition", "icon": "Smile", "features": ["Surveys", "Kudos", "Dashboards"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "HR Analytics", "suffix": "Insights", "description": "Dashboards for attrition, headcount, and workforce planning", "shortDescription": "People analytics", "icon": "BrainCircuit", "features": ["Attrition", "Headcount", "Forecasts"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern HR tech stack and integrations",
+    "list": ["IDP/e‑sign", "Payroll engines", "Job boards", "SSO/SAML", "BI & Dashboards", "Cloud", "Databases", "APIs"],
+    "brandColors": { "Cloud": "#4285F4", "Databases": "#4479A1", "APIs": "#38BDF8" }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach turning HR challenges into measurable business outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Alignment", "description": "We align objectives, constraints, and stakeholders to establish a shared success framework.", "details": "Stakeholder mapping, KPIs, regulatory scope, data flows", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Process Mapping", "description": "Current workflows are mapped and optimized, eliminating bottlenecks before implementation begins effectively.", "details": "Swimlanes, SOPs, automation opportunities, approval chains", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Validation", "description": "Interfaces and experiences are validated with HR teams for clarity and accessibility.", "details": "Wireframes, prototypes, accessibility standards, feedback loops", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Build & Integrate", "description": "We implement scalable services, secure data models, and essential third‑party integrations confidently.", "details": "APIs, data models, SSO, payroll, ATS, LMS integrations", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Rollout & Support", "description": "Go‑live with training, change management, and proactive monitoring ensuring sustained organizational success.", "details": "Training, adoption, analytics, optimization backlog", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "HR Platform Care & Migration",
+    "subtitle": "Keep systems secure, compliant, and performant. Migrate with zero disruption and preserved records.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Policy updates and role reviews" },
+        { "icon": "Shield", "text": "Security hardening and continuous compliance" },
+        { "icon": "Zap", "text": "Performance tuning and SLA reporting" },
+        { "icon": "Clock", "text": "Scheduled releases and change logs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "System & Data Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Hosting/infra replatforming" },
+        { "icon": "Database", "text": "Zero‑loss employee and payroll migration" },
+        { "icon": "FileCode", "text": "ATS/LMS/Payroll transitions" },
+        { "icon": "Shield", "text": "Compliance and audit readiness" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from HR transformations",
+    "defaultReviews": [
+      "Adoption increased quickly with intuitive workflows.",
+      "Leadership gained visibility with actionable analytics.",
+      "Employees love faster onboarding and self‑service.",
+      "Compliance audits are easier with automation.",
+      "Support team is responsive and knowledgeable."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1"
+    ]
+  },
+  "faq": {
+    "title": "HR Management FAQs",
+    "items": [
+      { "question": "How long does an HR platform implementation take?", "answer": "Timelines vary by scope and integrations. Typical rollouts range from four to twelve weeks." },
+      { "question": "Can you integrate with our payroll or SSO?", "answer": "Yes. We support payroll providers, SSO/SAML, job boards, and other HR systems." },
+      { "question": "How do you handle compliance?", "answer": "We implement least‑privilege access, encryption, audits, and configurable retention policies." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Transformative",
+    "subtitle": "Empower your workforce with secure, efficient, and data‑driven HR systems.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Manufacturing CRM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Trusted manufacturing CRM experts", "iconColor": "#226b6d" },
+    "title": "Manufacturing CRM",
+    "subtitle": "Purpose-built CRM for factories to streamline orders, production, suppliers, and after‑sales service.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Deployments", "icon": "BarChart3" },
+      { "value": "99.5%", "label": "Uptime", "icon": "Smile" },
+      { "value": "30%", "label": "Efficiency Gain", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why manufacturers choose us",
+    "subtitle": "Industry workflows, robust integrations, and measurable operational impact",
+    "features": [
+      { "icon": "Zap", "title": "Lean Operations", "description": "Faster quoting, approvals, and shop-floor visibility across teams and plants." },
+      { "icon": "Shield", "title": "Secure & Compliant", "description": "Granular roles, data controls, and audit-friendly change history." },
+      { "icon": "Handshake", "title": "Integration First", "description": "Connect ERP, MES, PLM, and vendor systems without disruptions." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Plants Enabled", "icon": "BarChart3" },
+      { "value": "30%", "label": "Cycle Time Saved", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Manufacturing Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by discrete and process manufacturers globally",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Plant Group A", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "OEM B", "countries": ["IND"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Components Co.", "countries": ["UK"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Factory D", "countries": ["SGP"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Process E", "countries": ["UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Machinery F", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Industrial G", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Supplier H", "countries": ["USA"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "OEM I", "countries": ["CAN"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how manufacturing CRM unifies sales, planning, and after‑sales operations",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Manufacturing CRM Overview",
+    "videoInfo": { "title": "Complete CRM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Implementation Timelines", "description": "Phase-wise rollout suited to plant schedules" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Validation steps for data and workflows" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post-go-live hypercare and continuous improvements" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Deliver", "iconColor": "#10b981" },
+    "title": "Manufacturing CRM Services",
+    "subtitle": "Nine specialized capabilities aligned to production, supply, service, and partners",
+    "services": [
+      { "name": "Sales Order Management", "suffix": "CRM", "description": "Centralize quotes, orders, pricing, and approvals for make‑to‑order operations.", "shortDescription": "Quotes, orders, pricing", "icon": "FileCode", "features": ["Quoting & CPQ", "Multi‑tier pricing", "Approval flows"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Production Scheduling CRM", "suffix": "Planning", "description": "Sync demand with capacity, track work orders, and update customers proactively.", "shortDescription": "Capacity‑aware planning", "icon": "Timer", "features": ["WO tracking", "Capacity views", "Customer ETAs"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Supplier Relationship CRM", "suffix": "SRM", "description": "Manage suppliers, POs, ASN visibility, and quality SLAs within one collaboration hub.", "shortDescription": "Unified supplier hub", "icon": "Handshake", "features": ["PO/ASN", "Scorecards", "SLA tracking"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Inventory & Warehouse CRM", "suffix": "Ops", "description": "Track stock levels, reservations, and dispatches with alerts for shortages and delays.", "shortDescription": "Stock and dispatches", "icon": "Box", "features": ["Reservations", "Shortage alerts", "Dispatch status"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Quality Management CRM", "suffix": "QMS", "description": "Capture inspections, NCs, CAPA, and traceability across batches, lots, and serials.", "shortDescription": "Inspections and CAPA", "icon": "Shield", "features": ["e‑inspections", "NC/CAPA", "Traceability"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Field Service CRM", "suffix": "Service", "description": "Dispatch technicians, manage tickets, parts, warranties, and SLAs with mobile updates.", "shortDescription": "Tickets and dispatch", "icon": "Wrench", "features": ["Work orders", "Parts & RMA", "Warranty & SLA"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "After‑Sales & AMC CRM", "suffix": "Care", "description": "Automate installations, AMCs, renewals, spares, and service contracts across regions.", "shortDescription": "Installations and AMCs", "icon": "RefreshCcw", "features": ["AMC cycles", "Renewals", "Contracts"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Predictive Maintenance CRM", "suffix": "AI", "description": "Use IoT and service history to predict failures and plan maintenance windows.", "shortDescription": "IoT‑led uptime", "icon": "BrainCircuit", "features": ["IoT signals", "Failure models", "Planned downtime"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Partner & Distributor CRM", "suffix": "Channel", "description": "Enable partner onboarding, deals, targets, rebates, and shared pipelines in one place.", "shortDescription": "Partner pipelines", "icon": "Users", "features": ["Onboarding", "Deal reg", "Rebates"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we integrate",
+    "subtitle": "MES, ERP, PLM, IoT, and analytics platforms",
+    "list": ["SAP", "Oracle", "Microsoft", "Siemens", "Rockwell", "AWS", "Google Cloud", "PostgreSQL", "MongoDB", "Kafka", "REST", "GraphQL", "OPC UA", "MQTT", "Git"],
+    "brandColors": {
+      "SAP": "#0FAAFF",
+      "Oracle": "#F80000",
+      "Microsoft": "#5E5E5E",
+      "Siemens": "#099",
+      "Rockwell": "#A30000",
+      "AWS": "#FF9900",
+      "Google Cloud": "#4285F4",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Kafka": "#000000",
+      "REST": "#38BDF8",
+      "GraphQL": "#E10098",
+      "OPC UA": "#444444",
+      "MQTT": "#660066",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A phased approach aligning plant realities with business outcomes.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Fitment", "description": "We align CRM outcomes with manufacturing workflows, plant realities, and integration constraints holistically.", "details": "Stakeholder interviews, process mapping, data assessment, and integration inventory.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Blueprint & Architecture", "description": "Document user journeys, roles, data models, and system interfaces for phased rollouts.", "details": "IA, permissioning, master data models, interface specs, deployment plan.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Validate manufacturing screens with supervisors and reps using clickable, realistic prototypes together.", "details": "UI/UX, field layouts, validations, and mobility considerations across devices.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Build & Validation", "description": "Configure modules, integrations, and automations with rigorous data, performance, and security testing.", "details": "APIs, workflows, IoT hooks, and automated tests across scenarios.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Go‑Live & Support", "description": "Cutover with hypercare, train users, monitor KPIs, and iterate based on feedback.", "details": "Deployment, training, SLA setup, and continuous optimization roadmap.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "CRM Maintenance & Migration",
+    "subtitle": "Keep CRM stable, secure, and integrated with evolving plant systems.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "User management & role reviews" },
+        { "icon": "Shield", "text": "Security hardening and monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Server Migration",
+      "description": "Evolve CRM without downtime while preserving integrations and data lineage.",
+      "features": [
+        { "icon": "Server", "text": "Hosting/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "Version upgrades and connector changes" },
+        { "icon": "Shield", "text": "Audit trails and access policies preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Manufacturers achieving visibility, speed, and stronger relationships",
+    "defaultReviews": [
+      "Significant reduction in response times across our sales network.",
+      "Shop‑floor updates now seamlessly reach customers and partners.",
+      "Improved forecasting accuracy and on‑time delivery performance.",
+      "Faster approvals and fewer manual handoffs between departments.",
+      "Clear ROI within the first two rollout phases."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_"
+    ]
+  },
+  "faq": {
+    "title": "Manufacturing CRM FAQs",
+    "items": [
+      { "question": "How long does a typical CRM rollout take?", "answer": "Timelines vary by scope and integrations. Most clients go live in phases within weeks." },
+      { "question": "Can you integrate with our ERP and MES?", "answer": "Yes. We integrate with leading ERPs and MES, using secure APIs and standard protocols." },
+      { "question": "Do you support multi‑plant operations?", "answer": "Absolutely. We handle plant‑specific configurations, shared data, and role‑based access controls." },
+      { "question": "What about field service and warranties?", "answer": "Field service, spares, warranties, and contracts are supported with mobile workflows and SLAs." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Unify sales, production, suppliers, and service in one manufacturing‑ready CRM.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

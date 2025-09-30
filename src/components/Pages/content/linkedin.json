@@ -1,0 +1,219 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "LinkedIn", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "LinkedIn marketing experts", "iconColor": "#226b6d" },
+    "title": "LinkedIn Marketing",
+    "subtitle": "We build powerful LinkedIn strategies that connect you with decision-makers and drive real business growth.",
+    "primaryButton": { "text": "Start Your Campaign", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Results", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Campaigns", "icon": "BarChart3" },
+      { "value": "95%", "label": "Success Rate", "icon": "Smile" },
+      { "value": "4 yrs", "label": "Experience", "icon": "Handshake" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our LinkedIn expertise?",
+    "subtitle": "We're not just marketers — we're your B2B growth partners",
+    "features": [
+      { "icon": "Zap", "title": "Targeted Reach", "description": "Precision targeting to connect with key decision-makers." },
+      { "icon": "Shield", "title": "Brand Authority", "description": "Thought leadership that builds trust and credibility." },
+      { "icon": "Handshake", "title": "Relationship Focus", "description": "Authentic engagement that converts connections." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Campaigns Delivered", "icon": "BarChart3" },
+      { "value": "95%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "4 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See results", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client Success Stories",
+    "subtitle": "Trusted By 500+ B2B Companies Worldwide",
+    "ctaButton": { "text": "View More Success Stories", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "LinkedIn Marketing Explained",
+    "subtitle": "Watch our comprehensive guide covering LinkedIn strategies, targeting, and best practices for B2B success",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Complete LinkedIn Marketing Guide",
+    "videoInfo": { "title": "LinkedIn Marketing FAQ", "subtitle": "All your LinkedIn questions answered" },
+    "features": [
+      { "icon": "Clock", "title": "Campaign Timelines", "description": "Detailed breakdown of LinkedIn campaign phases" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Our targeting and optimization protocols" },
+      { "icon": "Handshake", "title": "Ongoing Optimization", "description": "Continuous monitoring and improvement" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "LinkedIn Services", "iconColor": "#10b981" },
+    "title": "Comprehensive LinkedIn Solutions",
+    "subtitle": "From content creation to lead generation—built with proven strategies for B2B success",
+    "services": [
+      { "name": "LinkedIn Ads", "suffix": "Advertising", "description": "Targeted LinkedIn campaigns that reach decision-makers", "shortDescription": "Targeted LinkedIn campaigns", "icon": "Target", "features": ["Sponsored Content", "Message Ads", "Dynamic Ads"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Content Marketing", "suffix": "Thought Leadership", "description": "Engaging content that positions you as an industry expert", "shortDescription": "Thought leadership content", "icon": "FileCode", "features": ["Article Creation", "Video Content", "Infographics"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Lead Generation", "suffix": "B2B Growth", "description": "Generate qualified leads through strategic networking", "shortDescription": "B2B lead generation", "icon": "Users", "features": ["Connection Building", "Lead Scoring", "CRM Integration"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Company Page Optimization", "suffix": "Branding", "description": "Optimize your company page for maximum visibility", "shortDescription": "Company page optimization", "icon": "Building", "features": ["SEO Optimization", "Content Strategy", "Employee Advocacy"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Employee Advocacy", "suffix": "Amplification", "description": "Leverage your team's networks for brand amplification", "shortDescription": "Employee advocacy programs", "icon": "Share2", "features": ["Training Programs", "Content Curation", "Analytics"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "LinkedIn Analytics", "suffix": "Insights", "description": "Data-driven insights to optimize your LinkedIn strategy", "shortDescription": "Analytics and reporting", "icon": "BarChart3", "features": ["Performance Tracking", "Competitor Analysis", "ROI Measurement"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Influencer Marketing", "suffix": "Partnerships", "description": "Connect with industry influencers for brand credibility", "shortDescription": "Influencer partnerships", "icon": "Star", "features": ["Influencer Identification", "Campaign Management", "Relationship Building"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "LinkedIn SEO", "suffix": "Optimization", "description": "Optimize profiles and content for LinkedIn search", "shortDescription": "LinkedIn SEO optimization", "icon": "Search", "features": ["Profile Optimization", "Keyword Strategy", "Content SEO"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Event Marketing", "suffix": "Engagement", "description": "Promote and manage LinkedIn events for maximum reach", "shortDescription": "LinkedIn event marketing", "icon": "Calendar", "features": ["Event Creation", "Promotion Strategy", "Follow-up Campaigns"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "LinkedIn Tools & Platforms",
+    "subtitle": "Advanced tools for LinkedIn marketing success",
+    "list": ["LinkedIn Ads", "LinkedIn Sales Navigator", "LinkedIn Campaign Manager", "LinkedIn Analytics", "LinkedIn Learning", "LinkedIn Recruiter", "LinkedIn Publisher", "LinkedIn Groups", "LinkedIn Events", "LinkedIn Live", "LinkedIn Stories", "LinkedIn Polls", "LinkedIn Newsletter", "LinkedIn Creator Mode", "LinkedIn Premium"],
+    "brandColors": {
+      "LinkedIn Ads": "#0077B5",
+      "LinkedIn Sales Navigator": "#0077B5",
+      "LinkedIn Campaign Manager": "#0077B5",
+      "LinkedIn Analytics": "#0077B5",
+      "LinkedIn Learning": "#0077B5",
+      "LinkedIn Recruiter": "#0077B5",
+      "LinkedIn Publisher": "#0077B5",
+      "LinkedIn Groups": "#0077B5",
+      "LinkedIn Events": "#0077B5",
+      "LinkedIn Live": "#0077B5",
+      "LinkedIn Stories": "#0077B5",
+      "LinkedIn Polls": "#0077B5",
+      "LinkedIn Newsletter": "#0077B5",
+      "LinkedIn Creator Mode": "#0077B5",
+      "LinkedIn Premium": "#0077B5"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A systematic, data-driven approach that transforms your LinkedIn presence into a powerful B2B growth engine.",
+    "steps": [
+      { "step": "01", "title": "Audit & Strategy", "description": "We analyze your LinkedIn presence and develop a comprehensive strategy.", "details": "Profile audits, competitor analysis, target audience research, and strategic planning.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Content Planning", "description": "Create engaging content calendar that aligns with your business objectives and target audience.", "details": "Content strategy development, editorial calendar creation, and brand voice definition.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Profile Optimization", "description": "Optimize profiles for maximum visibility and professional appeal across all platforms.", "details": "Profile redesign, keyword optimization, and compelling headline creation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Campaign Execution", "description": "Launch targeted campaigns with continuous monitoring and optimization for best results.", "details": "Ad campaign creation, content publishing, and real-time performance tracking.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Growth & Optimization", "description": "Continuous improvement based on data insights and performance metrics for sustained growth.", "details": "Performance analysis, A/B testing, strategy refinement, and ongoing optimization.", "duration": "Ongoing", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Ongoing Optimization & Growth", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "LinkedIn Maintenance & Growth",
+    "subtitle": "Keep your LinkedIn presence active, engaging, and growing. Continuous optimization for maximum ROI and brand visibility.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Management",
+      "description": "Proactive content management and engagement monitoring.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Regular content publishing and engagement" },
+        { "icon": "Shield", "text": "Performance monitoring and optimization" },
+        { "icon": "Zap", "text": "Trend analysis and strategy updates" },
+        { "icon": "Clock", "text": "Monthly reports and growth tracking" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Strategy Evolution & Scaling",
+      "description": "Scale your LinkedIn presence as your business grows.",
+      "features": [
+        { "icon": "Server", "text": "Campaign scaling and budget optimization" },
+        { "icon": "Database", "text": "Lead database management and nurturing" },
+        { "icon": "FileCode", "text": "Content strategy evolution and diversification" },
+        { "icon": "Shield", "text": "Brand positioning and market expansion" }
+      ]
+    },
+    "ctaButton": { "text": "Discuss LinkedIn Growth Strategy", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Success Stories",
+    "subtitle": "Real results from LinkedIn marketing partnerships",
+    "defaultReviews": [
+      "Outstanding LinkedIn campaigns with measurable ROI.",
+      "Professional team that understands B2B marketing.",
+      "High-quality content that generates real leads.",
+      "Seamless LinkedIn strategy execution.",
+      "Excellent results and ongoing support."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "LinkedIn Marketing FAQs",
+    "items": [
+      {
+        "question": "What is the cost of LinkedIn marketing services?",
+        "answer": "Our LinkedIn marketing packages are tailored to different business sizes and objectives. Contact us for a customized quote based on your specific needs and goals."
+      },
+      {
+        "question": "Do you provide ongoing support after LinkedIn campaigns are launched?",
+        "answer": "Yes, we provide comprehensive post-launch support including content management, performance monitoring, optimization, and regular reporting to ensure your LinkedIn presence continues to grow."
+      },
+      {
+        "question": "How long does it take to see results from LinkedIn marketing?",
+        "answer": "LinkedIn marketing typically shows initial results within 2-4 weeks, with significant improvements visible after 2-3 months of consistent strategy execution and optimization."
+      },
+      {
+        "question": "Are your LinkedIn strategies suitable for B2B companies?",
+        "answer": "Absolutely! LinkedIn is the premier platform for B2B marketing. Our strategies are specifically designed to target decision-makers, build thought leadership, and generate qualified B2B leads."
+      },
+      {
+        "question": "Do you offer LinkedIn advertising services?",
+        "answer": "Yes! We provide comprehensive LinkedIn advertising services including Sponsored Content, Message Ads, Dynamic Ads, and Lead Generation Forms. Our team creates targeted campaigns that reach your ideal audience."
+      },
+      {
+        "question": "Can you help optimize our existing LinkedIn company page?",
+        "answer": "Yes, we offer LinkedIn company page optimization services. We'll audit your current presence, improve your content strategy, and optimize for better visibility and engagement."
+      },
+      {
+        "question": "What's the difference between organic and paid LinkedIn marketing?",
+        "answer": "Organic LinkedIn marketing focuses on content creation, engagement, and relationship building without paid advertising. Paid LinkedIn marketing uses targeted ads to reach specific audiences. We recommend a combination of both for optimal results."
+      },
+      {
+        "question": "Can I see examples of successful LinkedIn campaigns?",
+        "answer": "Yes, we have a portfolio of successful LinkedIn marketing campaigns. Contact us to see case studies and results from our client partnerships."
+      },
+      {
+        "question": "How do you measure LinkedIn marketing success?",
+        "answer": "We track multiple KPIs including profile views, connection requests, engagement rates, lead generation, website traffic, and ultimately, ROI. Our comprehensive reporting provides clear insights into campaign performance."
+      },
+      {
+        "question": "Do you provide LinkedIn training for our team?",
+        "answer": "Yes, we offer LinkedIn training programs to help your team understand best practices, content creation, and engagement strategies for maintaining an active and professional LinkedIn presence."
+      }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to dominate LinkedIn?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Your",
+    "titleHighlight": "LinkedIn Empire",
+    "subtitle": "Transform your B2B presence with LinkedIn strategies that deliver measurable business growth.",
+    "primaryButton": { "text": "Get LinkedIn Strategy Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}

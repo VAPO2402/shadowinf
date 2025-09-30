@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "SMM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Top-rated social media team", "iconColor": "#226b6d" },
+    "title": "Social Media Marketing",
+    "subtitle": "We grow brand awareness, engagement and revenue with strategic, data-driven social campaigns.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Brands", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Strategic storytellers, performance marketers, and community builders",
+    "features": [
+      { "icon": "Zap", "title": "Trend-Driven", "description": "Real-time insights guide creative that captures attention and drives action." },
+      { "icon": "Shield", "title": "Brand Safe", "description": "Clear guardrails ensure on-brand messaging across platforms and partnerships." },
+      { "icon": "Handshake", "title": "Collaborative", "description": "Weekly reviews, transparent dashboards, and aligned KPIs keep us synced." }
+    ],
+    "stats": [
+      { "value": "3x", "label": "Engagement Uplift", "icon": "BarChart3" },
+      { "value": "40%", "label": "CPC Reduction", "icon": "Timer" },
+      { "value": "6mo+", "label": "Avg Retention", "icon": "Clock" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "A clear walkthrough of our SMM approach, tools, and performance measurement methods.",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Social Media Marketing",
+    "videoInfo": { "title": "Complete SMM FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Content Calendars", "description": "Planning cadence and collaboration" },
+      { "icon": "Shield", "title": "Brand Safety", "description": "Approval flows and governance" },
+      { "icon": "Handshake", "title": "Reporting", "description": "KPIs, ROI, and insights" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Do", "iconColor": "#10b981" },
+    "title": "In-Demand SMM Services",
+    "subtitle": "Nine high-impact offerings to grow community, engagement, and revenue",
+    "services": [
+      { "name": "Instagram Growth", "suffix": "Organic", "description": "Reels, stories, and carousels engineered for reach", "shortDescription": "IG growth systems", "icon": "Users", "features": ["Trending audio mapping", "Hook frameworks", "Hashtag clustering"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "TikTok Marketing", "suffix": "Viral", "description": "Native-first creative and creator collaborations", "shortDescription": "TikTok virality", "icon": "Zap", "features": ["UGC sourcing", "Trend remixes", "Spark Ads"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "YouTube Strategy", "suffix": "Long/Short", "description": "SEO titles, thumbnails, and Shorts programming", "shortDescription": "YouTube engine", "icon": "Play", "features": ["Topic clustering", "Thumbnail testing", "Retention curves"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "LinkedIn Personal Branding", "suffix": "B2B", "description": "Executive ghostwriting and audience development", "shortDescription": "LinkedIn authority", "icon": "Handshake", "features": ["Content pillars", "Comment pods", "DM workflows"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Paid Social Ads", "suffix": "Meta/TT", "description": "Full-funnel campaigns that convert efficiently", "shortDescription": "Performance ads", "icon": "Target", "features": ["Creative testing", "Advantage+", "Server-side tracking"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Community Management", "suffix": "24/7", "description": "Responsive engagement, moderation, and escalations", "shortDescription": "Always-on care", "icon": "MessageCircle", "features": ["Social listening", "Crisis playbooks", "SLA response times"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Influencer Partnerships", "suffix": "UGC", "description": "Find, brief, and manage creators at scale", "shortDescription": "Creator engine", "icon": "Star", "features": ["Creator CRM", "Usage rights", "Whitelisting"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Content Production", "suffix": "Studio", "description": "Short-form video, product shoots, and templates", "shortDescription": "Production studio", "icon": "Video", "features": ["Shot lists", "Edit systems", "Template packs"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Analytics & Reporting", "suffix": "Insights", "description": "Dashboards, attribution, and ROI storytelling", "shortDescription": "Insight engine", "icon": "BarChart3", "features": ["UTM discipline", "Cohort views", "ROI rollups"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern social and analytics platforms",
+    "list": ["Meta Suite", "TikTok Ads", "YouTube Studio", "LinkedIn", "Hootsuite", "Buffer", "Canva", "Adobe Suite", "Tag Manager", "GA4", "Looker Studio", "Sprout Social", "Notion", "Airtable", "Slack"],
+    "brandColors": {
+      "Meta Suite": "#1877F2",
+      "TikTok Ads": "#000000",
+      "YouTube Studio": "#FF0000",
+      "LinkedIn": "#0A66C2",
+      "Hootsuite": "#000000",
+      "Buffer": "#000000",
+      "Canva": "#00C4CC",
+      "Adobe Suite": "#FF0000",
+      "Tag Manager": "#1A73E8",
+      "GA4": "#F9AB00",
+      "Looker Studio": "#1A73E8",
+      "Sprout Social": "#21A45D",
+      "Notion": "#000000",
+      "Airtable": "#FF4D4D",
+      "Slack": "#611F69"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Collaborative, consistent execution that compounds reach and revenue across channels.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Objectives", "description": "We align on goals, audiences, platforms, and voice to guide impactful execution.", "details": "Stakeholder workshops and review of existing assets and data.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Strategy & Calendar", "description": "We craft content pillars, messaging angles, and monthly calendars with agile flexibility.", "details": "Channel mix, creative direction, and approval workflows.", "duration": "1-2 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Production & Publishing", "description": "We produce short-form videos, graphics, and copy, then publish across selected platforms.", "details": "Templates, batch shooting, editing systems, and scheduling.", "duration": "Ongoing", "icon": "Palette" },
+      { "step": "04", "title": "Engagement & Amplification", "description": "We manage comments, messages, and collaborations while boosting winners with paid support.", "details": "Community management, influencer activations, and ads.", "duration": "Ongoing", "icon": "MessageCircle" },
+      { "step": "05", "title": "Measurement & Optimization", "description": "We analyze cohorts, creative hooks, and funnels, iterating weekly to improve outcomes.", "details": "Dashboards, experiments, and monthly strategy reviews.", "duration": "Ongoing", "icon": "BarChart3" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Social Presence Management",
+    "subtitle": "Keep profiles consistent, secure, and high-performing across platforms and partners.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Always-On Management",
+      "description": "Proactive scheduling, monitoring, and hygiene for reliable performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Calendar management and approvals" },
+        { "icon": "Shield", "text": "Account security and permissions" },
+        { "icon": "Zap", "text": "Performance tuning and experiments" },
+        { "icon": "Clock", "text": "Weekly reports and monthly reviews" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Transitions",
+      "description": "Move tools, accounts, or workflows without losing history or access.",
+      "features": [
+        { "icon": "Server", "text": "Tooling and workspace setup" },
+        { "icon": "Database", "text": "Asset and data migration" },
+        { "icon": "FileCode", "text": "Playbooks and templates handover" },
+        { "icon": "Shield", "text": "Policy alignment and permissions" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Social Management", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA"
+    ]
+  },
+  "faq": {
+    "title": "Social Media Marketing FAQs",
+    "items": [
+      { "question": "Which platforms should we prioritize?", "answer": "We pick platforms based on your audience, goals, product, and resources, not trends." },
+      { "question": "How soon can we see results?", "answer": "Expect early traction in weeks, with compounding growth as creative learns and scales." },
+      { "question": "Do you handle paid ads and influencers?", "answer": "Yes, we manage media buying and creator partnerships with clear briefs and KPIs." },
+      { "question": "What does reporting include?", "answer": "Dashboards show reach, engagement, traffic, and conversions with actionable recommendations monthly." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Grow Your Brand",
+    "titleHighlight": "Socially",
+    "subtitle": "Build community, drive engagement, and turn attention into measurable revenue.",
+    "primaryButton": { "text": "Get A Strategy Call", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

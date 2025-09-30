@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Mobile SEO", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning mobile SEO team", "iconColor": "#226b6d" },
+    "title": "Mobile SEO",
+    "subtitle": "We optimize mobile experiences to rank higher, load faster, and convert better.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Mobile Projects", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "4 yrs", "label": "Avg Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Mobile-first SEO that increases visibility, engagement, and conversions",
+    "features": [
+      { "icon": "Zap", "title": "Lightning Fast", "description": "Sub‑3s loads via image optimization, lazy loading, and code splitting." },
+      { "icon": "Shield", "title": "Rock Solid", "description": "Technical SEO, Core Web Vitals, and secure infrastructure hardening." },
+      { "icon": "Handshake", "title": "Partner Mindset", "description": "Weekly insights, clear communication, and transparent performance reporting." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Apps & Sites Optimized", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "4 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by brands to deliver mobile-first rankings",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch our guide to mobile SEO fundamentals, process, and measurable outcomes",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Mobile SEO Process",
+    "videoInfo": { "title": "Complete Mobile SEO FAQ", "subtitle": "Your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Clear implementation phases and rollout plans" },
+      { "icon": "Shield", "title": "Technical Quality", "description": "Core updates, audits, and safeguards" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Monitoring, reporting, and continuous improvements" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Optimize", "iconColor": "#10b981" },
+    "title": "Mobile SEO Services",
+    "subtitle": "Nine essential, high-impact services for modern mobile search success",
+    "services": [
+      { "name": "Core Web Vitals", "suffix": "Performance", "description": "Improve LCP, INP, CLS across mobile devices", "shortDescription": "Boost CWV on mobile", "icon": "Smartphone", "features": ["LCP optimization", "INP tuning", "CLS stability"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Mobile Technical SEO", "suffix": "Site Health", "description": "Crawlability, indexation, sitemaps, robots, hreflang", "shortDescription": "Fix technical issues", "icon": "Server", "features": ["Robots & sitemaps", "Hreflang setup", "Log analysis"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "App Store Optimization", "suffix": "ASO", "description": "Visibility for iOS App Store and Google Play", "shortDescription": "Maximize ASO", "icon": "Apple", "features": ["Keyword research", "A/B tests", "Metadata optimization"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Mobile Keyword Strategy", "suffix": "Research", "description": "Intent-driven keywords and SERP features for mobile", "shortDescription": "Unlock demand", "icon": "Search", "features": ["Topic clusters", "SERP features", "Competitor gaps"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Local SEO (Mobile)", "suffix": "Maps", "description": "GMB, citations, location pages, and reviews", "shortDescription": "Dominate maps", "icon": "MapPin", "features": ["GMB optimization", "Local schema", "NAP consistency"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Mobile UX & CRO", "suffix": "Conversion", "description": "Navigation, forms, CTAs, and checkout flows", "shortDescription": "Increase conversions", "icon": "CheckCircle", "features": ["Heuristics", "A/B testing", "Session replays"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Mobile Content Optimization", "suffix": "On-page", "description": "Schema, headings, media, and internal links", "shortDescription": "Rankable content", "icon": "FileCode", "features": ["Schema markup", "Media optimization", "Internal linking"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Mobile Site Speed", "suffix": "Performance", "description": "Caching, image formats, lazy loading, and compression", "shortDescription": "Faster pages", "icon": "Zap", "features": ["Next-gen images", "HTTP caching", "Code splitting"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Analytics & Reporting", "suffix": "Insights", "description": "GA4, GSC, dashboards, and KPI tracking", "shortDescription": "Measure impact", "icon": "BarChart3", "features": ["GA4 events", "GSC insights", "Custom dashboards"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Mobile performance and SEO tooling",
+    "list": ["Lighthouse", "PageSpeed Insights", "Chrome DevTools", "WebPageTest", "GA4", "GSC", "Screaming Frog", "Ahrefs", "Semrush", "Tag Manager", "Cloudflare", "Fastly", "Vercel", "Next.js", "React"],
+    "brandColors": {
+      "Lighthouse": "#2C6DF9",
+      "PageSpeed Insights": "#1A73E8",
+      "Chrome DevTools": "#5F6368",
+      "WebPageTest": "#5B34DA",
+      "GA4": "#F9AB00",
+      "GSC": "#1A73E8",
+      "Screaming Frog": "#69BE28",
+      "Ahrefs": "#0B65FF",
+      "Semrush": "#FF642D",
+      "Tag Manager": "#1A73E8",
+      "Cloudflare": "#F48120",
+      "Fastly": "#FF282D",
+      "Vercel": "#000000",
+      "Next.js": "#000000",
+      "React": "#61DAFB"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative, data-driven approach tailored for mobile-first organic growth.",
+    "steps": [
+      { "step": "01", "title": "Audit & Benchmarking", "description": "We benchmark Core Web Vitals, crawlability, and rankings against top mobile competitors.", "details": "Comprehensive audits and prioritized recommendations.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Strategy & Roadmap", "description": "We define objectives, KPIs, sprints, and technical requirements for measurable mobile SEO impact.", "details": "Clear roadmap and ownership alignment.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Implementation", "description": "We optimize templates, content, performance, and tracking across key mobile landing experiences.", "details": "Iterative rollouts with quality checks.", "duration": "2-6 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Validation & Testing", "description": "We validate improvements via GA4, GSC, split tests, and page-level CWV tracking.", "details": "Measurement, QA, and refinements.", "duration": "2-4 weeks", "icon": "Code" },
+      { "step": "05", "title": "Scale & Support", "description": "We scale successful tactics, monitor metrics, and iterate for sustainable mobile growth.", "details": "Ongoing monitoring and support.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Website Maintenance & Migration",
+    "subtitle": "Maintain performance, security, and uptime while preserving rankings and mobile user experience.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Core, plugin & dependency updates" },
+        { "icon": "Shield", "text": "Security hardening and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Server Migration",
+      "description": "Move without headaches—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Hosting/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "CMS/stack migrations (WP, Shopify, custom)" },
+        { "icon": "Shield", "text": "SEO & redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from mobile SEO engagements",
+    "defaultReviews": [
+      "Significant improvements in mobile rankings and conversions.",
+      "Faster pages and better engagement across key landing pages.",
+      "Great communication and measurable results every sprint.",
+      "Professional team that understands mobile user behavior.",
+      "Consistent growth and reliable ongoing support."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA"
+    ]
+  },
+  "faq": {
+    "title": "Mobile SEO FAQs",
+    "items": [
+      { "question": "What is Mobile SEO?", "answer": "Mobile SEO improves your site for mobile searchers by optimizing speed, usability, and relevance." },
+      { "question": "How long until results?", "answer": "Most engagements show measurable improvements within 6–12 weeks depending on scope and scale." },
+      { "question": "Do you handle ASO?", "answer": "Yes, we optimize app listings and metadata for both Apple App Store and Google Play." },
+      { "question": "Why focus on Core Web Vitals?", "answer": "They impact rankings and user experience, especially on mobile networks and devices." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Achieve mobile-first rankings and revenue with a data-driven SEO program.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

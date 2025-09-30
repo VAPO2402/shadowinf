@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "iOS Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning iOS engineering", "iconColor": "#226b6d" },
+    "title": "iOS Development",
+    "subtitle": "We build premium Swift and SwiftUI apps that delight users across Apple devices.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "iOS Apps", "icon": "BarChart3" },
+      { "value": "4.8★", "label": "Avg Ratings", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Apple-first expertise for seamless, secure, high‑performance iOS apps",
+    "features": [
+      { "icon": "Zap", "title": "Native Performance", "description": "Swift and SwiftUI deliver buttery‑smooth interfaces and animations." },
+      { "icon": "Shield", "title": "Secure by Design", "description": "Hardened code, Keychain, biometrics, and rigorous reviews." },
+      { "icon": "Handshake", "title": "Product Partnership", "description": "Transparent sprints, weekly demos, measurable business outcomes." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Apps Shipped", "icon": "BarChart3" },
+      { "value": "4.8★", "label": "Store Ratings", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we architect, design, build and launch successful iOS applications",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - iOS Development Process",
+    "videoInfo": { "title": "Complete iOS FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Release Timelines", "description": "Phased milestones aligned to App Store reviews" },
+      { "icon": "Shield", "title": "Security & QA", "description": "Threat‑modeling, test automation and secure storage" },
+      { "icon": "Handshake", "title": "Maintenance", "description": "Post‑launch updates, analytics and optimization" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern iOS Products",
+    "subtitle": "Native Swift and SwiftUI solutions that leverage Apple frameworks for performance and polish",
+    "services": [
+      { "name": "SwiftUI Interfaces", "suffix": "UI", "description": "Adaptive, fluid SwiftUI UIs with accessibility", "shortDescription": "SwiftUI that shines", "icon": "Code2", "features": ["Dark Mode", "Animations", "Dynamic Type"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Core APIs", "suffix": "Foundation", "description": "Robust networking and persistence layers", "shortDescription": "Reliable core", "icon": "Server", "features": ["Combine / async", "Alamofire", "Core Data"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "On‑device Intelligence", "suffix": "AI", "description": "Vision and NLP with Core ML & Create ML", "shortDescription": "Smart experiences", "icon": "BrainCircuit", "features": ["Vision", "NLP", "Core ML"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Backend Integration", "suffix": "APIs", "description": "Secure REST/GraphQL integration and sync", "shortDescription": "Secure APIs", "icon": "Braces", "features": ["OAuth2", "GraphQL", "Background Sync"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "App Architecture", "suffix": "Patterns", "description": "Clean architectures: MVVM, Redux, modular", "shortDescription": "Scalable code", "icon": "Blocks", "features": ["Modularization", "Testing", "CI/CD"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data & Storage", "suffix": "Storage", "description": "Core Data, SQLite and iCloud sync", "shortDescription": "Persistent data", "icon": "Database", "features": ["Core Data", "SQLite", "CloudKit"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "DevOps & Delivery", "suffix": "Platform", "description": "Fastlane, TestFlight and automated releases", "shortDescription": "Ship faster", "icon": "Box", "features": ["Fastlane", "TestFlight", "Xcode Cloud"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "App CMS", "suffix": "Content", "description": "Headless CMS powering in‑app content", "shortDescription": "Headless content", "icon": "FileCode", "features": ["Gutenberg / ACF", "Sanity/Contentful", "Headless WP"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Commerce", "suffix": "Monetization", "description": "Subscriptions and in‑app purchases", "shortDescription": "Sell in‑app", "icon": "ShoppingBag", "features": ["StoreKit 2", "Receipts", "Promos"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Apple ecosystem and modern tooling",
+    "list": ["Swift", "SwiftUI", "Combine", "Xcode", "StoreKit", "Core Data", "Core ML", "Vision", "CloudKit", "Firebase", "GraphQL", "REST", "Git", "Fastlane", "Xcode Cloud"],
+    "brandColors": {
+      "Swift": "#FA7343",
+      "SwiftUI": "#007AFF",
+      "Combine": "#34C759",
+      "Xcode": "#0A84FF",
+      "StoreKit": "#34C759",
+      "Core Data": "#FF9F0A",
+      "Core ML": "#30D158",
+      "Vision": "#64D2FF",
+      "CloudKit": "#0A84FF",
+      "Firebase": "#FFCA28",
+      "GraphQL": "#E10098",
+      "REST": "#10B981",
+      "Git": "#F05032",
+      "Fastlane": "#00F2A6",
+      "Xcode Cloud": "#30D5C8"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A practical, collaborative process tailored for high‑quality iOS app delivery.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We clarify goals, users, and constraints, defining measurable success criteria and priorities.", "details": "Stakeholder workshops, competitive analysis, roadmap alignment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design flows, define modules, and choose patterns for scalable, maintainable Swift codebases.", "details": "IA, wireframes, tech design, delivery milestones.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We craft SwiftUI prototypes, refine interactions, and validate accessibility on real devices.", "details": "UI/UX, interactive prototypes, design system tokens.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement features with tests, CI, and instruments to ensure performance and reliability.", "details": "Unit/UI tests, profiling, secure storage, code reviews.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We prepare metadata, pass reviews, monitor analytics, and iterate with regular updates.", "details": "App Store assets, TestFlight, crash analytics, SLAs.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "App Maintenance & Migration",
+    "subtitle": "Keep your iOS app secure, fast and compatible. Migrate SDKs and platforms with confidence.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates, SDK upgrades, and monitoring for stability.",
+      "features": [
+        { "icon": "CheckCircle", "text": "SDK and OS compatibility updates" },
+        { "icon": "Shield", "text": "Security patches and monitoring" },
+        { "icon": "Zap", "text": "Performance profiling and tuning" },
+        { "icon": "Clock", "text": "Monthly reports and SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Data Migration",
+      "description": "Seamless transitions for APIs, auth, analytics and storage.",
+      "features": [
+        { "icon": "Server", "text": "Backend and infrastructure changes" },
+        { "icon": "Database", "text": "Data migration and schema evolution" },
+        { "icon": "FileCode", "text": "SDK, library and tooling migrations" },
+        { "icon": "Shield", "text": "Privacy, consent and compliance preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "iOS Development FAQs",
+    "items": [
+      { "question": "What iOS technologies do you use?", "answer": "We specialize in Swift, SwiftUI, Combine, Core Data, Core ML, and StoreKit." },
+      { "question": "Do you handle App Store submission?", "answer": "Yes, we prepare assets, metadata and manage submissions, reviews, and releases." },
+      { "question": "How do you ensure app security?", "answer": "We use Keychain, secure storage, code reviews, and follow Apple guidelines." },
+      { "question": "Can you integrate third‑party services?", "answer": "Absolutely—REST/GraphQL, Firebase, analytics, payments, and more are supported." },
+      { "question": "Do you offer maintenance plans?", "answer": "Yes, including OS updates, SDK upgrades, crash monitoring, and iterative improvements." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Launch premium iOS apps that deliver measurable business results.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

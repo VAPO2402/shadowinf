@@ -1,0 +1,180 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Agentic AI", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Autonomous AI engineering team", "iconColor": "#226b6d" },
+    "title": "Agentic AI",
+    "subtitle": "Build autonomous, goal‑driven AI systems that plan, act, and deliver measurable outcomes.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "50+", "label": "Agent Apps", "icon": "BarChart3" },
+      { "value": "97%", "label": "Task Success", "icon": "Smile" },
+      { "value": "8 wks", "label": "Avg Launch", "icon": "Handshake" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Specialists in reliable, safe, production‑ready agentic architectures",
+    "features": [
+      { "icon": "Zap", "title": "Autonomous Speed", "description": "Parallel agents accelerate delivery using planners, tools, memory, and continuous feedback." },
+      { "icon": "Shield", "title": "Safe By Design", "description": "Guardrails, evals, human‑in‑loop and policy engines ensure responsible execution." },
+      { "icon": "Handshake", "title": "Business Aligned", "description": "KPIs, OKRs and SLAs embedded so agents optimize for your outcomes." }
+    ],
+    "stats": [
+      { "value": "30%", "label": "Ops Automated", "icon": "BarChart3" },
+      { "value": "5x", "label": "Faster Delivery", "icon": "Smile" },
+      { "value": "99.9%", "label": "Uptime Targets", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Loved By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how autonomous agents plan, coordinate, execute tasks, and report outcomes reliably",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Agentic AI",
+    "videoInfo": { "title": "Complete Agent FAQ", "subtitle": "Architecture, safety, performance and monitoring" },
+    "features": [
+      { "icon": "Clock", "title": "Execution Windows", "description": "Scheduled, event‑driven, and continuous operation modes" },
+      { "icon": "Shield", "title": "Safety & Governance", "description": "Guardrails, evals, approvals, and audit logs" },
+      { "icon": "Handshake", "title": "Human Collaboration", "description": "Escalations, approvals and insightful summaries" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Agent Systems",
+    "subtitle": "Production‑ready agent frameworks, tools, memory and orchestration tailored to your workflows",
+    "services": [
+      { "name": "Planner / Orchestrator", "suffix": "Core", "description": "Multi‑agent orchestration with goals, tools and memory", "shortDescription": "Multi‑agent orchestration", "icon": "Code2", "features": ["Reactive/Deliberate planners", "Tool & memory routing", "Observability"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Retrieval & Memory", "suffix": "RAG", "description": "Vector stores, summarization, episodic & semantic memories", "shortDescription": "Long‑term memory", "icon": "Database", "features": ["Hybrid search", "Summarization", "Entity memory"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Tooling & Actions", "suffix": "Ops", "description": "Agents execute tools: APIs, browsers, code, emails, tickets", "shortDescription": "Operational tools", "icon": "Wrench", "features": ["Tool registries", "Sandboxed code", "Browser automation"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Evaluation & Safety", "suffix": "Guard", "description": "Evals, policies, red‑team, PII filters, approval gates", "shortDescription": "Safety guardrails", "icon": "Shield", "features": ["Policy engines", "LLM‑as‑judge", "PII/PHI filters"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Ops Dashboard", "suffix": "SRE", "description": "Tracing, metrics, runbooks, alerts, incident workflows", "shortDescription": "Agent SRE", "icon": "Box", "features": ["Metrics & traces", "Incident workflows", "Audit trails"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Integration Bus", "suffix": "API", "description": "Connect CRMs, ERPs, tickets, data warehouses and apps", "shortDescription": "Enterprise integration", "icon": "Server", "features": ["API gateways", "Webhooks", "Queues"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Agent UIs", "suffix": "UX", "description": "Task boards, approvals, insights and replay viewers", "shortDescription": "Interfaces & UX", "icon": "FileCode", "features": ["Human‑loop UIs", "Annotation", "Replay"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "E‑commerce Agents", "suffix": "Sales", "description": "Merchandising, pricing, catalog and lifecycle automations", "shortDescription": "Retail agents", "icon": "ShoppingBag", "features": ["Catalog ops", "Pricing", "CRM hooks"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "Compliance & Audit", "suffix": "GRC", "description": "Evidence collection, approvals, policies and reporting", "shortDescription": "GRC controls", "icon": "Braces", "features": ["Approval chains", "Controls mapping", "Reports"], "price": "Custom Pricing", "color": "#f59e0b" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern agent stack for reliable autonomy",
+    "list": ["LangChain", "LlamaIndex", "OpenAI", "Anthropic", "Ollama", "Qdrant", "Pinecone", "PostgreSQL", "MongoDB", "Ray", "Celery", "Temporal", "Docker", "Kubernetes", "Grafana"],
+    "brandColors": {
+      "LangChain": "#16a34a",
+      "LlamaIndex": "#9333ea",
+      "OpenAI": "#10b981",
+      "Anthropic": "#0ea5e9",
+      "Ollama": "#111827",
+      "Qdrant": "#ef4444",
+      "Pinecone": "#2563eb",
+      "PostgreSQL": "#336791",
+      "MongoDB": "#47A248",
+      "Ray": "#0284c7",
+      "Celery": "#65a30d",
+      "Temporal": "#0f766e",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "Grafana": "#f59e0b"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A systematic approach to deploy safe, outcome‑driven autonomous systems in production.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Objectives", "description": "We align measurable objectives, constraints, stakeholders, and governance requirements with business priorities.", "details": "Stakeholder interviews, objective setting, risk assessment, governance mapping.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Architecture & Planning", "description": "We design agent workflows, tools, memory, and guardrails with measurable acceptance criteria.", "details": "Blueprints, user journeys, capability mapping, integration design, eval plans.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Prototyping & Evals", "description": "We build prototypes, run evals, refine prompts, tools, and policies for reliable behavior.", "details": "Rapid prototyping, offline evals, red‑team tests, feedback integration.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Build & Hardening", "description": "We implement orchestration, memory, tools, and monitoring with robust performance and security controls.", "details": "Services, workers, RAG, tools, guardrails, observability, performance tuning.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Operate", "description": "We deploy, monitor, iterate with SLAs, ensuring safety, performance, compliance, and strong business alignment.", "details": "Progressive rollout, dashboards, alerts, human‑loop, continuous improvements.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Agent Maintenance & Governance",
+    "subtitle": "Keep agents safe, compliant, observable and continuously improving across environments.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Model/runtime updates & dependency hygiene" },
+        { "icon": "Shield", "text": "Policy, eval & safety rule updates" },
+        { "icon": "Zap", "text": "Performance tuning, caching & cost controls" },
+        { "icon": "Clock", "text": "Monthly reports, SLAs and change logs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Tooling Migration",
+      "description": "Switch models, vectors or orchestration without disruption and data loss.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/infra replatforming and isolation" },
+        { "icon": "Database", "text": "Zero‑loss vector/data migration" },
+        { "icon": "FileCode", "text": "Framework transitions with compatibility layers" },
+        { "icon": "Shield", "text": "Security, compliance and audit preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from autonomous deployments",
+    "defaultReviews": [
+      "Outstanding reliability and measurable business impact.",
+      "Great safety practices and transparent communication.",
+      "Impressive orchestration and tool integrations.",
+      "Rapid iterations with clear governance.",
+      "Delivered results beyond expectations."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe"
+    ]
+  },
+  "faq": {
+    "title": "Agentic AI FAQs",
+    "items": [
+      { "question": "What is Agentic AI?", "answer": "Systems of AI agents that autonomously plan, use tools, and accomplish goals." },
+      { "question": "How do you ensure safety?", "answer": "Policy engines, evals, approvals, audits and strict observability throughout lifecycles." },
+      { "question": "Where does Agentic AI help most?", "answer": "Operations, growth, support, research, analytics, and workflow automations at scale." },
+      { "question": "Which models and stacks do you support?", "answer": "OpenAI, Anthropic, local models, LangChain, LlamaIndex, Temporal and more." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Autonomous",
+    "subtitle": "Launch practical agent systems that deliver business outcomes—safely and reliably.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

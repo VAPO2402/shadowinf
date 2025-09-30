@@ -1,0 +1,223 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Software Testing", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Enterprise‑grade QA & testing", "iconColor": "#226b6d" },
+    "title": "Software Testing",
+    "subtitle": "We deliver rock‑solid releases that feel perfect—fast, secure, and always stable.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "500+", "label": "Projects", "icon": "BarChart3" },
+      { "value": "98%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why test with us?",
+    "subtitle": "We’re not just QA — we safeguard your customer trust",
+    "features": [
+      { "icon": "CheckCircle", "title": "Defect Proof", "description": "Risk‑based plans, traceability, and measurable coverage." },
+      { "icon": "Shield", "title": "Secure First", "description": "Security checks, data masking, and hardened workflows." },
+      { "icon": "Timer", "title": "Faster Cycles", "description": "CI‑driven tests, flaky control, and smart retries." }
+    ],
+    "stats": [
+      { "value": "500+", "label": "Releases Secured", "icon": "BarChart3" },
+      { "value": "98%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "QA Clients",
+    "subtitle": "Trusted By 3000+ Customers All Over The World",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have QA questions?", "iconColor": "#226b6d" },
+    "title": "Testing Explained",
+    "subtitle": "Watch our complete guide covering concerns and clear explanations about our QA process",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Software Testing Process",
+    "videoInfo": { "title": "Complete QA FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Release Timelines", "description": "Detailed breakdown of QA phases" },
+      { "icon": "Shield", "title": "Security Checks", "description": "Our testing and security protocols" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post‑launch maintenance and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Test", "iconColor": "#10b981" },
+    "title": "Modern QA Services",
+    "subtitle": "From unit to E2E—engineered for reliability, security, and scale",
+    "services": [
+      { "name": "Test Automation", "suffix": "E2E", "description": "Lightning‑fast pipelines that block regressions early", "shortDescription": "Fast, stable suites", "icon": "Code2", "features": ["Parallel runs", "Smart retries", "Reports & trends"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "API Testing", "suffix": "APIs", "description": "Blazing contract, schema and load‑level checks", "shortDescription": "Robust API suites", "icon": "Server", "features": ["Contract tests", "Mocking & data", "Perf & soak"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "AI Validation", "suffix": "Quality", "description": "Bring safety to prompts, outputs and policies", "shortDescription": "Trustworthy AI checks", "icon": "BrainCircuit", "features": ["Eval harness", "Bias checks", "Safety nets"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Backend QA", "suffix": "Services", "description": "Elegant, resilient and observable service behavior", "shortDescription": "Resilient backends", "icon": "Braces", "features": ["Fault tests", "Queues & jobs", "Auth & roles"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Web QA", "suffix": "UI", "description": "Accessible, cross‑browser and pixel‑perfect journeys", "shortDescription": "A11y and visuals", "icon": "Blocks", "features": ["AXE checks", "Visual diffs", "Multi‑device"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Data QA", "suffix": "Storage", "description": "Integrity and performance at any realistic scale", "shortDescription": "Trustable data flows", "icon": "Database", "features": ["ETL tests", "Drift alerts", "Latency SLOs"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "DevOps QA", "suffix": "Platform", "description": "Ship faster with pre‑prod gates and SLOs", "shortDescription": "Quality CI gates", "icon": "Box", "features": ["Infra tests", "Chaos & DR", "Observability"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "CMS QA", "suffix": "CMS", "description": "Custom content flows that publish clean always", "shortDescription": "Clean CMS content", "icon": "FileCode", "features": ["Schema rules", "Workflows", "SEO checks"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Shopify QA", "suffix": "eCommerce", "description": "Optimized stores where carts and payments convert", "shortDescription": "CRO‑ready stores", "icon": "ShoppingBag", "features": ["Payments", "Apps & themes", "Funnels & CRO"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we test",
+    "subtitle": "Modern QA stack for modern problems",
+    "list": ["Cypress", "Playwright", "Jest", "Mocha", "Postman", "Newman", "k6", "JMeter", "OWASP ZAP", "Burp Suite", "Lighthouse", "axe-core", "SonarQube", "GitHub Actions", "BrowserStack", "Docker", "Kubernetes"],
+    "brandColors": {
+      "Cypress": "#69D3A7",
+      "Playwright": "#2EAD33",
+      "Jest": "#99425B",
+      "Mocha": "#8D6748",
+      "Postman": "#FF6C37",
+      "Newman": "#FF6C37",
+      "k6": "#7D64FF",
+      "JMeter": "#D22128",
+      "OWASP ZAP": "#1155CC",
+      "Burp Suite": "#FF6633",
+      "Lighthouse": "#2A62F4",
+      "axe-core": "#3FB950",
+      "SonarQube": "#4E9BCD",
+      "GitHub Actions": "#2088FF",
+      "BrowserStack": "#EB532D",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Test",
+    "subtitle": "A systematic, collaborative approach that turns risk into reliable outcomes.",
+    "steps": [
+      { "step": "01", "title": "QA Strategy", "description": "We define risk areas, coverage goals, and pass criteria to prioritize coverage and deliver confident releases.", "details": "Stakeholder workshops, risk mapping, coverage matrix, and tooling selection.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Test Design", "description": "We design clear scenarios, realistic data, and environments aligned to releases, enabling repeatable validation and traceability.", "details": "Cases & suites, fixtures & data, env setup and reporting baselines.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Automation", "description": "We build maintainable suites integrated with CI for reliable feedback, stable runs, and actionable reporting signals.", "details": "Unit, API and E2E automation, mocks, coverage and flake control.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Validation", "description": "We verify functionality, performance, accessibility, and security before go‑live, reducing risk and preventing costly regressions early.", "details": "Regression, load & soak, a11y and security validations.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Release & Care", "description": "We enforce quality gates, manage rollouts, and drive continuous improvement with metrics, SLOs, and proactive regression monitoring.", "details": "Gates & SLOs, canary & rollback, docs and ongoing QA.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable QA & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Quality Support & Regression",
+    "subtitle": "Keep your app stable, fast, and secure. Ship updates with zero surprises and no regressions.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing QA Care",
+      "description": "Proactive suites and monitoring that protect every release.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Suite upkeep & dependency updates" },
+        { "icon": "Shield", "text": "Security scans and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance checks & uptime tests" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Version Upgrades",
+      "description": "Upgrade with confidence—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Infra rollouts and environment parity" },
+        { "icon": "Database", "text": "Zero‑loss data moves and checks" },
+        { "icon": "FileCode", "text": "Stack upgrades with full regression" },
+        { "icon": "Shield", "text": "Compliance & audit preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "QA Love",
+    "subtitle": "Success stories from dependable launches",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Software Testing & QA FAQs",
+    "items": [
+      {
+        "question": "What Is The Cost Of QA Services?",
+        "answer": "Our testing packages serve startups and enterprises alike. If you need a tailored quote or help picking a plan, just contact us for assistance."
+      },
+      {
+        "question": "Do you provide support services after go‑live?",
+        "answer": "Yes, we provide post‑launch QA support. After release, you get suite upkeep and updates, including case additions, edits and removals so quality stays consistent."
+      },
+      {
+        "question": "Do I need to use your CI/CD?",
+        "answer": "You don’t have to use our pipelines. We can integrate with your CI/CD or set up parallel flows depending on your needs."
+      },
+      {
+        "question": "Are your suites reliable?",
+        "answer": "Our suites are designed for stability with retries, isolation and clean data. We focus on clear signals, speed and actionable reporting."
+      },
+      {
+        "question": "Do you offer performance testing packages?",
+        "answer": "Yes! We provide performance testing solutions. Our engineers cover load, soak and stress with clear baselines and SLO‑aligned reports."
+      },
+      {
+        "question": "We’re reworking our product. Can you help?",
+        "answer": "Yes, we provide re‑architecture QA. We assess current risk, align on goals and build the right test approach for upgrades and redesigns."
+      },
+      {
+        "question": "What is the difference between manual and automated tests?",
+        "answer": "Manual tests use human judgment for UX and edge paths. Automated tests run fast and repeatable checks. We combine both based on risk, size and budget."
+      },
+      {
+        "question": "Can I see some samples of QA work?",
+        "answer": "Yes, take a look at our portfolio showcasing our testing reports and dashboards."
+      },
+      {
+        "question": "How much does testing cost?",
+        "answer": "Determining the cost of testing depends on scope. For an accurate estimate, please review a clear package with included services."
+      },
+      {
+        "question": "How long does QA typically take?",
+        "answer": "Testing timelines vary by size and risk. We gather inputs, align on scope, and execute the plan within the defined window."
+      }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Ship with confidence using QA that delivers measurable business results.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

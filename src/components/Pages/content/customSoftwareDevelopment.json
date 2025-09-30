@@ -1,0 +1,186 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Custom Software Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award‑winning engineering team", "iconColor": "#226b6d" },
+    "title": "Custom Software Development",
+    "subtitle": "We build reliable, scalable software tailored to your workflows, goals, and users.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "300+", "label": "Systems Delivered", "icon": "BarChart3" },
+      { "value": "99.2%", "label": "Satisfaction", "icon": "Smile" },
+      { "value": "7 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why work with us?",
+    "subtitle": "Pragmatic engineering, transparent delivery, and business‑aligned outcomes",
+    "features": [
+      { "icon": "Zap", "title": "Performance First", "description": "Async patterns, caching, and observability for fast, dependable software." },
+      { "icon": "Shield", "title": "Security Built‑In", "description": "Secure SDLC, code reviews, and hardened configurations across environments." },
+      { "icon": "Handshake", "title": "Product Partners", "description": "Roadmaps, demos, and clear KPIs—measurable progress every sprint." }
+    ],
+    "stats": [
+      { "value": "300+", "label": "Projects Delivered", "icon": "BarChart3" },
+      { "value": "99%", "label": "Client Satisfaction", "icon": "Smile" },
+      { "value": "7 yrs", "label": "Avg Partnership", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by startups and enterprises for mission‑critical delivery",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Explore our engineering approach, quality practices, and delivery model for complex products",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Custom Software Development",
+    "videoInfo": { "title": "Complete Development FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Project Timelines", "description": "How we plan releases and align stakeholders" },
+      { "icon": "Shield", "title": "Quality Assurance", "description": "Security, testing, and compliance workflows" },
+      { "icon": "Handshake", "title": "Ongoing Support", "description": "Post‑launch maintenance and improvement cycles" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Software Solutions",
+    "subtitle": "Trending, in‑demand capabilities engineered for scale, security, and speed",
+    "services": [
+      { "name": "Microservices Architecture", "suffix": "Backend", "description": "Loosely coupled services enabling agility and independent scaling", "shortDescription": "Agile, scalable services", "icon": "Braces", "features": ["Domain‑driven design", "Service meshes", "Resilience patterns"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Cloud‑Native Development", "suffix": "Platform", "description": "Containerized workloads optimized for cloud with IaC and autoscaling", "shortDescription": "Cloud‑ready apps", "icon": "Server", "features": ["Docker/K8s", "Terraform/CDK", "Observability"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "API Development & Integration", "suffix": "APIs", "description": "High‑performance REST/GraphQL APIs with robust auth and rate limiting", "shortDescription": "Fast, secure APIs", "icon": "Code2", "features": ["REST/GraphQL", "OAuth/JWT", "Caching & throttling"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Enterprise Web Applications", "suffix": "Frontend", "description": "Responsive, accessible apps with modern stacks and design systems", "shortDescription": "Robust web apps", "icon": "Blocks", "features": ["React/Next.js", "Design systems", "SSR/SSG/ISR"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "SaaS Product Development", "suffix": "Products", "description": "Subscription platforms with billing, multi‑tenant security, and analytics", "shortDescription": "Scaleable SaaS", "icon": "Rocket", "features": ["Multi‑tenancy", "Billing & metering", "Admin analytics"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Legacy Modernization", "suffix": "Upgrades", "description": "Re‑architect monoliths, migrate data, and retire technical debt safely", "shortDescription": "Upgrade legacy systems", "icon": "RefreshCcw", "features": ["Strangler pattern", "Data migration", "Compatibility layers"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "DevOps & CI/CD", "suffix": "Automation", "description": "Automated pipelines, blue‑green releases, and instant rollbacks", "shortDescription": "Ship faster", "icon": "Wrench", "features": ["CI/CD pipelines", "Release strategies", "Monitoring"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Data Engineering & Analytics", "suffix": "Insights", "description": "Reliable pipelines, warehouses, and dashboards for decision‑making", "shortDescription": "Data at work", "icon": "Database", "features": ["ETL/ELT", "Warehouses/Lakes", "BI dashboards"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "AI/ML Integration", "suffix": "Intelligence", "description": "Embed AI features that drive automation, personalization, and insights", "shortDescription": "Practical AI", "icon": "BrainCircuit", "features": ["RAG/Vector", "NLP/Vision", "Telemetry"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern tech stack for modern problems",
+    "list": ["Node.js", "TypeScript", "React", "Next.js", "Laravel", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Docker", "Kubernetes", "AWS", "GCP", "Prisma", "Git"],
+    "brandColors": {
+      "Node.js": "#68A063",
+      "TypeScript": "#3178C6",
+      "React": "#61DAFB",
+      "Next.js": "#000000",
+      "Laravel": "#FF2D20",
+      "PostgreSQL": "#336791",
+      "MySQL": "#4479A1",
+      "MongoDB": "#47A248",
+      "Redis": "#DC382D",
+      "Docker": "#2496ED",
+      "Kubernetes": "#326CE5",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Prisma": "#0C344B",
+      "Git": "#F05032"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative, outcome‑driven approach from discovery to reliable operations.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "We clarify goals, users, constraints, and success metrics to steer a focused roadmap.", "details": "Stakeholder interviews, market research, competitive analysis, roadmap workshops, and measurable success criteria definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "We design resilient architectures, plan sprints, and document interfaces, data models, and dependencies.", "details": "Information architecture, user flow mapping, annotated wireframes, backlog prioritization, and risk assessment with milestones.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "We create intuitive interfaces and prototypes aligned with brand, accessibility, and measurable usability outcomes.", "details": "UI/UX design, brand integration, interactive prototyping, and design system creation.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "We implement features with tests, automation, and reviews to ensure performance, security, and reliability.", "details": "Frontend and backend development with automated tests, API development, and quality checks.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "We orchestrate deployment, monitor health, and iterate with analytics, training, and proactive maintenance.", "details": "Cross‑environment testing, performance optimization, security audits, deployment, documentation, and ongoing maintenance.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Modernization", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Application Maintenance & Modernization",
+    "subtitle": "Keep systems secure, performant, and current. Modernize legacy with zero disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Dependency, runtime, and library updates" },
+        { "icon": "Shield", "text": "Security hardening and 24/7 monitoring" },
+        { "icon": "Zap", "text": "Performance tuning & uptime checks" },
+        { "icon": "Clock", "text": "Monthly reports & support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Modernization & Migration",
+      "description": "Move or refactor safely—planned, tested, and reversible.",
+      "features": [
+        { "icon": "Server", "text": "Cloud/infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss database/content migration" },
+        { "icon": "FileCode", "text": "Framework migrations and refactors" },
+        { "icon": "Shield", "text": "SEO and redirect mapping preserved" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Modernization", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Custom Software Development FAQs",
+    "items": [
+      { "question": "How do you estimate projects?", "answer": "We estimate in phases with clear assumptions, scope, timelines, and risks for transparency." },
+      { "question": "Which stacks do you use?", "answer": "We select pragmatic stacks based on requirements—Node, PHP, Python, React, and cloud services." },
+      { "question": "Do you handle security and compliance?", "answer": "Yes, we integrate security throughout development and support compliance needs when required." },
+      { "question": "How does ongoing support work?", "answer": "SLA‑driven maintenance with monitoring, patches, and continuous improvements post‑launch." },
+      { "question": "Can you modernize legacy systems?", "answer": "We re‑architect, migrate data, and incrementally replace components with minimal downtime." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Partner with a team that ships secure, scalable software—on time.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

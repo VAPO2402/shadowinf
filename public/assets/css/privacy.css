@@ -1,0 +1,52 @@
+.heading {
+	
+	color: #253a58;
+	margin-bottom: 20px;
+	font-size: 30px;
+
+}
+
+
+
+.card-privacy {
+    box-shadow: 0 4px 2px rgba(0, 0, 0, 0.25), 0 4px 4px rgba(0, 0, 0, 0.22);
+    transition: all ease 0.3s;
+}
+
+.card-privacy:hover{
+	box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+}
+
+.ul-style-circle{
+	list-style-type:circle;
+}
+.ul-style-circle: before{
+	content: '';
+    position: absolute;
+    top: 8px;
+    left: 0;
+    display: block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #999;
+}
+
+.SG .sgLi{
+  min-width: 24%;
+  margin: 2% .35%;
+  display: inline-flex;
+
+}
+
+.policy-second-content-image {
+	width: 340px;
+}
+.privacy-owl {
+	border-radius: 5px;
+    border: solid 1px #cfc8ff;
+    padding: 14px;
+    /* height: 110px; */
+    box-shadow: 3px 3px 3px #eeecff;
+    width: 350px; 
+}

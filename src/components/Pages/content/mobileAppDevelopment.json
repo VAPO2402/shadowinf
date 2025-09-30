@@ -1,0 +1,184 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Mobile App Development", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Trophy", "text": "Award-winning mobile team", "iconColor": "#226b6d" },
+    "title": "Mobile App Development",
+    "subtitle": "We build high-performance iOS and Android apps that delight users and accelerate growth.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "200+", "label": "Mobile Apps", "icon": "BarChart3" },
+      { "value": "4.8★", "label": "Avg Ratings", "icon": "Smile" },
+      { "value": "5 yrs", "label": "Partnership", "icon": "Handshake" },
+      { "value": "24/7", "label": "Support", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "subtitle": "Expert native and cross‑platform development for fast, secure, and scalable apps",
+    "features": [
+      { "icon": "Zap", "title": "Native Performance", "description": "Optimized Swift, Kotlin, and RN builds with buttery‑smooth interactions." },
+      { "icon": "Shield", "title": "Hardened Security", "description": "OWASP, secure storage, biometrics, and encrypted communications." },
+      { "icon": "Handshake", "title": "Product Mindset", "description": "Roadmaps, analytics, and growth loops baked into every release." }
+    ],
+    "stats": [
+      { "value": "100M+", "label": "User Sessions", "icon": "BarChart3" },
+      { "value": "<100ms", "label": "UI Latency", "icon": "Timer" },
+      { "value": "99.9%", "label": "Crash Free", "icon": "Shield" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by startups and enterprises worldwide",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["IND"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["UAE"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["SGP"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Watch how we design, build, test, and ship mobile apps end to end",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - Mobile App Development",
+    "videoInfo": { "title": "Mobile App FAQ", "subtitle": "All your questions answered in detail" },
+    "features": [
+      { "icon": "Clock", "title": "Timelines", "description": "Discovery to launch with realistic milestones" },
+      { "icon": "Shield", "title": "Quality", "description": "QA, monitoring, and crash analytics" },
+      { "icon": "Handshake", "title": "Support", "description": "Post‑launch maintenance and updates" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Build", "iconColor": "#10b981" },
+    "title": "Modern Mobile Products",
+    "subtitle": "Native and cross‑platform apps engineered for performance, security, and scale",
+    "services": [
+      { "name": "React Native", "suffix": "Cross‑platform", "description": "Shared codebase, native performance across iOS and Android", "shortDescription": "RN apps", "icon": "Code2", "features": ["RN CLI/Expo", "Native modules", "Performance & CWV"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Flutter", "suffix": "Cross‑platform", "description": "Beautiful UIs with high FPS and rapid iteration", "shortDescription": "Flutter apps", "icon": "BrainCircuit", "features": ["Material & Cupertino", "Isolates", "Animations"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "iOS", "suffix": "Native", "description": "Swift/SwiftUI apps aligned to Apple Human Interface Guidelines", "shortDescription": "iOS native", "icon": "Braces", "features": ["SwiftUI/UIKit", "Combine", "App Store"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Android", "suffix": "Native", "description": "Kotlin apps following Material Design and modern architecture", "shortDescription": "Android native", "icon": "Smartphone", "features": ["Kotlin", "Coroutines", "Jetpack"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Backend & APIs", "suffix": "Platform", "description": "Secure APIs and real‑time backends for scalable mobile experiences", "shortDescription": "APIs & realtime", "icon": "Server", "features": ["REST/GraphQL", "WebSockets", "Auth"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Analytics & Growth", "suffix": "Intelligence", "description": "Event tracking, funnels, and growth loops for retention", "shortDescription": "Growth stack", "icon": "BarChart3", "features": ["Firebase/GA4", "A/B testing", "Attribution"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Payments", "suffix": "Commerce", "description": "Subscriptions, in‑app purchases, and secure transactions", "shortDescription": "Monetization", "icon": "ShoppingBag", "features": ["IAP/Play Billing", "Stripe/Razorpay", "Receipts"], "price": "Custom Pricing", "color": "#10b981" },
+      { "name": "CI/CD & DevOps", "suffix": "Ship", "description": "Automated builds, testing, and releases to stores", "shortDescription": "Pipelines", "icon": "Box", "features": ["Fastlane", "Bitrise/GitHub", "Code signing"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "App Security", "suffix": "Safety", "description": "Secure storage, jailbreak/root checks, and runtime protections", "shortDescription": "Security", "icon": "Shield", "features": ["Keychain/Keystore", "App attestation", "RASP"], "price": "Custom Pricing", "color": "#f59e0b" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern mobile stack for modern products",
+    "list": ["Swift", "Kotlin", "React Native", "Flutter", "Firebase", "GA4", "Razorpay", "Stripe", "GraphQL", "REST", "WebSockets", "AWS", "GCP", "Docker"],
+    "brandColors": {
+      "Swift": "#f05138",
+      "Kotlin": "#7f52ff",
+      "React Native": "#61dafb",
+      "Flutter": "#02569b",
+      "Firebase": "#ffca28",
+      "GA4": "#f9ab00",
+      "Razorpay": "#0f57fb",
+      "Stripe": "#635bff",
+      "GraphQL": "#e10098",
+      "REST": "#38BDF8",
+      "WebSockets": "#3ECF8E",
+      "AWS": "#FF9900",
+      "GCP": "#4285F4",
+      "Docker": "#2496ED"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A collaborative approach turning ideas into polished, secure, and scalable mobile apps.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Clarify goals, audience, and success metrics to align product strategy and priorities.", "details": "Workshops, competitive research, analytics review, and product roadmap definition.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Define flows, APIs, and data models ensuring robust foundations and predictable delivery timelines.", "details": "User journeys, wireframes, system design, milestone planning, and backlog creation.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Craft intuitive interfaces and interactions that feel native, delightful, and accessible everywhere.", "details": "UI kit, design tokens, interactive prototypes, and usability validation with stakeholders.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Development & Testing", "description": "Ship incremental builds with automated tests, telemetry, and rigorous QA across devices.", "details": "Feature sprints, unit/UI testing, crash analytics, and performance profiling.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Support", "description": "Prepare stores, automate releases, and monitor stability while iterating based on insights.", "details": "App Store/Play launch, observability, SLAs, and continuous improvement roadmap.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "App Maintenance & Migration",
+    "subtitle": "Keep apps stable, fast, and secure. Migrate tech stacks and infra without disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Ongoing Maintenance",
+      "description": "Proactive updates and monitoring to ensure peak performance.",
+      "features": [
+        { "icon": "CheckCircle", "text": "SDK updates and dependency management" },
+        { "icon": "Shield", "text": "Security hardening and threat monitoring" },
+        { "icon": "Zap", "text": "Performance tuning and crash reduction" },
+        { "icon": "Clock", "text": "Monthly reports and support SLA" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform & Stack Migration",
+      "description": "Move safely—planned, tested, reversible with observability and rollbacks.",
+      "features": [
+        { "icon": "Server", "text": "Infra replatforming (AWS, GCP, VPS)" },
+        { "icon": "Database", "text": "Zero‑loss data and auth migration" },
+        { "icon": "FileCode", "text": "Framework upgrades (RN/Flutter/native)" },
+        { "icon": "Shield", "text": "Compliance and store policy readiness" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Maintenance & Migration", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Success stories from amazing partnerships",
+    "defaultReviews": [
+      "Outstanding service and timely delivery.",
+      "Professional team with great communication.",
+      "High-quality work and attention to detail.",
+      "Seamless process from start to finish.",
+      "Loved the collaboration and the final outcome."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/ooTdN7cH-WspyfRL2tsndKM0sqgj-",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_",
+      "https://www.youtube.com/embed/crcifaRLERo?si=PNXdMDsyDnyrZvKA",
+      "https://www.youtube.com/embed/5ioMzTLN0-A?si=G_2KxJZ-ZV1uhrc3",
+      "https://www.youtube.com/embed/ge18llcgiPI?si=On5LMSnuPmvBDdoe",
+      "https://www.youtube.com/embed/tZZ0rjEF-24?si=P95Hqhc6tZ09BTOJ",
+      "https://www.youtube.com/embed/eWr8w2AFLts?si=qvoc2J9MQnE85LLt_"
+    ]
+  },
+  "faq": {
+    "title": "Mobile App Development FAQs",
+    "items": [
+      { "question": "How much does a mobile app cost?", "answer": "Pricing depends on scope, platforms, integrations, and timelines. Contact us for a tailored estimate." },
+      { "question": "Do you provide post‑launch support?", "answer": "Yes. We offer maintenance, monitoring, updates, and growth support aligned to your roadmap." },
+      { "question": "Which technologies do you use?", "answer": "Native Swift/Kotlin, React Native, Flutter—picked based on needs, timelines, and long‑term strategy." },
+      { "question": "Can you help with publishing?", "answer": "Absolutely. We support App Store and Play Store submission, review responses, and compliance." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale globally?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Something",
+    "titleHighlight": "Extraordinary",
+    "subtitle": "Launch mobile apps that users love and businesses rely on.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

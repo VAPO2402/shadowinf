@@ -1,0 +1,175 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "Cyber Security Consulting", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Trusted cybersecurity experts", "iconColor": "#226b6d" },
+    "title": "Cyber Security Consulting",
+    "subtitle": "We secure your business with proactive defense, rapid response, and measurable resilience.",
+    "primaryButton": { "text": "Request Security Audit", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Case Studies", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "250+", "label": "Secured Firms", "icon": "BarChart3" },
+      { "value": "99.9%", "label": "Uptime SLAs", "icon": "Smile" },
+      { "value": "24/7", "label": "Monitoring", "icon": "Shield" },
+      { "value": "<4 hrs", "label": "Incident Response", "icon": "Clock" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why choose our cyber experts?",
+    "subtitle": "Security-first mindset, pragmatic guidance, and outcomes aligned to business risk",
+    "features": [
+      { "icon": "Shield", "title": "Defense in Depth", "description": "Layered controls reduce breach blast radius and improve recovery." },
+      { "icon": "Zap", "title": "Threat-Led", "description": "Purple teaming and intel-driven testing mirror real adversaries." },
+      { "icon": "Handshake", "title": "Business Aligned", "description": "Security roadmaps prioritize risk, compliance, and measurable impact." }
+    ],
+    "stats": [
+      { "value": "200+", "label": "Pentests Yearly", "icon": "BarChart3" },
+      { "value": "ISO/IEC", "label": "27001 Ready", "icon": "Timer" },
+      { "value": "99%", "label": "Ticket SLA", "icon": "CheckCircle" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Trusted By", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Global organizations relying on our cyber expertise",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["USA"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["UK"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["IND"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["CAN"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["USA"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Security Explained",
+    "subtitle": "Understand risk, controls, and incident readiness with our concise overview",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Cyber Security Consulting Overview",
+    "videoInfo": { "title": "Security FAQ", "subtitle": "Key topics you should know" },
+    "features": [
+      { "icon": "Clock", "title": "Response SLAs", "description": "How we triage and contain incidents" },
+      { "icon": "Shield", "title": "Zero Trust", "description": "Principles behind modern access controls" },
+      { "icon": "Handshake", "title": "Compliance", "description": "Mapping to ISO, SOC2, and industry frameworks" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Secure", "iconColor": "#10b981" },
+    "title": "Cyber Security Services",
+    "subtitle": "Specialized offerings addressing today’s threats and regulatory expectations",
+    "services": [
+      { "name": "Red Teaming", "suffix": "Offense", "description": "Adversary emulation to validate defenses at scale", "shortDescription": "Adversary emulation", "icon": "Zap", "features": ["Threat intel led", "Purple teaming", "Executive reporting"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Pentesting", "suffix": "Assess", "description": "Application, network, and cloud penetration testing", "shortDescription": "App/Network/Cloud", "icon": "Code", "features": ["OWASP & beyond", "Cloud config reviews", "Exploit validation"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Vulnerability Mgmt", "suffix": "Sustain", "description": "Continuous scanning, prioritization, and remediation workflows", "shortDescription": "Continuous VM", "icon": "RefreshCcw", "features": ["Risk-based scoring", "Patch orchestration", "SBOM handling"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Cloud Security", "suffix": "Platform", "description": "Hardening AWS, Azure, and GCP with zero trust", "shortDescription": "Cloud hardening", "icon": "Server", "features": ["CIS benchmarks", "IAM guardrails", "Workload protection"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "SOC & SIEM", "suffix": "Monitor", "description": "24/7 detection engineering and incident response", "shortDescription": "Detection & IR", "icon": "Shield", "features": ["Use-case tuning", "Playbooks", "Forensics"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Identity Security", "suffix": "Access", "description": "MFA, PAM, and lifecycle policies for least privilege", "shortDescription": "MFA & PAM", "icon": "Users", "features": ["SSO & MFA", "PAM deployments", "Provisioning"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "AppSec Program", "suffix": "Build", "description": "DevSecOps, SDLC controls, and SAST/DAST integrations", "shortDescription": "DevSecOps", "icon": "FileCode", "features": ["Secure SDLC", "Tooling integration", "Training"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "GRC & Audits", "suffix": "Govern", "description": "ISO 27001, SOC 2, and privacy readiness support", "shortDescription": "Compliance", "icon": "Clipboard", "features": ["Gap assessments", "Policies & SOPs", "Audit prep"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Managed Phishing", "suffix": "People", "description": "Simulations and training to reduce human risk", "shortDescription": "Awareness", "icon": "MessageCircle", "features": ["Campaigns", "Dashboards", "Reporting"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Security Stack",
+    "subtitle": "Best-in-class tools and platforms",
+    "list": ["SIEM", "EDR/XDR", "CSPM", "WAF", "ZTNA", "MFA", "IAM", "SAST/DAST", "SBOM", "SOAR", "Cloud Native Security"],
+    "brandColors": {
+      "SIEM": "#326CE5",
+      "EDR/XDR": "#0ea5e9",
+      "CSPM": "#16a34a",
+      "WAF": "#ef4444",
+      "ZTNA": "#8b5cf6",
+      "MFA": "#2563eb",
+      "IAM": "#10b981",
+      "SAST/DAST": "#f59e0b",
+      "SBOM": "#0C344B",
+      "SOAR": "#38BDF8",
+      "Cloud Native Security": "#FF9900"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "Collaborative, risk-driven methodology delivering resilient security outcomes quickly.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Risk Mapping", "description": "We identify critical assets, threats, and business risks, framing priorities collaboratively.", "details": "Stakeholder workshops, asset inventory, threat profiling, and business risk alignment.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Controls & Architecture", "description": "We design pragmatic controls and zero-trust architecture aligned with compliance requirements.", "details": "Reference architectures, control selection, policy baselines, and roadmap development.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Validation & Hardening", "description": "Hands-on testing validates defenses; gaps are remediated and configurations hardened.", "details": "Pentesting, misconfiguration reviews, IaC baselines, and secure defaults adoption.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Enablement & Runbooks", "description": "We enable teams with runbooks, playbooks, and training for sustained effectiveness.", "details": "IR playbooks, SIEM use-cases, detection engineering, and operational training.", "duration": "3-6 weeks", "icon": "Code" },
+      { "step": "05", "title": "Monitor & Improve", "description": "Continuous monitoring, metrics, and reviews ensure defenses improve as threats evolve.", "details": "SOC operations, KPIs, tabletop exercises, and quarterly security reviews.", "duration": "Ongoing", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Security Operations", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Managed Security & Migrations",
+    "subtitle": "Operational excellence for secure, scalable environments and seamless platform transitions.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Managed Security",
+      "description": "Detection, response, and continuous hardening for evolving threats.",
+      "features": [
+        { "icon": "CheckCircle", "text": "24/7 monitoring & alerting" },
+        { "icon": "Shield", "text": "Threat hunting & tuning" },
+        { "icon": "Zap", "text": "Vulnerability management" },
+        { "icon": "Clock", "text": "Monthly reports & KPIs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Secure Cloud Migrations",
+      "description": "Move workloads with guardrails, encryption, and zero trust principles.",
+      "features": [
+        { "icon": "Server", "text": "Landing zones & guardrails" },
+        { "icon": "Database", "text": "Encrypted data migration" },
+        { "icon": "FileCode", "text": "IaC & policy automation" },
+        { "icon": "Shield", "text": "Identity-first access controls" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About Security Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Organizations thriving with stronger security",
+    "defaultReviews": [
+      "Swift containment and clear guidance during incidents.",
+      "Actionable roadmap aligned to compliance and risk.",
+      "Outstanding team with deep technical expertise.",
+      "Security improvements visible within weeks.",
+      "Great collaboration across engineering and leadership."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1",
+      "https://www.youtube.com/embed/LvSUUofi538?si=015oEzRu1rkHDBv_"
+    ]
+  },
+  "faq": {
+    "title": "Cyber Security Consulting FAQs",
+    "items": [
+      { "question": "What industries do you support?", "answer": "We support SaaS, finance, healthcare, retail, manufacturing, and startups with tailored security programs." },
+      { "question": "Do you offer managed detection and response?", "answer": "Yes. Our SOC delivers 24/7 monitoring, detections, playbooks, and incident response." },
+      { "question": "Can you help with compliance?", "answer": "We prepare organizations for ISO 27001, SOC 2, and privacy frameworks with practical controls." },
+      { "question": "How is pricing structured?", "answer": "Engagement-based or managed subscriptions depending on scope, SLAs, and tooling requirements." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to reduce risk?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Strengthen Your",
+    "titleHighlight": "Security Posture",
+    "subtitle": "Partner with experts who deliver measurable resilience and faster response times.",
+    "primaryButton": { "text": "Get A Security Assessment", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+

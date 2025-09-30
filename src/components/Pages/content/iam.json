@@ -1,0 +1,178 @@
+{
+  "breadcrumbs": [
+    { "label": "Home", "path": "/", "showIcon": true },
+    { "label": "Services", "path": "/services" },
+    { "label": "IAM", "path": null, "isCurrent": true }
+  ],
+  "hero": {
+    "badge": { "icon": "Shield", "text": "Enterprise-grade identity security", "iconColor": "#226b6d" },
+    "title": "Identity and Access Management (IAM)",
+    "subtitle": "Protect identities and govern access with zero‑trust controls across apps, data, and clouds.",
+    "primaryButton": { "text": "Start Your Project", "icon": "ArrowRight" },
+    "secondaryButton": { "text": "View Portfolio", "icon": "ArrowUpRight" },
+    "stats": [
+      { "value": "250+", "label": "Deployments", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Uptime", "icon": "Smile" },
+      { "value": "<30d", "label": "Time‑to‑Value", "icon": "Handshake" },
+      { "value": "24/7", "label": "SOC Monitoring", "icon": "Shield" }
+    ]
+  },
+  "whyUs": {
+    "title": "Why trust us for IAM?",
+    "subtitle": "Secure, compliant, and scalable identity delivered by certified experts",
+    "features": [
+      { "icon": "Zap", "title": "Zero‑Trust First", "description": "Contextual access, least privilege enforcement, and adaptive policies by default." },
+      { "icon": "Shield", "title": "Compliance Ready", "description": "Built for ISO 27001, SOC 2, HIPAA, and GDPR-aligned governance." },
+      { "icon": "Handshake", "title": "Partner Approach", "description": "Workshops, roadmaps, and success metrics aligned with security objectives." }
+    ],
+    "stats": [
+      { "value": "250+", "label": "Secured Tenants", "icon": "BarChart3" },
+      { "value": "99.99%", "label": "Service Uptime", "icon": "Smile" },
+      { "value": "<30d", "label": "Avg Rollout", "icon": "Timer" }
+    ],
+    "ctaButton": { "text": "See impact", "href": "#services", "icon": "ArrowRight" }
+  },
+  "clients": {
+    "badge": { "icon": "Star", "text": "Featured Clients", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "Client List",
+    "subtitle": "Trusted by enterprises and high‑growth startups worldwide",
+    "ctaButton": { "text": "View More Clients", "href": "/clientele", "icon": "ArrowRight" },
+    "backgroundImage": "../../images/background/cross-line2.png",
+    "list": [
+      { "name": "Client 1", "countries": ["UK", "SGP", "IND"], "image": "../../images/client/webdesign/vital.jpg" },
+      { "name": "Client 2", "countries": ["Canada"], "image": "../../images/client/webdesign/sara.jpg" },
+      { "name": "Client 3", "countries": ["USA"], "image": "../../images/client/webdesign/ssr.jpg" },
+      { "name": "Client 4", "countries": ["IND"], "image": "../../images/client/webdesign/yocarz.jpg" },
+      { "name": "Client 5", "countries": ["IND", "UAE"], "image": "../../images/client/webdesign/aparna.jpg" },
+      { "name": "Client 6", "countries": ["IND"], "image": "../../images/client/webdesign/santosh.jpg" },
+      { "name": "Client 7", "countries": ["IND"], "image": "../../images/client/webdesign/dentalkraft.jpg" },
+      { "name": "Client 8", "countries": ["IND"], "image": "../../images/client/webdesign/4qt.jpg" },
+      { "name": "Client 9", "countries": ["IND"], "image": "../../images/client/webdesign/nail_rituals.jpg" }
+    ]
+  },
+  "videoFAQ": {
+    "badge": { "icon": "MessageCircle", "text": "Still have questions?", "iconColor": "#226b6d" },
+    "title": "Everything Explained",
+    "subtitle": "Understand IAM architecture, onboarding, governance, and incident handling in minutes",
+    "videoId": "M7lc1UVf-VE",
+    "videoTitle": "Comprehensive FAQ - IAM Program",
+    "videoInfo": { "title": "Complete IAM FAQ", "subtitle": "All your identity questions answered" },
+    "features": [
+      { "icon": "Clock", "title": "Rollout Plans", "description": "Timelines for pilots, phases, and enterprise adoption" },
+      { "icon": "Shield", "title": "Security Hardening", "description": "MFA policies, device posture, and session protection" },
+      { "icon": "Handshake", "title": "Support", "description": "Runbooks, SLAs, and managed operations model" }
+    ],
+    "watchButton": { "text": "Watch Now", "icon": "Play" }
+  },
+  "enhancedServices": {
+    "badge": { "text": "What We Secure", "iconColor": "#10b981" },
+    "title": "Identity & Access Services",
+    "subtitle": "Design, implement, and operate modern IAM across workforce, customer, and privileged access",
+    "services": [
+      { "name": "Single Sign-On (SSO)", "suffix": "Access", "description": "Unified sign‑in with SAML/OIDC and app catalogs", "shortDescription": "Unified sign‑in", "icon": "KeyRound", "features": ["SAML / OIDC", "App catalogs", "Session controls"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Multi-Factor Authentication", "suffix": "MFA", "description": "Phishing‑resistant MFA with adaptive enforcement", "shortDescription": "Adaptive MFA", "icon": "Shield", "features": ["FIDO2 / WebAuthn", "Risk / context", "Fallback flows"], "price": "Custom Pricing", "color": "#16a34a" },
+      { "name": "Identity Governance & Admin", "suffix": "IGA", "description": "Lifecycle automation, access reviews, and SoD controls", "shortDescription": "Lifecycle & reviews", "icon": "Users", "features": ["Joiner‑Mover‑Leaver", "Access reviews", "SoD policies"], "price": "Custom Pricing", "color": "#8b5cf6" },
+      { "name": "Privileged Access Management", "suffix": "PAM", "description": "Vaulting, just‑in‑time, and session monitoring", "shortDescription": "Secure admin access", "icon": "Lock", "features": ["Password vaulting", "JIT elevation", "Session recording"], "price": "Custom Pricing", "color": "#ef4444" },
+      { "name": "Directory & Federation", "suffix": "Identity", "description": "AD/Azure AD, SCIM, and cross‑domain federation", "shortDescription": "Directory services", "icon": "Server", "features": ["AD / Azure AD", "SCIM / HRIS", "Cross‑tenant"], "price": "Custom Pricing", "color": "#f59e0b" },
+      { "name": "Customer IAM (CIAM)", "suffix": "CX", "description": "Seamless customer auth with privacy and consent", "shortDescription": "Customer identity", "icon": "User", "features": ["Social login", "Progressive profiling", "Consent mgmt"], "price": "Custom Pricing", "color": "#0ea5e9" },
+      { "name": "Access Management", "suffix": "Policy", "description": "Policy engines, ABAC/RBAC, and API protection", "shortDescription": "Policy enforcement", "icon": "Braces", "features": ["RBAC / ABAC", "Policy as code", "API gateways"], "price": "Custom Pricing", "color": "#14b8a6" },
+      { "name": "Identity Analytics", "suffix": "Risk", "description": "Risk scoring, anomalies, and threat detection", "shortDescription": "Anomaly detection", "icon": "BarChart3", "features": ["UEBA", "Risk scores", "Alerting"], "price": "Custom Pricing", "color": "#2563eb" },
+      { "name": "Device & Endpoint Trust", "suffix": "ZTNA", "description": "Device posture, conditional access, and ZTNA", "shortDescription": "Device posture", "icon": "Smartphone", "features": ["MDM signals", "Conditional access", "ZTNA brokers"], "price": "Custom Pricing", "color": "#10b981" }
+    ]
+  },
+  "technologies": {
+    "title": "Tools we love",
+    "subtitle": "Modern IAM platforms and standards",
+    "list": ["SAML", "OIDC", "OAuth 2.0", "SCIM", "FIDO2/WebAuthn", "Active Directory", "Azure AD/Entra", "Okta", "Keycloak", "Auth0", "ForgeRock", "SailPoint", "CyberArk", "Ping Identity", "Hydra"],
+    "brandColors": {
+      "SAML": "#2E7D32",
+      "OIDC": "#1565C0",
+      "OAuth 2.0": "#EF6C00",
+      "SCIM": "#6A1B9A",
+      "FIDO2/WebAuthn": "#00897B",
+      "Active Directory": "#1976D2",
+      "Azure AD/Entra": "#0078D4",
+      "Okta": "#1F5DEA",
+      "Keycloak": "#5E35B1",
+      "Auth0": "#EB5424",
+      "ForgeRock": "#0D47A1",
+      "SailPoint": "#1A237E",
+      "CyberArk": "#003B5C",
+      "Ping Identity": "#CC0000",
+      "Hydra": "#263238"
+    }
+  },
+  "process": {
+    "badge": { "text": "Our Process", "iconColor": "#226b6d" },
+    "title": "How We Work",
+    "subtitle": "A secure, collaborative approach delivering measurable identity outcomes at each phase.",
+    "steps": [
+      { "step": "01", "title": "Discovery & Strategy", "description": "Assess identity landscape, risks, integrations, and define a prioritized, outcome‑driven roadmap.", "details": "Stakeholder workshops, capability mapping, gap analysis, success metrics.", "duration": "1-2 weeks", "icon": "Users" },
+      { "step": "02", "title": "Planning & Architecture", "description": "Design reference architectures, policies, data flows, and governance aligned with zero‑trust.", "details": "Standards selection, sequencing plan, dependency and rollout planning.", "duration": "1-3 weeks", "icon": "Lightbulb" },
+      { "step": "03", "title": "Design & Prototyping", "description": "Prototype critical paths, validate user journeys, and finalize policy models with stakeholders.", "details": "PoCs, UX validation, approval gates, and security sign‑offs.", "duration": "2-4 weeks", "icon": "Palette" },
+      { "step": "04", "title": "Implementation & Testing", "description": "Configure platforms, integrate apps, automate lifecycle, and harden controls through rigorous testing.", "details": "Connectors, JML automation, policy enforcement, performance and security tests.", "duration": "3-8 weeks", "icon": "Code" },
+      { "step": "05", "title": "Launch & Operate", "description": "Phased rollout, training, observability, and continuous improvement guided by risk insights.", "details": "Runbooks, dashboards, incident playbooks, and optimization cycles.", "duration": "Custom", "icon": "Rocket" }
+    ]
+  },
+  "maintenanceMigration": {
+    "badge": { "icon": "Shield", "text": "Reliable Care & Seamless Upgrades", "iconColor": "#226b6d", "backgroundColor": "#e6f4f6" },
+    "title": "IAM Operations & Migration",
+    "subtitle": "Operate, monitor, and evolve IAM with confidence. Migrate platforms without business disruption.",
+    "maintenance": {
+      "icon": "Wrench",
+      "title": "Managed Operations",
+      "description": "Policy upkeep, connector health, and periodic access hygiene.",
+      "features": [
+        { "icon": "CheckCircle", "text": "Policy reviews and updates" },
+        { "icon": "Shield", "text": "Security hardening and monitoring" },
+        { "icon": "Zap", "text": "Performance and reliability tuning" },
+        { "icon": "Clock", "text": "Monthly reporting and SLAs" }
+      ]
+    },
+    "migration": {
+      "icon": "RefreshCcw",
+      "title": "Platform Migration",
+      "description": "Plan and execute migrations with rollback and auditability.",
+      "features": [
+        { "icon": "Server", "text": "Directory and app re‑platforming" },
+        { "icon": "Database", "text": "Identity data migration with integrity" },
+        { "icon": "FileCode", "text": "Policy and rule set porting" },
+        { "icon": "Shield", "text": "Zero‑downtime cutovers and rollbacks" }
+      ]
+    },
+    "ctaButton": { "text": "Talk About IAM Operations", "icon": "ArrowRight" }
+  },
+  "testimonials": {
+    "title": "Client Love",
+    "subtitle": "Security wins from successful identity programs",
+    "defaultReviews": [
+      "Seamless rollout and immediate security improvements.",
+      "Great governance, excellent engineering standards.",
+      "Clear roadmaps and measurable outcomes.",
+      "Outstanding collaboration with our security team.",
+      "Reliable operations and responsive support."
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/JT05eaxlEjo?si=dC8BBIKHk9vwGQh1"
+    ]
+  },
+  "faq": {
+    "title": "IAM FAQs",
+    "items": [
+      { "question": "Which IAM platforms do you support?", "answer": "We work across Okta, Azure AD/Entra, Keycloak, Auth0, Ping, SailPoint, CyberArk, and more." },
+      { "question": "How long does an IAM rollout take?", "answer": "Timelines vary by scope; a focused pilot can launch within weeks, enterprise rollouts follow phases." },
+      { "question": "Can you integrate with legacy directories and HRIS systems?", "answer": "Yes, we integrate AD, LDAP, HRIS/SCIM providers, and custom sources using robust connectors." },
+      { "question": "Do you provide managed IAM operations?", "answer": "We offer 24/7 monitoring, incident response runbooks, policy hygiene, and continuous optimization." }
+    ]
+  },
+  "cta": {
+    "badge": { "icon": "Globe", "text": "Ready to scale securely?", "backgroundColor": "bg-white/20", "borderColor": "border-white/20", "textColor": "text-white" },
+    "title": "Let's Build Identity",
+    "titleHighlight": "Right",
+    "subtitle": "Accelerate zero‑trust adoption with secure, user‑friendly identity experiences.",
+    "primaryButton": { "text": "Get A Project Quote", "icon": "ArrowRight", "backgroundColor": "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)", "textColor": "#0f172a" },
+    "secondaryButton": { "text": "Book A 15‑min Call", "icon": "Clock", "backgroundColor": "bg-teal-500", "hoverColor": "hover:bg-teal-600", "activeColor": "active:bg-teal-700", "disabledColor": "disabled:bg-teal-400" }
+  }
+}
+
+
